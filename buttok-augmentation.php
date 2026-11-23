@@ -250,29 +250,7 @@
       </div>
     </section>
 
-        <section class="review new_review">
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-5"></div>
-                    <div class="col-md-7">
-                        <div class="box">
-                            <p>“I’ve been visiting Iconique for over a year now for a course oflaser hair removal and facials, staff are always warm and welcoming, Dr. Garg was fantastic at talking through the treatments and answering all of my questions.” </p>
-                            <h5><b>- Anisha Garg</b></h5>
-                            <div class="star-rating">
-                                <ul class="list-inline">
-                                    <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                                    <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                                    <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                                    <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                                    <li class="list-inline-item"><i class="fa fa-star-o"></i></li>
-                                </ul>
-                            </div>
-                            <a href="#" class="learn_more">All Review <span class="fa fa-chevron-right icons"></span></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+        <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
         <section class="box_schedule">
             <div class="container">
                 <div class="box_shedule_content">

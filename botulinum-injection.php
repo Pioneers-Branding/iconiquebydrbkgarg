@@ -97,7 +97,7 @@
         <p class="big_alpha" style="text-align: justify;">
             Botulinum injections are popular and in-demand treatments for skin wrinkle line refinement in the celebrity circle. This treatment is safe but it should be performed by professionals and an appropriate dosage should be used depending on the affected area. <br>
             Under the guidance of Dr. B K Garg, a team of specialized doctors administers this chemical in required amounts to the patient’s skin. This inhibits the movement of the inner muscles in that wrinkle-prone area which gives the client a youthful look. <br>
-            This procedure is painless and the patient doesn’t need to take extensive leaves for this. Once the patient gets the chemical injected, the effects on the muscles usually take place within a few hours, and the appearance is rectified with a glowing wrinkle-free skin within a week. This injection can be taken at regular intervals depending on the appearance of wrinkles on the skin.
+            This procedure causes minimal discomfort and the patient doesn’t need to take extensive leaves for this. Once the patient gets the chemical injected, the effects on the muscles usually take place within a few hours, and the appearance is rectified with a glowing wrinkle-free skin within a week. This injection can be taken at regular intervals depending on the appearance of wrinkles on the skin.
         </p>
     </div>
   </div>
@@ -166,7 +166,7 @@
                                     <p>
                                         Botulinum injections are popular and in-demand treatments for skin wrinkle line refinement in the celebrity circle. This treatment is safe but it should be performed by professionals and an appropriate dosage should be used depending on the affected area. <br>
                                         Under the guidance of Dr. B K Garg, a team of specialized doctors administers this chemical in required amounts to the patient’s skin. This inhibits the movement of the inner muscles in that wrinkle-prone area which gives the client a youthful look. <br>
-                                        This procedure is painless and the patient doesn’t need to take extensive leaves for this. Once the patient gets the chemical injected, the effects on the muscles usually take place within a few hours, and the appearance is rectified with a glowing wrinkle-free skin within a week. This injection can be taken at regular intervals depending on the appearance of wrinkles on the skin.
+                                        This procedure causes minimal discomfort and the patient doesn’t need to take extensive leaves for this. Once the patient gets the chemical injected, the effects on the muscles usually take place within a few hours, and the appearance is rectified with a glowing wrinkle-free skin within a week. This injection can be taken at regular intervals depending on the appearance of wrinkles on the skin.
                                     </p>
                                 </div>
                             </div>
@@ -192,36 +192,7 @@
         </div>
     </section>
 
-    <section class="review new_review">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-5"></div>
-          <div class="col-md-7">
-            <div class="box">
-              <p>“I’ve been visiting Iconique for over a year now for a course
-oflaser hair removal and facials, staff are always warm and
-welcoming, Dr. Garg was fantastic at talking through the
-treatments and answering all of my questions.”
-</p>
-<h5><b>- Anisha Garg</b></h5>
-<div class="star-rating">
-        <ul class="list-inline">
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star-o"></i></li>
-        </ul>
-      </div>
-
-      <a href="#" class="learn_more">All Review <span class="fa fa-chevron-right icons"></span></a>
-            </div>
-            
-          </div>
-        </div>
-      </div>
-      
-    </section>
+    <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
     <section class="box_schedule">
       <div class="container">
         <div class="box_shedule_content">

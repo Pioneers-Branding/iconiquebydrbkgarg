@@ -4,7 +4,7 @@
         <!-- Required meta tags -->
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <title>Blogs| Dr.Bk Garg| Best Dermatologist In Dlf Phase 4</title>
+        <title>Blogs| Dr.Bk Garg| Dermatologist In Dlf Phase 4</title>
         <meta name="description" content="Blogs by Dr. BK Garg. Dr. BK Garg have an experience of over 2 decade in the field of dermatology.">
         <!-- Bootstrap CSS -->
         <?php include 'header.php';?>
@@ -84,11 +84,11 @@
                                     <span class="date_post">By Admin : 25 March 2020</span></a>
                                 </li>
                                 <li><a href="laser-hair-removal-in-gurgaon.php">
-                                    <h5>Your Ultimate Guide To Laser Hair Removal treatment by Gurgaon's best Plastic Surgeon Dr. B.K. Garg</h5>
+                                    <h5>Your Ultimate Guide To Laser Hair Removal treatment by Gurgaon's Plastic Surgeon Dr. B.K. Garg</h5>
                                     <span class="date_post">By Admin : 21 Febuary 2020</span></a>
                                 </li>
                                 <li><a href="laser-hair-removal-in-gurgaon.php">
-                                    <h5>Your Ultimate Guide To Laser Hair Removal treatment by Gurgaon's best Plastic Surgeon Dr. B.K. Garg</h5>
+                                    <h5>Your Ultimate Guide To Laser Hair Removal treatment by Gurgaon's Plastic Surgeon Dr. B.K. Garg</h5>
                                     <span class="date_post">By Admin : 21 Febuary 2020</span></a>
                                 </li>
                                  <li><a href="hair-transplant-in-gurgaon.php">
@@ -190,7 +190,7 @@
                             <div class="inner_text_blog">
                                 <span class="date_post">By Admin : 18 August 2020</span>
                                 <h3>CoolSculpting Vs. Liposuction: Which Is Better?</h3>
-                                <p>Both Liposuction Treatment and CoolSculpting are used in the process of fat reduction. Both of these methods can permanently get rid of your body fat from target regions. Iconique by Dr. BK Garg can provide you with the best fat removal treatment experience with assured results.</p>
+                                <p>Both Liposuction Treatment and CoolSculpting are used in the process of fat reduction. Both of these methods can permanently get rid of your body fat from target regions. Iconique by Dr. BK Garg can advise you on the fat removal option that suits you.</p>
                                 <a href="coolsculpting-vs-liposuction.php" class="read_more">Read More</a>
                             </div>
                         </div>
@@ -206,7 +206,7 @@
                         </div>
                         <br/><br/>
                         <div class="box_right_blog1">
-                            <img src="images/vaginal-rejuvenation-banner.jpg" alt="best dermatologist in dlf phase 9" class="img-fluid">
+                            <img src="images/vaginal-rejuvenation-banner.jpg" alt="dermatologist in dlf phase 9" class="img-fluid">
                             <div class="inner_text_blog">
                                 <span class="date_post">By Admin : 25 March 2020</span>
                                 <h3>Vaginal Rejuvenation Treatment in Gurgaon, Delhi - Iconique By Dr BK Garg</h3>
@@ -216,17 +216,17 @@
                         </div>
                         <br><br>
                         <div class="box_right_blog1">
-                            <img src="images/laser-hair-banner.png" alt="best dermatologist in dlf phase 10" class="img-fluid">
+                            <img src="images/laser-hair-banner.png" alt="dermatologist in dlf phase 10" class="img-fluid">
                             <div class="inner_text_blog">
                                 <span class="date_post">By Admin : 21 Febuary 2020</span>
-                                <h3>Your Ultimate Guide To Laser Hair Removal treatment by Gurgaon's best Plastic Surgeon Dr. B.K. Garg</h3>
+                                <h3>Your Ultimate Guide To Laser Hair Removal treatment by Gurgaon's Plastic Surgeon Dr. B.K. Garg</h3>
                                 <p>Are you tired of spending money and time on those hair removal treatments? Looking for a permanent solution for hair growth problems? Then, laser hair removal is a popular, long-lasting solution that you can use to achieve permanent hair reduction on your legs, arms, underarms, back and almost everywhere else on your body.</p>
                                 <a href="laser-hair-removal-in-gurgaon.php" class="read_more">Read More</a>
                             </div>
                         </div>
                         <br><br>
                         <div class="box_right_blog1">
-                            <img src="images/hair-transplant-banner.png" alt="best dermatologist in dlf phase 11" class="img-fluid">
+                            <img src="images/hair-transplant-banner.png" alt="dermatologist in dlf phase 11" class="img-fluid">
                             <div class="inner_text_blog">
                                 <span class="date_post">By Admin : 21 Febuary 2020</span>
                                 <h3>10 Things to remember while considering for Hair Transplant</h3>
@@ -236,7 +236,7 @@
                         </div>
                         <br><br>
                         <div class="box_right_blog1">
-                            <img src="images/b1adc279-29bd-4495-8591-f7595de69583.jpg" alt="best dermatologist in dlf phase 12" class="img-fluid">
+                            <img src="images/b1adc279-29bd-4495-8591-f7595de69583.jpg" alt="dermatologist in dlf phase 12" class="img-fluid">
                             <div class="inner_text_blog">
                                 <span class="date_post">By Admin : 31 January 2020</span>
                                 <h3>Medi facials: Know All About Iconique Medi Facials</h3>
@@ -246,7 +246,7 @@
                         </div>
                         <br><br>
                         <div class="box_right_blog1">
-                            <img src="images/43787c94-e891-4bf9-86af-e2cf9095a57f.jpg" alt="best dermatologist in dlf phase 13" class="img-fluid">
+                            <img src="images/43787c94-e891-4bf9-86af-e2cf9095a57f.jpg" alt="dermatologist in dlf phase 13" class="img-fluid">
                             <div class="inner_text_blog">
                                 <span class="date_post">By Admin : 30 January 2020</span>
                                 <h3>Acne: Best treatment for Acne Scars</h3>
@@ -256,7 +256,7 @@
                         </div>
                         <br><br>
                         <div class="box_right_blog1">
-                            <img src="images/banner.jpeg" alt="best dermatologist in dlf phase 14" class="img-fluid">
+                            <img src="images/banner.jpeg" alt="dermatologist in dlf phase 14" class="img-fluid">
                             <div class="inner_text_blog">
                                 <span class="date_post">By Admin : 13 December 2019</span>
                                 <h3>A complete guide to Rhinoplasty (Nose Job)</h3>
@@ -266,7 +266,7 @@
                         </div>
                         <br><br>
                         <div class="box_right_blog1 blog2">
-                            <img src="images/liposuction-treatment.png" alt="best dermatologist in dlf phase 15" class="img-fluid">
+                            <img src="images/liposuction-treatment.png" alt="dermatologist in dlf phase 15" class="img-fluid">
                             <div class="inner_text_blog">
                                 <span class="date_post">By Admin : 24 December 2019</span>
                                 <h3>Lipo: The most demanded cosmetic procedure in India 2019-2020</h3>

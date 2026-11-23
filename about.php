@@ -4,8 +4,8 @@
         <!-- Required meta tags -->
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <title>Best Cosmetic Plastic Surgeon in Gurgaon, Delhi & India</title>
-        <meta name="description" content="Dr. BK Garg is the best cosmetic surgeon in india having experience of more than 20 years.Dr. BK Garg is a prominent face in the field of best cosmetic surgery.">
+        <title>Cosmetic Plastic Surgeon in Gurgaon, Delhi & India</title>
+        <meta name="description" content="Dr. BK Garg is a cosmetic surgeon in india having experience of more than 20 years.Dr. BK Garg is a prominent face in the field of cosmetic surgery.">
         <?php include 'header.php';?>
     </head>
     <body>
@@ -32,7 +32,7 @@
         <section class="why_choose">
             <div class="container">
                 <div class="text_heading">
-                    <h2>DR. BK GARG | BEST COSMETIC SURGEON IN INDIA</h2>
+                    <h2>DR. BK GARG | COSMETIC SURGEON IN INDIA</h2>
                 </div>
                 <h3>Dr. Garg believes that aesthetic surgery is balance of science and art. His passion for cosmetic surgery and high sense of aesthetics add great value to his results. He believes in upholding high standards of excellence, integrity and transparency in his aesthetic practice.</h3>
                 <br>

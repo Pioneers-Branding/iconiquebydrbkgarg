@@ -45,6 +45,11 @@ function send_mail($to, $subject, $mail_msg)
 }
 
 if(isset($_POST['book'])){
+	// DPDP Act 2023: do not process the booking without the visitor's recorded consent.
+	if(empty($_POST['privacy_consent'])){
+		echo json_encode(array('status' => 1));
+		die;
+	}
 	$fname = !empty($_POST['fname'])?$_POST['fname']:'';
 	$lname = !empty($_POST['lname'])?$_POST['lname']:'';
 	$phone = !empty($_POST['phone'])?$_POST['phone']:'';
@@ -54,8 +59,20 @@ if(isset($_POST['book'])){
 	$today_date = date("Y-m-d H:i:s");
 	$booking_id = strtotime($today_date);
 	
-	$sql = "INSERT INTO `consultation`(`fname`, `lname`, `booking_id`, `phone`, `email`, `date`, `time_slot`) VALUES ('$fname','$lname','$booking_id','$phone','$email','$date','$time_slot')";
-	$result = $conn->query($sql);
+	// Prepared statement (was string-built SQL, open to SQL injection).
+	$stmt = $conn->prepare("INSERT INTO `consultation`(`fname`, `lname`, `booking_id`, `phone`, `email`, `date`, `time_slot`) VALUES (?,?,?,?,?,?,?)");
+	$result = false;
+	if($stmt){
+		$stmt->bind_param('sssssss', $fname, $lname, $booking_id, $phone, $email, $date, $time_slot);
+		$result = $stmt->execute();
+		$stmt->close();
+	}
+	// Escape values before they are placed in the HTML email / page message.
+	$fname = htmlspecialchars($fname, ENT_QUOTES, 'UTF-8');
+	$lname = htmlspecialchars($lname, ENT_QUOTES, 'UTF-8');
+	$phone = htmlspecialchars($phone, ENT_QUOTES, 'UTF-8');
+	$date = htmlspecialchars($date, ENT_QUOTES, 'UTF-8');
+	$time_slot = htmlspecialchars($time_slot, ENT_QUOTES, 'UTF-8');
 	if($result == true){
 		$to = 'talk2drbk@gmail.com';
 		$subject = 'Online consultation booking #'.$booking_id;

@@ -4,8 +4,8 @@
     <!-- Required meta tags -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <title>Best Rhinoplasty Surgeon In Gurgaon | Nose Reshaping</title>
-    <meta name="description" content="Intensify your facial look by getting the nose reshaping surgery by best Rhinoplasty surgeon in DLF Phase 4, Dr. BK Garg. Get affordable nose job surgery today">
+    <title>Rhinoplasty Surgeon In Gurgaon | Nose Reshaping</title>
+    <meta name="description" content="Intensify your facial look by getting the nose reshaping surgery by Rhinoplasty surgeon in DLF Phase 4, Dr. BK Garg. Get affordable nose job surgery today">
     <!-- Bootstrap CSS -->
    <?php include 'header.php';?>
   </head>
@@ -30,39 +30,7 @@
     
     <?php include 'form.php';?>
 
-    <section class="why_choose">
-      <div class="container">
-        <div class="text_heading">
-          <h2>Rhinoplasty Before After</h2>
-        </div>
-        <div class="row row_box">
-          <div class="col-md-6 col-12">
-            <div class="box_img tummy">
-                <img src="images/services/rhinoplasty_1.png" alt="Rhinoplasty" class="img-fluid">
-            </div>
-          </div>
-
-          <div class="col-md-6 col-12">
-            <div class="box_img tummy">
-                <img src="images/services/rhinoplasty_2.png" alt="Rhinoplasty" class="img-fluid">
-            </div>
-          </div>
-
-        </div>
-        <div class="box_rating">
-        <p class="para">“I’ve been visiting Iconique for over a year now for a course of laser hair removal and facials, staff are always warm and welcoming, Dr. Garg  was fantastic at talking through the treatments and answering all of my questions.”</p>
-        <div class="star-rating">
-        <ul class="list-inline">
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-        </ul>
-      </div>
-        </div>
-      </div>
-    </section>
+    <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
 
 
            <section class="procedure_area">
@@ -95,7 +63,7 @@
   </ul>
   <p>Rhinoplasty is a surgical procedure that requires anesthesia to soothe you during the surgery. Incisions are made either inside the nose or across the narrow strip between the nostrils. These locations keep the scars well hidden. These incisions provide room and access to the nose structure that now can be adjusted. This includes removing bones and cartilage. In some cases, the addition of cartilage may be needed. Once the restructuring is done, the tissues are re-draped and sutures are secured.</p>
  <div>
-     <iframe  width="100%" height="500" src="https://www.youtube.com/embed/DP__tfUABOw" title="Rhinoplasty Surgery | Rhinoplasty (Nose Job) Explained By Dr. BK Garg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+     <iframe  width="100%" height="500" src="https://www.youtube-nocookie.com/embed/DP__tfUABOw" title="Rhinoplasty Surgery | Rhinoplasty (Nose Job) Explained By Dr. BK Garg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
  </div>
       </div>
     </div>
@@ -125,7 +93,7 @@
 </ul>
 <div>
   <center>
-    <iframe width="100%" height="480" src="https://www.youtube.com/embed/K0UbFw8Ln5w" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    <iframe width="100%" height="480" src="https://www.youtube-nocookie.com/embed/K0UbFw8Ln5w" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
   </center>
 </div>
 
@@ -291,36 +259,7 @@
       </div>
     </section>
 
-    <section class="review new_review">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-5"></div>
-          <div class="col-md-7">
-            <div class="box">
-              <p>“I’ve been visiting Iconique for over a year now for a course
-oflaser hair removal and facials, staff are always warm and
-welcoming, Dr. Garg was fantastic at talking through the
-treatments and answering all of my questions.”
-</p>
-<h5><b>- Anisha Garg</b></h5>
-<div class="star-rating">
-        <ul class="list-inline">
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star-o"></i></li>
-        </ul>
-      </div>
-
-      <a href="#" class="learn_more">All Review <span class="fa fa-chevron-right icons"></span></a>
-            </div>
-            
-          </div>
-        </div>
-      </div>
-      
-    </section>
+    <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
     <section class="box_schedule">
       <div class="container">
         <div class="box_shedule_content">
@@ -329,7 +268,7 @@ treatments and answering all of my questions.”
       </div>
     </section>
      <!--   <div>
-  <center><iframe width="100%" height="480" src="https://www.youtube.com/embed/K0UbFw8Ln5w" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></center>
+  <center><iframe width="100%" height="480" src="https://www.youtube-nocookie.com/embed/K0UbFw8Ln5w" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></center>
 </div> -->
 
 

@@ -4,6 +4,7 @@
     
 
 <head>
+<?php include_once __DIR__ . '/../../compliance/consent-head.php'; ?>
         <title>Liposuction Treatment</title>
         <meta http-equiv="content-type" content="text/html;charset=UTF-8" />
          <meta name="description" content="">
@@ -34,10 +35,9 @@
     s = b.getElementsByTagName(e)[0];
     s.parentNode.insertBefore(t, s)
 }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '422754881854159');
+fbq('consent',(window.ickConsent&&window.ickConsent.m)?'grant':'revoke');fbq('init', '422754881854159');
 fbq('track', 'PageView');
- </script> <noscript><img height="1" width="1" alt="best plastic surgeon in gurgaon" style="display:none"
-         src="https://www.facebook.com/tr?id=422754881854159&ev=PageView&noscript=1" /></noscript>
+ </script> 
         
       <!--facebook pixel code start here-->
       
@@ -116,8 +116,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     </head>
     <body>
         
-     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M8RFWT4"
-    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+     
         
         <!--<div id="fixed-social">-->
         <!--  <div>-->
@@ -162,7 +161,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <!--    <div class="container">-->
             <!--        <div class="row justify-content-center text-center">-->
             <!--            <div class="col-12 text-center front_head">-->
-            <!--                <h1 class="section-title text_marron">Best Maternity Hospital in Delhi</h1>-->
+            <!--                <h1 class="section-title text_marron">Maternity Hospital in Delhi</h1>-->
             <!--            </div>-->
             <!--        </div>-->
             <!--    </div>-->
@@ -475,7 +474,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                 
                         <!--            <div class="col-lg-12 text-center">-->
                         <!--                <div class="embed-responsive embed-responsive-16by9 mt-10">-->
-                        <!--                    <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/hkOrvP4Fdac " frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>-->
+                        <!--                    <iframe class="embed-responsive-item" src="https://www.youtube-nocookie.com/embed/hkOrvP4Fdac " frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>-->
                         <!--                </div>-->
                         <!--            </div>-->
                                    
@@ -579,104 +578,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     </section>
             
 
-          <div class="doctor_section" style="padding: 0px 0px;">
-                <div class="container">
-                    <div class="row">
-                          <div class="col-12">
-                            <h3 class="section-title text_marron text-center">What Our Patients Say</h3>
-                        </div>
-                        <div class="col-lg-12">
-                           <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
-                              <ol class="carousel-indicators">
-                                <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
-                                <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
-                                <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
-                              </ol>
-                              <div class="carousel-inner">
-                                <div class="carousel-item active">
-                                  <div class="testimonial-slide">
-                                    <div class="testimonial_box">
-                                      <div class="testimonial_box-inner">
-                                        <div class="testimonial_box-top">
-                                          <div class="testimonial_box-icon">
-                                            <i class="fas fa-quote-right"></i>
-                                          </div>
-                                          <div class="testimonial_box-text">
-                                            <p>"I came here for body contouring, first, the staff explained about the treatment and its costs. I found this is the best place for the treatment. Doctor. is very friendly and explained to me well. I was happy with the treatment."</p>
-                                          </div>
-                                          <div class="testimonial_box-img">
-                                           <img src="img/google.webp" alt="profile">
-                                         </div>
-                                         <div class="testimonial_box-name">
-                                           <h4>Claire Riz </h4>
-                                        </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                </div>
-                                <div class="carousel-item">
-                                  <div class="testimonial-slide">
-                                    <div class="testimonial_box">
-                                      <div class="testimonial_box-inner">
-                                        <div class="testimonial_box-top">
-                                          <div class="testimonial_box-icon">
-                                            <i class="fas fa-quote-right"></i>
-                                          </div>
-                                          <div class="testimonial_box-text">
-                                            <p>Dr. Garg's results were beyond my expectations. His staff are also amazing and answer all questions quickly and enthusiastically. I felt comfortable and at ease before, during and after my liposuction surgery. Dr. Garg and his team are fantastic to work with.</p>
-                                          </div>
-                                          <div class="testimonial_box-img">
-                                           <img src="img/google.webp" alt="profile">
-                                         </div>
-                                         <div class="testimonial_box-name">
-                                           <h4>Mohd Wasee</h4>
-                                        </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                </div>
-                                <div class="carousel-item">
-                                  <div class="testimonial-slide">
-                                    <div class="testimonial_box">
-                                      <div class="testimonial_box-inner">
-                                        <div class="testimonial_box-top">
-                                          <div class="testimonial_box-icon">
-                                            <i class="fas fa-quote-right"></i>
-                                          </div>
-                                          <div class="testimonial_box-text">
-                                            <p>Got my Tummy tuck surgery done from here. The surgery met all my expectations.  I am super pleased with my results. Dr. BK Garg and his staff were amazing, everyone was kind and considerate and I appreciate that. He is the best plastic surgeon in Gurgaon. I highly recommend him!</p>
-                                          </div>
-                                          <div class="testimonial_box-img">
-                                           <img src="img/google.webp" alt="profile">
-                                         </div>
-                                         <div class="testimonial_box-name">
-                                           <h4>Amanda Riz</h4>
-                                        </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                </div>
-                                
-                             
-                              <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
-                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                                <span class="sr-only">Previous</span>
-                              </a>
-                              <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
-                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                                <span class="sr-only">Next</span>
-                              </a>
-                            </div>
-                        </div>
-                        </div>
-                  
-                       
-                    </div>
-                </div>
-            </div>
+          <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
             
             
     
@@ -889,7 +791,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <!--            <div class="col-sm-3"></div>-->
             <!--            <div class="col-sm-6 mt-20">-->
             <!--                <div class="embed-responsive embed-responsive-16by9">-->
-            <!--                    <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/NK1TRycLOwo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>-->
+            <!--                    <iframe class="embed-responsive-item" src="https://www.youtube-nocookie.com/embed/NK1TRycLOwo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>-->
             <!--                </div>-->
             <!--            </div>-->
             <!--            <div class="col-sm-3"></div>-->
@@ -1062,7 +964,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <noindex><script src="//widget.callbacktracker.com/tracker/ab98428eff7693bc2d8cb3b0f009e5b4b62d8cb7" charset="UTF-8"  async="async" type="text/javascript"></script></noindex>
   
         <!-- End of HubSpot Embed Code -->
-    </body>
+    <?php include_once __DIR__ . '/../../compliance/footer.php'; ?>
+</body>
 
 <!-- Mirrored from www.scihospital.in/sci-maternity-landing-page-h/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 16 Mar 2021 13:20:14 GMT -->
 </html>

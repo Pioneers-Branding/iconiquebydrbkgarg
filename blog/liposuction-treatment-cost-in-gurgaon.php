@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <title> Best Liposuction Surgery Cost in Gurgaon | Liposuction in Gurgaon </title>
-        <meta name="description" content="Dr.BK Garg provides the best Liposuction Surgery treatment in Gurgaon. The cost of Liposuction Surgery in gurgaon at Dr. BK Garg clinic is affordable.">
+        <title> Liposuction Surgery Cost in Gurgaon | Liposuction in Gurgaon </title>
+        <meta name="description" content="Dr.BK Garg provides the Liposuction Surgery treatment in Gurgaon. The cost of Liposuction Surgery in gurgaon at Dr. BK Garg clinic is affordable.">
         <?php include "../header.php";?>
     </head>
     <body>
@@ -35,7 +35,7 @@
                         <p>Before moving ahead with the procedure and looking for different Liposuction cost in Gurgaon, it is very important to understand different options and the factors that influence the cost of the procedure.</p>
 
                         <h3 class="blog_heading"> How much does Liposuction cost? </h3>
-                        <p>The overall cost of Liposuction in India is quite low compared to the rest of the world and that is what makes India one of the most popular vacation destinations. There are plenty of places for Liposuction in Gurgaon and people from different parts of the country and the world visit to get their hands on the best Liposuction cost in Gurgaon. Indian Clinics are known to be accommodated with the latest technology and that is the reason why people end up choosing India over the US. The Liposuction cost in Gurgaon is known to be 70-85% cheaper if you compare it with the market of the United States. The average cost expenditure expected for Liposuction in India starts from 35k and can go upto 2k approximately.</p>
+                        <p>The overall cost of Liposuction in India is quite low compared to the rest of the world and that is what makes India one of the most popular vacation destinations. There are plenty of places for Liposuction in Gurgaon and people from different parts of the country and the world visit to get their hands on the Liposuction cost in Gurgaon. Indian Clinics are known to be accommodated with the latest technology and that is the reason why people end up choosing India over the US. The Liposuction cost in Gurgaon is known to be 70-85% cheaper if you compare it with the market of the United States. The average cost expenditure expected for Liposuction in India starts from 35k and can go upto 2k approximately.</p>
                         <p>The Liposuction surgery can differ from one state to another. The Liposuction cost in Gurgaon can be different from the cost offered in Chennai. The same can be said about all the other states of India.</p>
 
                         <h3 class="blog_heading"> Factors that Influence the Cost of Liposuction </h3>

@@ -2,7 +2,7 @@
 <html>
     <head>
         <title> Hair Transplant In Dlf Phase 4| Cost Of Hair Transplant </title>
-        <meta name="description" content="Get Best Hair Transplant Treatment by Experienced Surgeon Dr B.K. Garg. Hair Transplant at Affordable Cost at Iconique by Dr. B.K. Garg.">
+        <meta name="description" content="Get Hair Transplant Treatment by Experienced Surgeon Dr B.K. Garg. Hair Transplant at Affordable Cost at Iconique by Dr. B.K. Garg.">
         <?php include "header.php";?>
     </head>
     <body>
@@ -38,7 +38,7 @@
                         <ol>
                             <li>The hair which is transplanted, is it permanent?</li>
                             <li>What is the success rate of hair transplant surgery?</li>
-                            <li>How to choose the best hair transplant surgeon for you?</li>
+                            <li>How to choose a hair transplant surgeon for you?</li>
                             <li>Which solution is the best for you: Your available options?</li>
                             <li>What is the cost of a hair transplant?</li>
                             <li>What are the complications or risks of the surgery?</li>
@@ -60,11 +60,11 @@
                             <li><b>Follicular Unit Extraction (FUE)</b></li>
                         </ul>
                         <p>The success rate of the procedure is determined by an overall percentage of fibers that are successfully transplanted. In the case of FUT, the doctor transplants the follicular grafts to the receiving site at a success rate somewhere between 95 and 98 percent and in some cases even a 100 percent success rate. While in FUE, when the appropriate volume of follicular units is transplanted so that adequate coverage is achieved, this FUE Hair Transplant ought to result in a 100 percent success rate.</p>
-                        <p>The success rate mainly depends upon the expertise of the surgeon performing this procedure and donor site. So the success rate that can be achieved is 100% if the procedure is done correctly by an expert surgeon.</p>
+                        <p>The success rate mainly depends upon the expertise of the surgeon performing this procedure and donor site. Results depend on individual factors and on the procedure being done correctly by a qualified surgeon.</p>
                         
-                        <h3 class="blog_heading">3. The First step is always the most important thing to consider: How to choose the best hair transplant surgeon for you?</h3>
+                        <h3 class="blog_heading">3. The First step is always the most important thing to consider: How to choose a hair transplant surgeon for you?</h3>
                         <p>Hair transplant is a type of cosmetic surgery and a poorly executed hair transplant surgery can have a catastrophic psychological effect. You must ensure that you have selected a properly qualified surgeon. It is important to learn more about your surgeon in terms of years of experience in this field, his dedication, success stories, reviews, etc.</p>
-                        <p>At <b>Iconique, Dr. B.K. Garg</b> performs hair transplantation on a regular basis. He has pioneered the <b>art of stitchless hair restoration</b> in India. He has to his credit almost <b>7000</b> successful hair restoration procedures. He is a fully credentialed Plastic and Cosmetic Surgeon and is affiliated with all leading peer-recommended Plastic and Aesthetic Surgery Societies in India and the world.</p>
+                        <p>At <b>Iconique, Dr. B.K. Garg</b> performs hair transplantation on a regular basis. He performs <b>stitchless hair restoration</b>. He has to his credit almost <b>7000</b> successful hair restoration procedures. He is a fully credentialed Plastic and Cosmetic Surgeon and is affiliated with all leading peer-recommended Plastic and Aesthetic Surgery Societies in India and the world.</p>
                         <p>If you’re considering a <b>hair transplant at Iconique</b>, do not hesitate to ask questions to clear any doubts such as:</p>
                         <ul class="disc_list">
                             <li>Is hair transplantation a suitable solution for me?</li>
@@ -76,7 +76,7 @@
                             <li>What would be the cost of the procedure?</li>
                         </ul>
                         <p>At <b>Iconique</b>, during your first consultation, our surgeon will discuss the details of the procedure, precautions and risk factors with you.</p>
-                        <iframe width="100%" height="315" src="https://www.youtube.com/embed/4UFPjzP1RIw" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/4UFPjzP1RIw" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         
                         <h3 class="blog_heading">4. Which solution is best for you? Your available options:</h3>
                         <p>With androgenetic alopecia affecting so many people, there is no specific cure for this condition. Currently, there are few available treatment options including, natural remedies, lifestyle changes or a few drugs effective for minimizing the effect.</p>
@@ -86,20 +86,20 @@
                             <li><b>Follicular Unit Transplant (FUT)</b>: A transplant of the follicular grafts to the recipient site</li>
                             <li><b>Follicular Unit Extraction (FUE)</b>: Wherein individual follicular units are removed from the donor site to be transplanted into the recipient site.</li>
                         </ul>
-                        <p>Boosted FUE enables the creation of larger donor pools by harvesting follicles from areas other than the head (legs, arms, etc.). The main difference between FUT and FUE hair transplants is that in FUT the surgeon plants a strip of donor skin, whereas in FUE individual follicular units are excised directly from the scalp. FUE is considered more advantageous due to its 100% natural look, painless and quick treatment with faster recovery time. Because of minimal scarring, FUE is particularly suitable for people who like to keep their hair short.</p>
+                        <p>Boosted FUE enables the creation of larger donor pools by harvesting follicles from areas other than the head (legs, arms, etc.). The main difference between FUT and FUE hair transplants is that in FUT the surgeon plants a strip of donor skin, whereas in FUE individual follicular units are excised directly from the scalp. FUE is often preferred for its natural-looking results, minimal discomfort and faster recovery time. Because of minimal scarring, FUE is particularly suitable for people who like to keep their hair short.</p>
                         
                         <img src="images/hair-transplant.jpg" alt="Hair Transplant in Gurgaon" class="img-fluid">
                         
                         <h4 class="blog_heading">5. Let’s talk about some numbers: What is the cost of a hair transplant?</h4>
                         <p>The actual cost of a hair transplant treatment depends on various factors such as the skill and experience of the surgeon, technique used (FUT or FUE), types of equipment and reputation of the clinic. In Indian metro cities, the traditional FUT technique usually costs between <b>25 to 40 rupees per hair graft</b>. The advanced stitch less procedure (FUT technique) can cost anywhere between 40 to 100 rupees per graft. While an FUE treatment cost ranges from anywhere between <b>35 to 75 rupees per hair graft.</b></p>
-                        <p>At <b>Iconique</b>, we customize the treatment plans according to your specific needs. Our expert team ensures that you get the best results, with no further treatment required and very little post-surgery side effects. Dr. B K Garg takes care of the patient’s needs and gives the best feasible solution.</p>
+                        <p>At <b>Iconique</b>, we customize the treatment plans according to your specific needs. Our team plans the procedure to suit your needs and explains the expected recovery and possible side effects in advance. Dr. B K Garg takes care of the patient’s needs and gives the best feasible solution.</p>
                          
                         <h4 class="blog_heading">6. Know about the risks: What are the complications or risks of the surgery?</h4>
                         <p>A hair transplant is a surgical procedure with few risks involved.</p>
                         <p>The procedure is minimally invasive and done under local anesthesia. But patients may suffer from redness or swelling post-surgery. Your doctor will suggest antiseptic and soothing cream to relieve this inflammation and swelling in a few days.</p>
                         <p>Another concerning risk is hair growth which is non-uniform and in a non-aesthetic way. However, if your doctor is well trained and expert in the field, you do not have to worry about these risks.</p>
                         <p>Wounds from surgery may cause slight bleeding, itching or discomfort. Comparatively, the FUE process is less intrusive and your doctor will give you antibacterial cream to prevent any infection on the site.</p>
-                        <p>In a few cases, grafts may fall out and require repeat surgery. Sometimes, a patchy look may result if hair continues to thin out. If this happens, additional surgery may be required. That’s why it is important for you to approach a well-reputed clinic for the best service.</p>
+                        <p>In a few cases, grafts may fall out and require repeat surgery. Sometimes, a patchy look may result if hair continues to thin out. If this happens, additional surgery may be required. That’s why it is important for you to approach a well-reputed clinic for the service.</p>
                          
                         <h4 class="blog_heading">7. Does transplanted hair grow? The science behind hair plantation:</h4>
                         <p>One needs to understand the basic principles to recognize the possibilities and limitations of this procedure. In FUE, hair (the individual follicular units) is harvested from a donor site. The hair grafts are implanted into tiny slits (or incisions) in the balding recipient area. The mild trauma associated with this process can push the hairs into the resting phase of their growth cycle.</p>

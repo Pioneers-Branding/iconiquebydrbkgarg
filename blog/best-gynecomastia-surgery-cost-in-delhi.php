@@ -40,7 +40,7 @@
                         <br><br>
                         
 <p>Being a male, it is normal to feel embarrassed due to heavy breasts. Don’t worry, it is a common medical condition called Gynecomastia, (Male boobs) wherein the breasts get enlarged in men/boys. In this, the breast gland tissue increases in amount and can affect either one or both breasts. Sometimes, only fat increases at the breast area and not the tissue, this is called Pseudo Gynecomastia.</p>
-<p>Gynecomastia surgery is a very good option, but many people become reluctant to it when considering its cost, which lacks clarity to most. So, through this article, we will give you a glimpse of various aspects of Gynecomastia, the best Gynecomastia surgery in Delhi, the cost aspect of surgery, and the factors you should consider while analyzing the expenditure related to it.</p>
+<p>Gynecomastia surgery is a very good option, but many people become reluctant to it when considering its cost, which lacks clarity to most. So, through this article, we will give you a glimpse of various aspects of Gynecomastia, the Gynecomastia surgery in Delhi, the cost aspect of surgery, and the factors you should consider while analyzing the expenditure related to it.</p>
 
 <p>Three types of Gynecomastia surgery in Delhi have been identified based on the condition length:</p>
 <ol>
@@ -240,7 +240,7 @@ Please consult us for more details and a better understanding.</p>
 
 We at Iconique are very transparent with the cost structure and have treatment packages that include all applicable costs and all fees which will be incurred.<br>
 
-No hidden charges would be there. Schedule an appointment with us for the best Gynecomastia surgery in Delhi and receive premium care at the right price.</p>
+No hidden charges would be there. Schedule an appointment with us for the Gynecomastia surgery in Delhi and receive premium care at the right price.</p>
 
 
 <h2  class="blog_heading"> Factors affecting the cost of Gynecomastia surgery in Delhi</h2>
@@ -291,7 +291,7 @@ No hidden charges would be there. Schedule an appointment with us for the best G
 <li aria-level="1">Makes it easy to maintain a healthy weight: Since outdoor sports activities like running, jumping, brisk walking, swimming can be easily done without embarrassment and pain due to enlarged breasts, therefore maintaining a healthy lifestyle is easy after the Gynecomastia surgery.</li>
 <li aria-level="1">Reduced Back Pain: Sometimes there are complaints of back pain from those who have Gynecomastia, so surgery corrects the posture and improvement in back pain.</li>
 </ol>
-<p>If you are one of those, who are concerned about your overdeveloped breasts, then you are at the right place. We at Iconique, recognize the importance of excellent health and well-being of our patients and hence we believe in providing the best Gynecomastia surgery in Delhi NCR at the most affordable price. A customized and tailor-made treatment plan is provided according to your requirements, by highly qualified and well-experienced doctors and staff. Come and start your fitness journey with us.</p>
+<p>If you are one of those, who are concerned about your overdeveloped breasts, then you are at the right place. We at Iconique, recognize the importance of excellent health and well-being of our patients and aim to provide safe, ethical Gynecomastia surgery in Delhi NCR. A customized and tailor-made treatment plan is provided according to your requirements, by highly qualified and well-experienced doctors and staff. Come and start your fitness journey with us.</p>
 
 <h2  class="blog_heading"><strong>Gynecomastia Do's &amp; Don'ts</strong></h2>
 <p>After the surgical procedure, it is recommended to follow:</p>
@@ -309,7 +309,7 @@ No hidden charges would be there. Schedule an appointment with us for the best G
 <h2  class="blog_heading"><strong>Post-Operative Care</strong></h2>
 <p>The recovery period of Gynecomastia surgery in Delhi is critical to gaining the desired results. Your body requires time to heal from the surgical trauma exerted on it. Post-operative care is necessary as you might be observing discomfort and mild tightness up to four weeks which can impact your activity level. It is recommended to follow the do&rsquo;s and don&rsquo;ts by heart along with prescribed medications to achieve the desired goal with minimum complications.</p>
 <h2  class="blog_heading"><strong>Why Choose Dr. BK Garg</strong></h2>
-<p>Iconique by Dr. BK Garg is a renowned clinic located in Gurugram providing a customized approach to the patients by quoting their requirements and sharing knowledge so that you can make an informed decision. Dr. BK Garg has over 20 years of experience in plastic and cosmetic surgery and has been established as a pioneer in the aesthetics field. Every procedure and treatment is customized and caters to every patient for their specific needs. Visit the website for more information on facilities and services. Feel free to contact or book an appointment to experience a holistic treatment with a better look and feel.<br /><br /></p>
+<p>Iconique by Dr. BK Garg is a clinic located in Gurugram providing a customized approach to the patients by quoting their requirements and sharing knowledge so that you can make an informed decision. Dr. BK Garg has over 20 years of experience in plastic and cosmetic surgery and has been established as a pioneer in the aesthetics field. Every procedure and treatment is customized and caters to every patient for their specific needs. Visit the website for more information on facilities and services. Feel free to contact or book an appointment to experience a holistic treatment with a better look and feel.<br /><br /></p>
 
 </div>
                 </div>

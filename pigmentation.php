@@ -5,7 +5,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <title>Best Pigmentation Treatment In Gurgaon | Dr. Bk Garg</title>
-    <meta name="description" content="Dr. BK Garg is the best plastic surgeon who offers safe and  Best Pigmentation Treatment In Gurgaon for a hyper-pigmented or hypo-pigmented skin.">
+    <meta name="description" content="Dr. BK Garg is a plastic surgeon who offers safe and  Best Pigmentation Treatment In Gurgaon for a hyper-pigmented or hypo-pigmented skin.">
     <?php include 'header.php';?>
   </head>
   <body>
@@ -29,39 +29,7 @@
       
     </div>
 
-    <section class="why_choose">
-      <div class="container">
-        <div class="text_heading">
-          <h2>Pigmentation Before After</h2>
-        </div>
-        <div class="row row_box">
-          <div class="col-md-6 col-12">
-            <div class="box_img tummy">
-                <img src="images/services/pigmentation_1.png" alt="Pigmentation" class="img-fluid">
-            </div>
-          </div>
-
-          <div class="col-md-6 col-12">
-            <div class="box_img tummy">
-                <img src="images/services/pigmentation_2.png" alt="Pigmentation" class="img-fluid">
-            </div>
-          </div>
-
-        </div>
-        <div class="box_rating">
-        <p class="para">“I’ve been visiting Iconique for over a year now for a course of laser hair removal and facials, staff are always warm and welcoming, Dr. Garg  was fantastic at talking through the treatments and answering all of my questions.”</p>
-        <div class="star-rating">
-        <ul class="list-inline">
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-        </ul>
-      </div>
-        </div>
-      </div>
-    </section>
+    <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
      <section class="procedure_area">
       <div class="container">
        <!--  <div class="text_heading">
@@ -93,9 +61,9 @@
           <h2 class="head_h2">How we treat pigmentation</h2>
         </div>
         <p class="big_alpha" style="text-align: justify;">
-            We offer three procedures to treat pigmentation. Under the leadership of Dr. B K Garg, one of the best cosmetic surgeons, we provide excellent results in the most comfortable environment. Dr, Garg treats all the patients with great compassion. His extensive experience and exceptional skills with the newest technology give him an edge over others. Dr. Garg meticulously analyses your skin and general medical condition to decide upon the most suitable treatment. He would discuss the details with you and answer all your queries to satisfaction.<br><br>
+            We offer three procedures to treat pigmentation. Under the leadership of Dr. B K Garg, one of the experienced cosmetic surgeons, we provide excellent results in the most comfortable environment. Dr, Garg treats all the patients with great compassion. His extensive experience and exceptional skills with the newest technology give him an edge over others. Dr. Garg meticulously analyses your skin and general medical condition to decide upon the most suitable treatment. He would discuss the details with you and answer all your queries to satisfaction.<br><br>
             • Q-switch ND Yag<br>
-            In this treatment, we use a non-ablative ND Yag laser in the Q switch mode. The laser is mild to your skin and targets the dermis layer. It heats the skin and breaks the melanin-producing cells apart. These cells are flushed through your body by your immune system. It also promotes collagen production and provides natural results. The procedure is absolutely painless and needs no rest time.<br>
+            In this treatment, we use a non-ablative ND Yag laser in the Q switch mode. The laser is mild to your skin and targets the dermis layer. It heats the skin and breaks the melanin-producing cells apart. These cells are flushed through your body by your immune system. It also promotes collagen production and provides natural results. The procedure usually causes only mild discomfort and needs little or no rest time.<br>
             • Carbon Laser facial<br>
             This is a newer procedure that is also called the charcoal facial. It uses the pollutant absorbing property of charcoal. A layer of carbon in liquid form is applied to your face. It penetrates your skin and reaches deep into the pores. A non-ablative laser is used to blast away the carbon. This also destroys the contamination attached to it. It is highly beneficial for oily skin. It is considered to remove blackheads and dead skin cells and reduce pore size. You get firmer, smoother and even-toned skin.<br>
             • Chemical peel<br>
@@ -169,9 +137,9 @@
           <h2 class="head_h">How we treat pigmentation</h2>
         </div>
         <p class="big_alpha" style="text-align: justify;">
-            We offer three procedures to treat pigmentation. Under the leadership of Dr. B K Garg, one of the best cosmetic surgeons, we provide excellent results in the most comfortable environment. Dr, Garg treats all the patients with great compassion. His extensive experience and exceptional skills with the newest technology give him an edge over others. Dr. Garg meticulously analyses your skin and general medical condition to decide upon the most suitable treatment. He would discuss the details with you and answer all your queries to satisfaction.<br><br>
+            We offer three procedures to treat pigmentation. Under the leadership of Dr. B K Garg, one of the experienced cosmetic surgeons, we provide excellent results in the most comfortable environment. Dr, Garg treats all the patients with great compassion. His extensive experience and exceptional skills with the newest technology give him an edge over others. Dr. Garg meticulously analyses your skin and general medical condition to decide upon the most suitable treatment. He would discuss the details with you and answer all your queries to satisfaction.<br><br>
             • Q-switch ND Yag<br>
-            In this treatment, we use a non-ablative ND Yag laser in the Q switch mode. The laser is mild to your skin and targets the dermis layer. It heats the skin and breaks the melanin-producing cells apart. These cells are flushed through your body by your immune system. It also promotes collagen production and provides natural results. The procedure is absolutely painless and needs no rest time.<br>
+            In this treatment, we use a non-ablative ND Yag laser in the Q switch mode. The laser is mild to your skin and targets the dermis layer. It heats the skin and breaks the melanin-producing cells apart. These cells are flushed through your body by your immune system. It also promotes collagen production and provides natural results. The procedure usually causes only mild discomfort and needs little or no rest time.<br>
             • Carbon Laser facial<br>
             This is a newer procedure that is also called the charcoal facial. It uses the pollutant absorbing property of charcoal. A layer of carbon in liquid form is applied to your face. It penetrates your skin and reaches deep into the pores. A non-ablative laser is used to blast away the carbon. This also destroys the contamination attached to it. It is highly beneficial for oily skin. It is considered to remove blackheads and dead skin cells and reduce pore size. You get firmer, smoother and even-toned skin.<br>
             • Chemical peel<br>
@@ -200,36 +168,7 @@
       </div>
     </section>
 
-    <section class="review new_review">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-5"></div>
-          <div class="col-md-7">
-            <div class="box">
-              <p>“I’ve been visiting Iconique for over a year now for a course
-oflaser hair removal and facials, staff are always warm and
-welcoming, Dr. Garg was fantastic at talking through the
-treatments and answering all of my questions.”
-</p>
-<h5><b>- Anisha Garg</b></h5>
-<div class="star-rating">
-        <ul class="list-inline">
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star-o"></i></li>
-        </ul>
-      </div>
-
-      <a href="#" class="learn_more">All Review <span class="fa fa-chevron-right icons"></span></a>
-            </div>
-            
-          </div>
-        </div>
-      </div>
-      
-    </section>
+    <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
     <section class="box_schedule">
       <div class="container">
         <div class="box_shedule_content">

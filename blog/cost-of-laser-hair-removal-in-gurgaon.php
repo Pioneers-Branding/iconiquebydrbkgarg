@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <title> Best Laser Hair Removal Cost in Gurgaon| Iconique By Dr.BK Garg </title>
+        <title> Laser Hair Removal Cost in Gurgaon| Iconique By Dr.BK Garg </title>
         <meta name="description" content="Get rid of unwanted hairs now, at the best affordable price. The cost of Laser Hair Removal treatment in gurgaon at Dr.BK Garg clinic is affordable.">
         <?php include "header.php";?>
     </head>
@@ -42,7 +42,7 @@
 
                         <h3 class="blog_heading"> What is Laser Hair Removal Treatment? </h3>
                         <p>Laser Hair Removal Treatment can be looked at as a medical procedure that removes unwanted hair from the body using a concentrated beam of light. The laser light works by getting absorbed in the melanin of the hair which ends up damaging the hair follicles of the hair. The light energy works by getting converted into heat and ends up burning the roots of the hair. The damage caused to the hair follicle results in delayed growth in the hair.</p>
-                        <p>The Laser Hair removal works the best in delaying the hair growth of a person and does not necessarily result in permanent hair removal on the body of a person. There are multiple hair removal treatments needed for getting the hair removed which is then followed by other sittings that are also referred to as maintenance treatment. Laser Hair removal works the best for people who have light skin with the combination of dark hair. However, there are now technologies that have elevated the quality of laser hair removal even for dark-skinned people. Some clinics have the best laser hair removal treatment in Gurgaon and people can get their hands on the services by swinging in.</p>
+                        <p>The Laser Hair removal works the best in delaying the hair growth of a person and does not necessarily result in permanent hair removal on the body of a person. There are multiple hair removal treatments needed for getting the hair removed which is then followed by other sittings that are also referred to as maintenance treatment. Laser Hair removal works the best for people who have light skin with the combination of dark hair. However, there are now technologies that have elevated the quality of laser hair removal even for dark-skinned people. Some clinics have the laser hair removal treatment in Gurgaon and people can get their hands on the services by swinging in.</p>
                         <p>Laser treatment can be performed only once people have the best knowledge and training regarding the medical procedure that needs to be performed. The laser hair removal in Gurgaon has people with the best expertise and certification who have experience in the field for years. The customers no longer have to worry about regrown hair or ingrown hair as the experts are supervised by the best of doctors with extensive experience in clinical and cosmetic dermatology.</p>
 
                         <h3 class="blog_heading"> How Much Does Laser Hair Removal Cost in Gurgaon? </h3>
@@ -55,7 +55,7 @@
                         <p><b>Bikini Line Area:</b> The cost of laser hair removal in Gurgaon for Bikini area can vary from Rs. 9,000 and can go upto Rs 11,000. This session includes getting rid of the area that lies outside the bikini and can end up making a person feel confident during holidays.</p>
                         <p><b>Legs:</b> This package includes the cost of getting the hair lasered from the lower or upper legs including the hips. The cost of laser hair removal in Gurgaon can vary from Rs,10,000 and can go upto Rs 15,000. If you are someone who has harsh hair on the legs, the cost supposedly goes up.</p>
                         <p><b>Upper Body Hair Removal Cost:</b> The treatment of the session varies from Rs. 18,000 to Rs 20,000 and the package includes chest, upper back, abdomen, forearms, shoulders and lower back.</p>
-                        <p><b>Full Body Laser Hair Removal Cost:</b> The cost of laser hair removal in Gurgaon for the full-body comes with a huge discount. One session of laser hair removal in Gurgaon can start from Rs. 32,000 and can go upto Rs. 48,000.</p>
+                        <p><b>Full Body Laser Hair Removal Cost:</b> Full-body laser hair removal is usually priced as a package. One session of laser hair removal in Gurgaon can start from Rs. 32,000 and can go upto Rs. 48,000.</p>
 
                         <h3 class="blog_heading"> Laser Hair Removal Packages (Cost per Session) in Gurgaon </h3>
                         <p>If you look at the average cost of laser hair removal in Gurgaon, the package starts from Rs. 15,000 and can go upto Rs. 48,000. There is no static rate when it comes to laser hair removal in Gurgaon. The cost varies from one patient to another and largely depends on the surface area of a person that we are dealing with. Before getting to know the laser package of a person, experts often examine the skin type of the person along with the type of hair that grows on the skin. After analysing all the factors that can affect the Laser treatment cost, they move further by giving you the actual cost of the entire laser package that you are opting for. Everybody's area is different and that is why it has a different price line.</p>

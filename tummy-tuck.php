@@ -5,7 +5,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <title>Tummy Tuck In Gurgaon | Tummy Tuck Surgery Cost |Dr Bk Garg</title>
-    <meta name="description" content="Get Tummy Tuck Surgery In Gurgaon With Dr. Bk Garg. Dr. Bk Garg Is The Best Surgeon For A Tummy Tuck In Gurgaon. Book Appointment or Call Now !!!">
+    <meta name="description" content="Get Tummy Tuck Surgery In Gurgaon With Dr. Bk Garg. Dr. Bk Garg Is A Surgeon For A Tummy Tuck In Gurgaon. Book Appointment or Call Now !!!">
     <meta name="keywords" content="tummy tuck in gurgaon">
 <?php include 'header.php';?>
   </head>
@@ -31,39 +31,7 @@
       
     </div>
 
-    <section class="why_choose">
-      <div class="container">
-        <div class="text_heading">
-          <h2>Tummy Tuck Before After</h2>
-        </div>
-        <div class="row row_box">
-          <div class="col-md-6 col-12">
-            <div class="box_img tummy">
-                <img src="images/services/tummy_tuck_1.png" alt="Tummy Tuck in Gurgaon" class="img-fluid">
-            </div>
-          </div>
-
-          <div class="col-md-6 col-12">
-            <div class="box_img tummy">
-                <img src="images/services/tummy_tuck_2.png" alt="Tummy Tuck Surgery in Gurgaon" class="img-fluid">
-            </div>
-          </div>
-
-        </div>
-        <div class="box_rating">
-        <p class="para">“I’ve been visiting Iconique for over a year now for a course of laser hair removal and facials, staff are always warm and welcoming, Dr. Garg  was fantastic at talking through the treatments and answering all of my questions.”</p>
-        <div class="star-rating">
-        <ul class="list-inline">
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-        </ul>
-      </div>
-        </div>
-      </div>
-    </section>
+    <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
     <section class="procedure_area">
       <div class="container">
        <!--  <div class="text_heading">
@@ -130,7 +98,7 @@
   <p>After the procedure, you may be required to stay overnight in the hospital. Follow all your surgeon’s instructions and take care of the sutures and bandages in a proper way. Also, sit or sleep in a proper position as guided by the doctor to help ease the pain. Regular medications and follow-up checkups are equally important. Also, do not perform any kind of strenuous activity for at least six to seven weeks.</p>
     
     <div>
-        <iframe width="100%" height="500"  src="https://www.youtube.com/embed/DcY0fdr_NQA" title="Top 10 Tummy Tuck Questions Answered! | Abdominoplasty | Iconique by Dr. BK Garg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe width="100%" height="500"  src="https://www.youtube-nocookie.com/embed/DcY0fdr_NQA" title="Top 10 Tummy Tuck Questions Answered! | Abdominoplasty | Iconique by Dr. BK Garg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div>
     
       </div>
@@ -249,7 +217,7 @@
                                     <div class="text_heading">
                                         <h2 class="head_h2">Where is tummy tuck the cheapest?</h2>
                                     </div>
-                                    <p class="big_alpha" style="text-align: justify;">India offers cost-effective tummy tuck procedures at its state-of-the-art clinics. India houses some of the best plastic and cosmetic surgeons who give precise and effective results with broad expertise and vast experience. Iconique by Dr. BK Garg is a must-visit for a tummy tuck in Gurgaon, who ensures you patient-centric, result-oriented treatments with good post-surgery care and recovery. </p>
+                                    <p class="big_alpha" style="text-align: justify;">India offers cost-effective tummy tuck procedures at its state-of-the-art clinics. India houses some of the plastic and cosmetic surgeons who give precise and effective results with broad expertise and vast experience. Iconique by Dr. BK Garg is a must-visit for a tummy tuck in Gurgaon, who ensures you patient-centric, result-oriented treatments with good post-surgery care and recovery. </p>
                                 </div>
                             </div>
                        </div>
@@ -259,11 +227,9 @@
                     <section class="procedure_area">
                         <div class="container">
                             <div class="row">
+                                <div class="col-xs-12 col-md-6"><!-- Removed (NMC compliance, Nov 2026): patient testimonial videos --></div>
                                 <div class="col-xs-12 col-md-6">
-                                    <iframe width="100%" height="300" src="https://www.youtube.com/embed/lLMTAtatT1Q" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                                </div>
-                                <div class="col-xs-12 col-md-6">
-                                    <iframe width="100%" height="300" src="https://www.youtube.com/embed/DcY0fdr_NQA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                                    <iframe width="100%" height="300" src="https://www.youtube-nocookie.com/embed/DcY0fdr_NQA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                                 </div>
                             </div>
                         </div>
@@ -394,36 +360,7 @@
       </div>
     </section>
 
-    <section class="review new_review">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-5"></div>
-          <div class="col-md-7">
-            <div class="box">
-              <p>“I’ve been visiting Iconique for over a year now for a course
-oflaser hair removal and facials, staff are always warm and
-welcoming, Dr. Garg was fantastic at talking through the
-treatments and answering all of my questions.”
-</p>
-<h5><b>- Anisha Garg</b></h5>
-<div class="star-rating">
-        <ul class="list-inline">
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star-o"></i></li>
-        </ul>
-      </div>
-
-      <a href="#" class="learn_more">All Review <span class="fa fa-chevron-right icons"></span></a>
-            </div>
-            
-          </div>
-        </div>
-      </div>
-      
-    </section>
+    <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
 
         <section class="procedure_area">
           <div class="container">

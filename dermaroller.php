@@ -5,7 +5,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <title>Dermaroller/ Micro Needling | Cost,Side-Effect| Dr. Bk Garg</title>
-    <meta name="description" content="Dermaroller therapy helps you  to get rid of scars, reduces pores, treat acne and improve skin health. Dr. BK Garg is the best dermatologist in dlf phase 4.">
+    <meta name="description" content="Dermaroller therapy helps you  to get rid of scars, reduces pores, treat acne and improve skin health. Dr. BK Garg is a dermatologist in dlf phase 4.">
      <?php include 'header.php';?>
   </head>
   <body>
@@ -104,7 +104,7 @@
             ● People having wrinkle issues.
         </p>
         <div>
-            <iframe width="100%" height="500"  src="https://www.youtube.com/embed/6foDo-WTP2k" title="Derma Rolling for Hair Regrowth | कब Dermaroller का प्रयोग करना चाहिए और कब नहीं करना चाहिए" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <iframe width="100%" height="500"  src="https://www.youtube-nocookie.com/embed/6foDo-WTP2k" title="Derma Rolling for Hair Regrowth | कब Dermaroller का प्रयोग करना चाहिए और कब नहीं करना चाहिए" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
 </div>
 </div>
@@ -125,7 +125,7 @@
                 <h2 class="head_h2">Cost of Derma Roller Treatment</h2>
             </div>
             <p class="big_alpha" style="text-align: justify;">
-                The cost depends on a few factors like the condition of the skin, affected surface area, how often you’ve to get the treatment done. This procedure is considered to be one of the most feasible ones in the market right now. Dr. B K Garg takes care of your budget and needs altogether. It is painless, efficient and effective. 
+                The cost depends on a few factors like the condition of the skin, affected surface area, how often you’ve to get the treatment done. This procedure is considered to be one of the most feasible ones in the market right now. Dr. B K Garg takes care of your budget and needs altogether. It is generally well tolerated. 
             </p>
         </div>
     </div>
@@ -145,7 +145,7 @@
                 <h2 class="head_h2">Side effects of Derma Roller Treatment</h2>
             </div>
             <p class="big_alpha" style="text-align: justify;">
-                There are no side effects whatsoever on most people. Though there are chances that it might cause some bleeding or other infection in people with sensitive skin. However, with appropriate measures and precautions and under the guidance of experts, it is a completely safe procedure. Therefore, it is advised that you visit an expert like Dr. BK Garg so that you never have to worry about the side effects.
+                Most people experience only mild, temporary side effects. Though there are chances that it might cause some bleeding or other infection in people with sensitive skin. However, with appropriate measures and precautions and under the guidance of experts, it is a completely safe procedure. Therefore, it is advised that you visit an expert like Dr. BK Garg so that you never have to worry about the side effects.
             </p>
         </div>
     </div>
@@ -191,7 +191,7 @@
                                     <h2 class="head_h">Cost of Derma Roller Treatment</h2>
                                 </div>
                                 <p>
-                                    The cost depends on a few factors like the condition of the skin, affected surface area, how often you’ve to get the treatment done. This procedure is considered to be one of the most feasible ones in the market right now. Dr. B K Garg takes care of your budget and needs altogether. It is painless, efficient and effective. 
+                                    The cost depends on a few factors like the condition of the skin, affected surface area, how often you’ve to get the treatment done. This procedure is considered to be one of the most feasible ones in the market right now. Dr. B K Garg takes care of your budget and needs altogether. It is generally well tolerated. 
                                 </p>
                             </div>
                         </div>
@@ -217,7 +217,7 @@
                                     <h2 class="head_h">Side effects of Derma Roller Treatment</h2>
                                 </div>
                                 <p>
-                                    There are no side effects whatsoever on most people. Though there are chances that it might cause some bleeding or other infection in people with sensitive skin. However, with appropriate measures and precautions and under the guidance of experts, it is a completely safe procedure. Therefore, it is advised that you visit an expert like Dr. BK Garg so that you never have to worry about the side effects.
+                                    Most people experience only mild, temporary side effects. Though there are chances that it might cause some bleeding or other infection in people with sensitive skin. However, with appropriate measures and precautions and under the guidance of experts, it is a completely safe procedure. Therefore, it is advised that you visit an expert like Dr. BK Garg so that you never have to worry about the side effects.
                                 </p>
                             </div>
                         </div>
@@ -228,36 +228,7 @@
       </div>
     </section>
 
-    <section class="review new_review">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-5"></div>
-          <div class="col-md-7">
-            <div class="box">
-              <p>“I’ve been visiting Iconique for over a year now for a course
-oflaser hair removal and facials, staff are always warm and
-welcoming, Dr. Garg was fantastic at talking through the
-treatments and answering all of my questions.”
-</p>
-<h5><b>- Anisha Garg</b></h5>
-<div class="star-rating">
-        <ul class="list-inline">
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star-o"></i></li>
-        </ul>
-      </div>
-
-      <a href="#" class="learn_more">All Review <span class="fa fa-chevron-right icons"></span></a>
-            </div>
-            
-          </div>
-        </div>
-      </div>
-      
-    </section>
+    <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
     <section class="box_schedule">
       <div class="container">
         <div class="box_shedule_content">

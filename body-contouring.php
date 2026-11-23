@@ -5,7 +5,7 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
         <title>Best Body Contouring Treatment | Dr. Bk Garg</title>
-        <meta name="description" content="Dr. BK Garg provides various body contouring treatment depending upon the condition. Consult the best dermatologist in DLF PHASE 4.">
+        <meta name="description" content="Dr. BK Garg provides various body contouring treatment depending upon the condition. Consult a dermatologist in DLF PHASE 4.">
         <?php include 'header.php';?>
     </head>
     <body>
@@ -25,37 +25,7 @@
                 </div>
             </div>
         </div>
-        <section class="why_choose" style="margin-top: -70px;">
-            <div class="container">
-                <div class="text_heading">
-                    <h2>Body Contouring Before After</h2>
-                </div>
-                <div class="row row_box">
-                    <div class="col-md-6 col-12">
-                        <div class="box_img tummy">
-                            <img src="images/services/body_contouring_1.png" alt="body contouring" class="img-fluid">
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-12">
-                        <div class="box_img tummy">
-                            <img src="images/services/body_contouring_2.png" alt="body contouring" class="img-fluid">
-                        </div>
-                    </div>
-                </div>
-                <div class="box_rating">
-                    <p class="para">“I’ve been visiting Iconique for over a year now for a course of laser hair removal and facials, staff are always warm and welcoming, Dr. Garg  was fantastic at talking through the treatments and answering all of my questions.”</p>
-                    <div class="star-rating">
-                        <ul class="list-inline">
-                            <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                            <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                            <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                            <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                            <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
+        <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
         <section class="procedure_area">
             <div class="container">
                 <!--<div class="text_heading">
@@ -206,38 +176,14 @@
                 </div>
             </div>
         </section>
-        <section class="review new_review">
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-5"></div>
-                    <div class="col-md-7">
-                        <div class="box">
-                            <p>
-                                “I’ve been visiting Iconique for over a year now for a course of laser hair removal and facials, staff are always warm and welcoming, Dr. Garg was fantastic at talking through the treatments and answering all of my questions.”
-                            </p>
-                            <h5><b>- Anisha Garg</b></h5>
-                            <div class="star-rating">
-                                <ul class="list-inline">
-                                    <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                                    <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                                    <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                                    <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                                    <li class="list-inline-item"><i class="fa fa-star-o"></i></li>
-                                </ul>
-                            </div>
-                            <a href="#" class="learn_more">All Review <span class="fa fa-chevron-right icons"></span></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+        <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
 
         <section class="procedure_area">
             <div class="container">
                 <div class="row">
                     <div class="col-md-3 col-xs-12"></div>
                     <div class="col-md-6 col-xs-12">
-                      <center><iframe width="100%" height="350" src="https://www.youtube.com/embed/najTADxGLpc" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></center>
+                      <center><iframe width="100%" height="350" src="https://www.youtube-nocookie.com/embed/najTADxGLpc" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></center>
                     </div>
                     <div class="col-md-3 col-xs-12"></div>
                 </div>

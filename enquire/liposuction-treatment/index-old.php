@@ -28,8 +28,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     </head>
     <body>
         
-     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M8RFWT4"
-    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+     
         
         <!--<div id="fixed-social">-->
         <!--  <div>-->
@@ -365,7 +364,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                 
                         <!--            <div class="col-lg-12 text-center">-->
                         <!--                <div class="embed-responsive embed-responsive-16by9 mt-10">-->
-                        <!--                    <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/hkOrvP4Fdac " frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>-->
+                        <!--                    <iframe class="embed-responsive-item" src="https://www.youtube-nocookie.com/embed/hkOrvP4Fdac " frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>-->
                         <!--                </div>-->
                         <!--            </div>-->
                                    
@@ -568,7 +567,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <!--            <div class="col-sm-3"></div>-->
             <!--            <div class="col-sm-6 mt-20">-->
             <!--                <div class="embed-responsive embed-responsive-16by9">-->
-            <!--                    <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/NK1TRycLOwo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>-->
+            <!--                    <iframe class="embed-responsive-item" src="https://www.youtube-nocookie.com/embed/NK1TRycLOwo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>-->
             <!--                </div>-->
             <!--            </div>-->
             <!--            <div class="col-sm-3"></div>-->

@@ -3,7 +3,7 @@
          <div class="box_info">
               <div class="row box_row_main"> 
                   <div class="col-md-6"> 
-                     <img src="https://www.iconiquebydrbkgarg.com/images/logo-w.png" alt="best plastic surgeon in gurgaon" class="img-fluid"> 
+                     <img src="https://www.iconiquebydrbkgarg.com/images/logo-w.png" alt="plastic surgeon in gurgaon" class="img-fluid"> 
                   </div>
                   <div class="col-md-6"> 
                      <div class="help_box">
@@ -21,15 +21,15 @@
         </div>
     </div>
  </section> 
- <a class="online_consult mwidth60" href="https://www.iconiquebydrbkgarg.com/online-consultation"><img src="https://www.iconiquebydrbkgarg.com/online_consultation_icon.png" alt="best plastic surgeon in gurgaon" ></a>
+ <a class="online_consult mwidth60" href="https://www.iconiquebydrbkgarg.com/online-consultation"><img src="https://www.iconiquebydrbkgarg.com/online_consultation_icon.png" alt="plastic surgeon in gurgaon" ></a>
  <a href="https://wa.me/919818152059?text=Hi"> <span id="whatsapp" class="fa fa-whatsapp"></span> </a> 
- <a href="https://www.iconiquebydrbkgarg.com/appointment.php"> <span id="appointment"><img src="https://www.iconiquebydrbkgarg.com/images/book.jpeg" alt="best plastic surgeon in gurgaon"></span> </a>
+ <a href="https://www.iconiquebydrbkgarg.com/appointment.php"> <span id="appointment"><img src="https://www.iconiquebydrbkgarg.com/images/book.jpeg" alt="plastic surgeon in gurgaon"></span> </a>
  <footer> 
      <div class="container"> 
          <div class="row"> 
                 <div class="col-md-4">
                     <div class="img_footer"> 
-                      <img src="https://www.iconiquebydrbkgarg.com/images/footer-logo.png" alt="best plastic surgeon in gurgaon" class="img-fluid"> 
+                      <img src="https://www.iconiquebydrbkgarg.com/images/footer-logo.png" alt="plastic surgeon in gurgaon" class="img-fluid"> 
                     </div>
                     <p>Call us to book a consultation: 9818152059</p><p>G 16, Sushant Lok 2, Near Hong Kong Bazar, Sector 57, Gurugram 122002<p>A- 13, Pamposh Enclave , Next to GK 1, New Delhi 110048</p></p>
                     <ul class="link_social"> 
@@ -65,13 +65,14 @@
                     <p>iconiquebydrbkgarg.com <?php date_default_timezone_set('Asia/Calcutta'); echo date('Y') ?> © All rights reserved. <br>Company number 9818152059</p>
                 </div>
                 <div class="col-md-6 right_text"> 
-                    <p class="fright" ><a href="disclaimer.php">Disclaimer</a> | Designed by <a href="hhttps://brandingpioneers.com/">Branding Pioneers</a></p>
+                    <p class="fright" ><a href="https://www.iconiquebydrbkgarg.com/privacy-policy.php">Privacy Policy</a> | <a href="https://www.iconiquebydrbkgarg.com/disclaimer.php">Disclaimer</a> | Designed by <a href="https://brandingpioneers.com/">Branding Pioneers</a></p>
                 </div>
             </div>
         </div>
     </div>
     
-    <script>var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();(function(){var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];s1.async=true;s1.src='https://embed.tawk.to/5dde76e0d96992700fc98122/default';s1.charset='UTF-8';s1.setAttribute('crossorigin','*');s0.parentNode.insertBefore(s1,s0);})();</script> 
+    <?php include_once __DIR__ . '/compliance/footer.php'; ?>
+    <script>var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();(window.ickOnConsent||function(){})('f',function(){var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];s1.async=true;s1.src='https://embed.tawk.to/5dde76e0d96992700fc98122/default';s1.charset='UTF-8';s1.setAttribute('crossorigin','*');s0.parentNode.insertBefore(s1,s0);});</script> 
     <script src="https://www.code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script> 
    
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script> 

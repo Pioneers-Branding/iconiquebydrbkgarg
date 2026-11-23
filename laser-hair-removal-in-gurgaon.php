@@ -23,7 +23,7 @@
         <section class="blog_divider">
             <div class="container">
                 <div class="box_right_blog1">
-                    <div style="text-align: center; padding: 10px 0px; font-weight: 600;">“Know about the Procedure & What to Expect from the best Plastic Surgeon” ~ Dr. B. K. Garg</div>
+                    <div style="text-align: center; padding: 10px 0px; font-weight: 600;">“Know about the Procedure & What to Expect from a Plastic Surgeon” ~ Dr. B. K. Garg</div>
                     <img src="images/laser-hair-banner.png" alt="Laser Hair Removal in Gurgaon" class="img-fluid">
                     <div class="inner_text_blog">
                         <p><b>“Stay Party Ready Anytime, Anywhere with Complete Laser Hair Removal” ~ Dr. B. K. Garg</b></p>
@@ -68,7 +68,7 @@
                         <p>Your dermatologist may suggest special numbing gel to apply on the area before treatment. This makes the process more comfortable for you.</p>
                         <p>By carefully following these instructions you will help minimize the side effects and get longer-lasting effects.</p>
                          
-                        <iframe width="100%" height="315" src="https://www.youtube.com/embed/rxWctmUGcXI" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/rxWctmUGcXI" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         
                         <h3 class="blog_heading">4. How long does laser hair removal take to see results? What happens after the first laser hair removal session? How many sessions are needed?</h3>
                         <p>Laser hair removal works when the hair is in its active growth rate. Different parts of the body have different growth cycles and growth rates, and therefore it could take longer or shorter depending on which area you're treating.</p>
@@ -99,7 +99,7 @@
                             <li><b>Arms</b> (₹7,000 to ₹14,500) – This package will include arms (upper and lower).</li>
                             <li><b>Bikini</b> (₹3,000 to ₹7,000) – Private part/pubic hair removal packages will include a bikini line.</li>
                             <li><b>Legs</b> (₹11,000 to ₹21,000) – It will consist of cost for removal of hair on upper or lower legs and hips.</li>
-                            <li><b>Full Body</b> (₹32,000 to ₹55,000) – A full body package will include all the above areas of the body. Many clinics offer full body hair removal treatment with attractive discounts.</li>
+                            <li><b>Full Body</b> (₹32,000 to ₹55,000) – A full body package will include all the above areas of the body. Many clinics offer full body hair removal as a package.</li>
                         </ul>
                         <p>Treating a larger area will require more time and hence the increased cost. You will be surprised to know that the laser hair removal cost in Gurgaon is much more affordable than many other cities. Laser hair removal is rarely covered by insurance. Most insurance companies deny the claim by arguing that the procedure is aesthetic in nature and not a medical requirement.</p>
                         <p>At Iconique, our specialist Dr. Garg has two decades of experience in the domain of cosmetic surgery. Dr. BK Garg is a prominent face in the field of plastic, aesthetic, reconstructive and hair transplant surgery in India. He believes that aesthetic surgery is a balance of science and art. His passion for cosmetic surgery and a high sense of aesthetics adds great value to his results.</p>

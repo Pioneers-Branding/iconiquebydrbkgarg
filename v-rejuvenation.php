@@ -5,7 +5,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <title>Best Laser Vaginal Rejuvenation Treatment In Dlf Phase 4</title>
-    <meta name="description" content="Get the best and affordable vaginal rejuvenation treatment in DLF Phase 4 by Dr. BK Garg. Dr. BK Garg use the latest technology and provides painless treatment.">
+    <meta name="description" content="Get the best and affordable vaginal rejuvenation treatment in DLF Phase 4 by Dr. BK Garg. Dr. BK Garg uses modern technology to keep discomfort to a minimum.">
     <!-- Bootstrap CSS -->
     <?php include 'header.php';?>
   </head>
@@ -109,7 +109,7 @@
                 This is an aesthetic technique in which radiofrequency is used to heat the skin to stimulate cutaneous collagen and acid production to improve the look and structure of the vagina. This process induces tissue remodeling and the production of elastin. This technique needs sedation during the procedure.
             </p>
             <div>
-                <iframe  width="100%" height="500" src="https://www.youtube.com/embed/yXNHGorGaqM" title="Vaginal Tightness : Loose Vagina को Tight करे | How to Tighten Loose Vagina" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <iframe  width="100%" height="500" src="https://www.youtube-nocookie.com/embed/yXNHGorGaqM" title="Vaginal Tightness : Loose Vagina को Tight करे | How to Tighten Loose Vagina" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             </div>
         </div>
     </div>
@@ -130,7 +130,7 @@
                     <h2 class="head_h2">Cost of Vaginal Tightening</h2>
                 </div>
                 <p class="big_alpha" style="text-align: justify;">
-                    The cost of vaginal tightening depends on where the client is getting it done and which procedure she is comfortable with. Dr. B K Garg ensures that everyone gets the best treatment that suits the situation. The cost of the whole procedure is available at the most affordable prices is comparatively lower when compared to the other clinics. The prices will depend on the number of sessions required for the complete procedure. The condition of the vagina, skin type and how much work has to be done in order to achieve the desired result.
+                    The cost of vaginal tightening depends on where the client is getting it done and which procedure she is comfortable with. Dr. B K Garg ensures that everyone gets the best treatment that suits the situation. The cost of the procedure is explained in detail at your consultation. The prices will depend on the number of sessions required for the complete procedure. The condition of the vagina, skin type and how much work has to be done in order to achieve the desired result.
                 </p>
             </div>
         </div>
@@ -201,7 +201,7 @@
           <h2 class="head_h">Cost of Vaginal Tightening</h2>
         </div>
         <p>
-            The cost of vaginal tightening depends on where the client is getting it done and which procedure she is comfortable with. Dr. B K Garg ensures that everyone gets the best treatment that suits the situation. The cost of the whole procedure is available at the most affordable prices is comparatively lower when compared to the other clinics. The prices will depend on the number of sessions required for the complete procedure. The condition of the vagina, skin type and how much work has to be done in order to achieve the desired result.
+            The cost of vaginal tightening depends on where the client is getting it done and which procedure she is comfortable with. Dr. B K Garg ensures that everyone gets the best treatment that suits the situation. The cost of the procedure is explained in detail at your consultation. The prices will depend on the number of sessions required for the complete procedure. The condition of the vagina, skin type and how much work has to be done in order to achieve the desired result.
         </p>
                          </div>
                        </div>
@@ -212,36 +212,7 @@
       </div>
     </section>
 
-    <section class="review new_review">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-5"></div>
-          <div class="col-md-7">
-            <div class="box">
-              <p>“I’ve been visiting Iconique for over a year now for a course
-oflaser hair removal and facials, staff are always warm and
-welcoming, Dr. Garg was fantastic at talking through the
-treatments and answering all of my questions.”
-</p>
-<h5><b>- Anisha Garg</b></h5>
-<div class="star-rating">
-        <ul class="list-inline">
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star-o"></i></li>
-        </ul>
-      </div>
-
-      <a href="#" class="learn_more">All Review <span class="fa fa-chevron-right icons"></span></a>
-            </div>
-            
-          </div>
-        </div>
-      </div>
-      
-    </section>
+    <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
     <section class="box_schedule">
       <div class="container">
         <div class="box_shedule_content">

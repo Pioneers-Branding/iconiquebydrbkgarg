@@ -1,5 +1,6 @@
 <html>
     <head>
+<?php include_once __DIR__ . '/compliance/consent-head.php'; ?>
         
         <style>
             .box {
@@ -80,5 +81,6 @@
 
 
 <?php }?>
-    </body>
+    <?php include_once __DIR__ . '/compliance/footer.php'; ?>
+</body>
 </html>

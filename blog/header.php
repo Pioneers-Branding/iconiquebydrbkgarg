@@ -1,3 +1,4 @@
+<?php include_once __DIR__ . '/../compliance/consent-head.php'; ?>
  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
  <link rel="stylesheet" href="css/bootstrap.min.css">
  <link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet"
@@ -58,10 +59,9 @@ gtag('config', 'UA-154883495-1');
     s = b.getElementsByTagName(e)[0];
     s.parentNode.insertBefore(t, s)
 }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '422754881854159');
+fbq('consent',(window.ickConsent&&window.ickConsent.m)?'grant':'revoke');fbq('init', '422754881854159');
 fbq('track', 'PageView');
- </script> <noscript><img height="1" width="1" alt="best plastic surgeon in gurgaon" style="display:none"
-         src="https://www.facebook.com/tr?id=422754881854159&ev=PageView&noscript=1" /></noscript>
+ </script> 
  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-752978745"></script>
  <script>
 window.dataLayer = window.dataLayer || [];

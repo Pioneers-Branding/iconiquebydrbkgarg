@@ -1,9 +1,9 @@
- <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TZVR46B"height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+ 
      <header class="head-main"> 
      <div class="navbar navbar-dark box-shadow fixed-top navbar-expand-sm "> 
          <div class="container-fluid d-flex justify-content-between"> 
          <a href="https://www.iconiquebydrbkgarg.com/" class="navbar-brand d-flex align-items-center"> 
-         <img src="https://www.iconiquebydrbkgarg.com/images/logo.png" alt="best plastic surgeon in gurgaon" class="img-fluid logo_custom"> 
+         <img src="https://www.iconiquebydrbkgarg.com/images/logo.png" alt="plastic surgeon in gurgaon" class="img-fluid logo_custom"> 
          </a> 
          <a class="nav-button ml-auto mr-4">
              <span class="menu_text">MENU</span>
@@ -29,16 +29,8 @@
         <div class="col-md-2 col-12"> 
         <a href="https://www.iconiquebydrbkgarg.com/gallery/video.php"><h3>Video Gallery</h3></a> 
         </div>
-        <div class="col-md-2 col-12"> 
-        <a href="https://www.iconiquebydrbkgarg.com/gallery/images.php">
-            <h3>Image Gallery</h3>
-        </a> 
-        </div>
-        <div class="col-md-3 col-12"> 
-        <a href="https://www.iconiquebydrbkgarg.com/testimonial/video.php">
-        <h3>Testimonials</h3>
-        </a> 
-        </div>
+        
+        
         </div>
         </div>
         <div class="row">

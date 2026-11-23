@@ -122,7 +122,7 @@ If you are generally in good health and have areas of thick hair growth, then a 
                         <h3 class="head_h2">Do Hair Transplants Work?</h3>
                     </div>
                     <p style="text-align: justify;">To witness successful results from your hair transplant in Gurgaon, you need to consult an experienced professional with years of expertise in the field. Compared to the standard over-the-counter medications and hair restorative procedures, hair transplant does work a lot better.</p>
-                    <p style="text-align: justify;">Whether or not the procedure will work for you depends on whether you are getting the best hair transplant in Gurgaon. Additionally, you also need to focus on getting it done by an experienced surgeon with a hair transplant specialization only.</p>
+                    <p style="text-align: justify;">Whether or not the procedure will work for you depends on whether you are getting the hair transplant in Gurgaon. Additionally, you also need to focus on getting it done by an experienced surgeon with a hair transplant specialization only.</p>
                     <p style="text-align: justify;">Reports suggest that around 10-80% of the transplanted hair will regrow after the procedure is done. However, the timeline can range between 6-8 months for the patient to see the expected results. Keep in mind that much like natural hair, even the transplanted hair will thin over time.</p>
                     <p style="text-align: justify;">Also, people with dormant hair follicles will not see notable results even after the hair transplantation surgery procedure. If you have a widespread appearance of balding and thinning hair, the chances are that your hair wont grow back ideally the way you want, even after the treatment.</p>
                     <p class="big_alpha" style="text-align: justify;">While undergoing the hair transplant in Gurgaon, always ensure that you first get a thorough examination from the consulting surgeon before you undergo the actual procedure.</p>
@@ -162,7 +162,7 @@ If you are generally in good health and have areas of thick hair growth, then a 
                     <div class="text_heading">
                         <h4 class="head_h2">Hair Transplant Recovery</h4>
                     </div>
-                    <p style="text-align: justify;">Once you have undergone the best hair transplant in Gurgaon, you need to focus on the recovery process. The recovery after the procedure depends on the extent of the procedure. Some procedures can even take between 4-5 hours to complete, but every process is subjective.</p>
+                    <p style="text-align: justify;">Once you have undergone the hair transplant in Gurgaon, you need to focus on the recovery process. The recovery after the procedure depends on the extent of the procedure. Some procedures can even take between 4-5 hours to complete, but every process is subjective.</p>
                     <p style="text-align: justify;">Once the surgeon is successfully completed, the surgeon covers the transplant area with bandages to prevent the risks of infection. You might witness mild pain, discomfort, and swelling around the scalp after the treatment.</p>
                 <p style="text-align: justify;">It might take 2-4 days for the swelling to go down along with the pain. The surgeon will prescribe the necessary medications like antibiotics and anti-inflammatories to improve the recovery process further.</p>
             <p class="big_alpha" style="text-align: justify;">Along with the medication, the <a href="https://www.iconiquebydrbkgarg.com/">plastic & cosmetic surgeon</a> will also suggest the aftercare tips you need to check on. It is essential to be extremely gentle about washing your hair and shampooing. Also, avoid indulging in heavy-duty workouts, including heavy-lifting or even exercises.</p>
@@ -278,7 +278,7 @@ If you are generally in good health and have areas of thick hair growth, then a 
                     <div class="text_heading">
                         <h5 class="head_h2">Side Effects Of Hair Transplant</h5>
                     </div>
-                    <p class="big_alpha" style="text-align: justify;">The doctors give anesthesia as they have to cut the skin and take the hair root and transplant in the bald area. Dr. B K Garg has a specialized team so you have the safest and secure treatment. After the surgery, you’ll have to follow some course of medications prescribed the experts for the best results but its all safe.</p>
+                    <p class="big_alpha" style="text-align: justify;">The doctors give anesthesia as they have to cut the skin and take the hair root and transplant in the bald area. Dr. B K Garg works with a specialised team. After the surgery, you’ll have to follow some course of medications prescribed by the doctors.</p>
                 </div>
             </div>
             <div class="container container_box">
@@ -330,7 +330,7 @@ If you are generally in good health and have areas of thick hair growth, then a 
                     <div class="text_heading">
                         <h5 class="head_h2">Fast Facts about Hair Transplant</h5>
                     </div>
-                    <p>If you are considering undergoing hair transplant surgery, you need to know more than just the best hair transplant surgeon in Delhi NCR.</p>
+                    <p>If you are considering undergoing hair transplant surgery, you need to know more than just a hair transplant surgeon in Delhi NCR.</p>
 <p>Following are some facts about hair transplants that you likely didn&rsquo;t know about:</p>
 <ul class="dot_list">
 <li aria-level="1">Hair transplant surgery has near-permanent and long-lasting results. The final results of the procedure are subjective to the vitality of the transplanted hair follicles and how well the surgery is performed.</li>
@@ -366,7 +366,7 @@ If you are generally in good health and have areas of thick hair growth, then a 
                  <p>If you want desired and satisfactory results from your hair transplant surgery, it's clear that you should opt for an experienced surgeon. Undergoing the procedure by an experienced surgeon ensures best results and reduces the risks and side effects.</p>
 <p>Opting for an experienced surgeon for hair transplant ensures:</p>
 <p><strong>Satisfying results</strong> &ndash; If you are particular about witnessing optimal results from the hair transplant surgery, an experienced surgeon can effectively make that a reality. You will start noticing satisfying results from the surgery in under six months.</p>
-<p><strong>Minimal scarring</strong> &ndash; One of the worst consequences of hair transplant surgery is scarring. If you are not getting the procedure done by the best hair transplant surgeon, it will reflect on the level of scarring on your scalp. The skills of a surgeon are enough to inflict minimal scarring so that you can lead a normal life ahead.</p>
+<p><strong>Minimal scarring</strong> &ndash; One of the worst consequences of hair transplant surgery is scarring. If you are not getting the procedure done by a hair transplant surgeon, it will reflect on the level of scarring on your scalp. The skills of a surgeon are enough to inflict minimal scarring so that you can lead a normal life ahead.</p>
 <p><strong>Transparent discussions</strong> &ndash; Choosing an experienced surgeon will indeed have a high hair transplant cost in Delhi NCR. Still, it is also true that skilled surgeons give you a clear and transparent picture of the procedure and the outcome. Knowing what to expect from the surgery helps build trust and make an informed decision.</p>
 <p><strong>Restore natural hairline</strong> &ndash; If you are getting the surgery done by an unskilled hair restorative surgeon, the chances are that it will be evident that you have undergone hair transplantation. It could be due to the crooked hairline or the incorrect implantation of the grafts. An experienced surgeon avoids those risks and makes the hairline look as natural as possible.</p>
 
@@ -379,8 +379,8 @@ If you are generally in good health and have areas of thick hair growth, then a 
                     <div class="text_heading">
                         <h5 class="head_h2">Why choose Iconique by B.K Garg for Hair Transplant?</h5>
                     </div>
-                 <p>Dr. B.K Garg is one of the best hair transplant surgeons in Delhi NCR, offering comprehensive care to his patients. Iconique has cemented its name as a leading hair transplant clinic in Delhi and PAN India, thanks to its well-equipped infrastructure and prompt treatment efforts.</p>
-<p>If you are considering undergoing a hair transplant, Iconique is one of the best centers you can get an appointment in. Here&rsquo;s why:</p>
+                 <p>Dr. B.K Garg is one of the experienced hair transplant surgeons in Delhi NCR, offering comprehensive care to his patients. Iconique has cemented its name as a leading hair transplant clinic in Delhi and PAN India, thanks to its well-equipped infrastructure and prompt treatment efforts.</p>
+<p>If you are considering undergoing a hair transplant, Iconique is one of the experienced centers you can get an appointment in. Here&rsquo;s why:</p>
 <ul class="dot_list">
 <li aria-level="1">The clinic is well-equipped with the leading equipment and state-of-the-art infrastructure to offer optimal and satisfactory results.</li>
 <li aria-level="1">The procedures are done and led by Dr. B.K Garg, who is a prominent face in the field of restorative hair surgeries with over a decade of experience.</li>
@@ -401,7 +401,7 @@ If you are generally in good health and have areas of thick hair growth, then a 
                 <p>Hair transplant is an expensive procedure that is done worldwide. Both men and women seek this treatment option to restore hair growth and cover issues associated with hair thinning and bald patches.</p>
 <p>Given that the patients coming in for hair transplant surgery are looking for a future outlook from the procedure, maintaining transparency with the patient is the primary duty of the consulting surgeon. Not only does it save the doctor-patient relationship, but clear discussion about the treatment also helps build trust and improves the quality of care.</p>
 <p>Assuring patients about the treatment with complete clarity helps them make a decision best suited to their needs. Also, transparency is not just required to explain the procedure but also needed to discuss the costs involved.</p>
-<p>Transparency further improves the quality of care, safety, and efficiency in the healthcare system. So, if you are consulting the best hair transplant surgeon in Delhi NCR, you need to ensure that they give you a full rundown of the procedure, the levied costs, and the possible outcome of the surgery.</p>
+<p>Transparency further improves the quality of care, safety, and efficiency in the healthcare system. So, if you are consulting a hair transplant surgeon in Delhi NCR, you need to ensure that they give you a full rundown of the procedure, the levied costs, and the possible outcome of the surgery.</p>
 
 
                 </div>
@@ -476,7 +476,7 @@ If you are generally in good health and have areas of thick hair growth, then a 
                                             <h2 class="head_h">Side effects of Hair Transplant</h2>
                                         </div>
                                         <p>
-                                            The doctors give anesthesia as they have to cut the skin and take the hair root and transplant in the bald area. Dr. B K Garg has a specialized team so you have the safest and secure treatment. After the surgery, you’ll have to follow some course of medications prescribed the experts for the best results but its all safe.
+                                            The doctors give anesthesia as they have to cut the skin and take the hair root and transplant in the bald area. Dr. B K Garg works with a specialised team. After the surgery, you’ll have to follow some course of medications prescribed by the doctors.
                                         </p>
                                     </div>
                                 </div>
@@ -676,15 +676,15 @@ If you are generally in good health and have areas of thick hair growth, then a 
             <div class="container">
                 <div class="row">
                     <div class="col-xs-12 col-md-6">
-                        <iframe width="100%" height="300" src="https://www.youtube.com/embed/scqOnXa07Sg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        <iframe width="100%" height="300" src="https://www.youtube-nocookie.com/embed/scqOnXa07Sg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         <br><br>
                     </div>
                     <div class="col-xs-12 col-md-6">
-                        <iframe width="100%" height="300" src="https://www.youtube.com/embed/yyLbMt0SxFo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        <iframe width="100%" height="300" src="https://www.youtube-nocookie.com/embed/yyLbMt0SxFo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         <br><br>
                     </div>
                     <div class="col-xs-12 col-md-6">
-                        <iframe width="100%" height="300" src="https://www.youtube.com/embed/EHcafQknm3A" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        <iframe width="100%" height="300" src="https://www.youtube-nocookie.com/embed/EHcafQknm3A" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         <br><br>
                     </div>
                 </div>

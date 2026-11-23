@@ -102,10 +102,10 @@
       </div>
       <div class="row">
         <div class="col-md-6 col-xs-12">
-          <center><iframe width="100%" height="350" src="https://www.youtube.com/embed/75KrRkLiKRY" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></center>
+          <center><iframe width="100%" height="350" src="https://www.youtube-nocookie.com/embed/75KrRkLiKRY" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></center>
         </div>
         <div class="col-md-6 col-xs-12">
-          <center><iframe width="100%" height="350" src="https://www.youtube.com/embed/EfvGKbTfd-I" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></center>
+          <center><iframe width="100%" height="350" src="https://www.youtube-nocookie.com/embed/EfvGKbTfd-I" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></center>
         </div>
       </div>
     </div>
@@ -146,7 +146,7 @@
         <h2 class="head_h2">Cost of procedure</h2>
       </div>
       <p class="big_alpha" style="text-align: justify;">
-        The cost of breast augmentation is subjective and varies widely. The fee of the surgeon generally depends upon the experience, location, and the type of procedure used. There are many other factors that would contribute to the cost of the procedure. You have to consider the cost of implants, hospital and surgical facility, medication, and tests along with the surgeon fee. Consider that you may have to stay away from your work for a few days and include that cost as well. It is wise to ask for any plan or package that your surgeon may offer. Dr. B K Garg provides the treatment at the most affordable price. You will be highly satisfied with the cost and the comfort and service that you get in return.
+        The cost of breast augmentation is subjective and varies widely. The fee of the surgeon generally depends upon the experience, location, and the type of procedure used. There are many other factors that would contribute to the cost of the procedure. You have to consider the cost of implants, hospital and surgical facility, medication, and tests along with the surgeon fee. Consider that you may have to stay away from your work for a few days and include that cost as well. It is wise to ask for any plan or package that your surgeon may offer. Costs are explained in detail at your consultation. You will be highly satisfied with the cost and the comfort and service that you get in return.
       </p>
     </div>
   </div>
@@ -238,7 +238,7 @@
                       <h2 class="head_h">Cost</h2>
                     </div>
                     <p>
-                      The cost of breast augmentation is subjective and varies widely. The fee of the surgeon generally depends upon the experience, location, and the type of procedure used. There are many other factors that would contribute to the cost of the procedure. You have to consider the cost of implants, hospital and surgical facility, medication, and tests along with the surgeon fee. Consider that you may have to stay away from your work for a few days and include that cost as well. It is wise to ask for any plan or package that your surgeon may offer. Dr. B K Garg provides the treatment at the most affordable price. You will be highly satisfied with the cost and the comfort and service that you get in return.
+                      The cost of breast augmentation is subjective and varies widely. The fee of the surgeon generally depends upon the experience, location, and the type of procedure used. There are many other factors that would contribute to the cost of the procedure. You have to consider the cost of implants, hospital and surgical facility, medication, and tests along with the surgeon fee. Consider that you may have to stay away from your work for a few days and include that cost as well. It is wise to ask for any plan or package that your surgeon may offer. Costs are explained in detail at your consultation. You will be highly satisfied with the cost and the comfort and service that you get in return.
                     </p>
                   </div>
                 </div>
@@ -249,41 +249,16 @@
       </div>
     </section>
 
-    <section class="review new_review">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-5"></div>
-          <div class="col-md-7">
-            <div class="box">
-              <p>
-                “I’ve been visiting Iconique for over a year now for a course oflaser hair removal and facials, staff are always warm and welcoming, Dr. Garg was fantastic at talking through the treatments and answering all of my questions.”
-              </p>
-              <h5><b>- Anisha Garg</b></h5>
-              <div class="star-rating">
-                <ul class="list-inline">
-                  <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                  <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                  <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                  <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                  <li class="list-inline-item"><i class="fa fa-star-o"></i></li>
-                </ul>
-              </div>
-              <a href="#" class="learn_more">All Review <span class="fa fa-chevron-right icons"></span></a>
-            </div>
-          </div>
-        </div>
-      </div>
-      
-    </section>
+    <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
 
     <section class="procedure_area">
       <div class="container">
         <div class="row">
             <div class="col-md-6 col-xs-12">
-              <center><iframe width="100%" height="350" src="https://www.youtube.com/embed/L9J76xcXEj4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></center>
+              <center><iframe width="100%" height="350" src="https://www.youtube-nocookie.com/embed/L9J76xcXEj4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></center>
             </div>
             <div class="col-md-6 col-xs-12">
-              <center><iframe width="100%" height="350" src="https://www.youtube.com/embed/ASpC0TBIA1M" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></center>
+              <!-- Removed (NMC compliance, Nov 2026): patient testimonial videos -->
             </div>
         </div>
       </div>

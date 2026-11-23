@@ -2,7 +2,7 @@
 <html lang="en">
     <head>
         <title> Tummy Tuck Surgery In Dlf Phase 4| Cost, Results| Dr Bk Garg </title>
-        <meta name="description" content="Looking for Tummy Tuck Surgery in Gurgaon in Affordable Cost.Visit Iconique where you will get best results with US FDA approved advance technology.">
+        <meta name="description" content="Looking for Tummy Tuck Surgery in Gurgaon in Affordable Cost.At Iconique, treatment is carried out using US FDA-approved technology.">
         <?php include "../header.php";?>
     </head>
     <body>
@@ -23,7 +23,7 @@
         <section class="blog_divider">
             <div class="container">
                 <div class="box_right_blog1">
-                    <div style="text-align: center; padding: 10px 0px; font-weight: 600;">Learn from one of the Best Surgeon in Gurgaon ~ B.K Garg</div>
+                    <div style="text-align: center; padding: 10px 0px; font-weight: 600;">Learn from one of the experienced Surgeon in Gurgaon ~ B.K Garg</div>
                     <img src="../images/banner_tummy.jpg" alt="tummy tuck surgery in gurgaon" class="img-fluid">
                     <div class="inner_text_blog">
                         <div class="date_post">Dr Bk Garg: 07 April 2020</div>
@@ -39,7 +39,7 @@
                             <li>Significant facts you must know: Do's and Don'ts after Tummy Tuck Surgery</li>
                             <li>Let's talk about the complexities and side effects of Tummy Tuck surgery</li>
                             <li>What is the Expected Recovery timeline for Tummy Tuck?</li>
-                            <li>What is the average cost for a Tummy Tuck? How to evaluate the best surgeon for Tummy Tuck?</li>
+                            <li>What is the average cost for a Tummy Tuck? How to evaluate a surgeon for Tummy Tuck?</li>
                         </ol>
 
                         <h3 class="blog_heading">1. Introduction: What is Tummy Tuck? Why should you consider Tummy Tuck?</h3>
@@ -113,10 +113,10 @@
                         <p>You will observe that immediately after surgery, your abdomen will be covered with surgical dressings and small tubes are placed around incisions to drain any fluid that builds around it. To prevent any type of clothing, you will be advised to take rest in a particular position only. Most patients are given antibiotics and anticoagulants. You may be given some medication to apply to the skin.  Besides, it is advisable to avoid the consumption of alcohol or any form of nicotine for at least six weeks. Smoking can obstruct the healing process and may cause complications.</p>
                         <p>To ensure a healthy recovery, it is important to drink plenty of water to flush out body toxins and reduce swelling. Keep the diet as healthy and include many fresh fruits and vegetables as much as possible. If required, take a probiotic supplement. The bottom line is that tummy tuck is a slow healing process so focus on one day at a time to achieve complete recovery</p>
                         
-                        <h4 class="blog_heading">7.  What is the average cost for a Tummy Tuck? How to evaluate the best surgeon for Tummy Tuck?</h4>
+                        <h4 class="blog_heading">7.  What is the average cost for a Tummy Tuck? How to evaluate a surgeon for Tummy Tuck?</h4>
                         <p>The average cost of the abdominoplasty procedure depends on certain factors.  These factors comprise of your geographical location, qualification, and several years of experience of the cosmetic surgeon. The procedure cost also includes the operative facilities used during the surgery as well as the post-operative facilities availed and the medications recommended. In India, the cost varies from region to region. It is costly in metropolitan cities.</p>
                         <p>Since a tummy tuck is a cosmetic surgery it is done by a cosmetic surgeon or a plastic surgeon. But it is important to note that not all cosmetic surgeons and plastic surgeons conduct tummy tuck surgeries. Only a few of them specialize in tummy tuck procedures. Also, not every tummy tuck specialist will be the right one for you. You should take time in finalizing the surgeon. You can take an interview, ask questions to satisfy yourself. The idea is to be comfortable with the surgeon that will conduct the surgery. Make sure the surgeon has sufficient experience in conducting tummy tuck surgeries. Another aspect of this is the overall quality of surgical care at the hospital where your surgery will take place. The hospital or the clinic should be an accredited facility. You should go for tummy tuck surgery only when you are totally satisfied both with the surgeon as well as the hospital.</p>
-                        <p>As far as satisfaction in terms of doctor and the clinic is concerned there is no better surgeon than Dr. BK Garg. He specializes in tummy tuck surgeries and has a vast experience in this field. He has successfully conducted many abdominoplasty surgeries. The results of all the surgery were very satisfactory. At BK Garg clinic, you get state of the art facility and a wonderful environment. The staff is very helpful and friendly. They are not only very supportive but are  always there when you need. Tummy tuck surgery at BK Garg clinic is done in a clean and safe environment. The price of this surgery is very reasonable as well. Almost all the patients who underwent tummy tuck surgery were satisfied with the results. So if you are looking for a value for a money tummy tuck, the BK Garg clinic is the place for you. You get the best surgeon and the best facility all at an affordable price.</p>
+                        <p>As far as satisfaction in terms of doctor and the clinic is concerned there is no better surgeon than Dr. BK Garg. He specializes in tummy tuck surgeries and has a vast experience in this field. He has successfully conducted many abdominoplasty surgeries. The results of all the surgery were very satisfactory. At BK Garg clinic, you get state of the art facility and a wonderful environment. The staff is very helpful and friendly. They are not only very supportive but are  always there when you need. Tummy tuck surgery at BK Garg clinic is done in a clean and safe environment. The price of this surgery is very reasonable as well. Almost all the patients who underwent tummy tuck surgery were satisfied with the results. So if you are looking for a value for a money tummy tuck, the BK Garg clinic is the place for you. You get a surgeon and the best facility all at an affordable price.</p>
                     </div>
                 </div>
                 <br><br><br>

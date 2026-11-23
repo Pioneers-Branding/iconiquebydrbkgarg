@@ -29,7 +29,7 @@
                     <div class="col-xs-12 col-md-6">
                         <h4 class="gallery_heading">Laser Hair Reduction</h4>
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/-XtENhtQEFw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/-XtENhtQEFw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                 </div>
@@ -40,7 +40,7 @@
                     <div class="col-xs-12 col-md-6">
                         <h4 class="gallery_heading">Skincare Treatments</h4>
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/WA5ejtQAOZk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/WA5ejtQAOZk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                 </div>
@@ -51,7 +51,7 @@
                     <div class="col-xs-12 col-md-6">
                         <h4 class="gallery_heading">Botox</h4>
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/LSVHqICJjUI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/LSVHqICJjUI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                 </div>
@@ -64,12 +64,12 @@
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/ZgUNS9P7PdY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/ZgUNS9P7PdY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/6v7jsqPmYi4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/6v7jsqPmYi4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                 </div>
@@ -82,52 +82,52 @@
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/Be2F64N9Rfk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/Be2F64N9Rfk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/yyLbMt0SxFo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/yyLbMt0SxFo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/EHcafQknm3A" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/EHcafQknm3A" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/scqOnXa07Sg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/scqOnXa07Sg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/So8lJno26zc" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/So8lJno26zc" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/gKdq7iY8MWs" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/gKdq7iY8MWs" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/NGg_aloLXWY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/NGg_aloLXWY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/WNi22kzFB50" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/WNi22kzFB50" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/vqjkn0gSxpE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/vqjkn0gSxpE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/a_gAuMMBQik" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/a_gAuMMBQik" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                 </div>
@@ -140,17 +140,17 @@
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/EfvGKbTfd-I" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/EfvGKbTfd-I" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/EK2ak57pKRA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/EK2ak57pKRA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/-wcVKbWgX6g" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/-wcVKbWgX6g" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                 </div>
@@ -159,43 +159,15 @@
                 <!--===== What Iconique Family Says Start =====-->
                 <div class="row">
                     <div class="col-xs-12 col-md-12">
-                        <h4 class="gallery_heading">What Iconique Family Says</h4>
+                        <!-- Removed (NMC compliance, Nov 2026): patient testimonial videos -->
                     </div>
-                    <div class="col-xs-12 col-md-6">
-                        <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/ER0_gCjIHoc" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                        </div>
-                    </div>
-                    <div class="col-xs-12 col-md-6">
-                        <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/jJpeO_U27Cc" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                        </div>
-                    </div>
-                    <div class="col-xs-12 col-md-6">
-                        <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/aGSRPM3M4T4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                        </div>
-                    </div>
-                    <div class="col-xs-12 col-md-6">
-                        <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/5ekf64aKto4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                        </div>
-                    </div>
-                    <div class="col-xs-12 col-md-6">
-                        <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/ASpC0TBIA1M" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                        </div>
-                    </div>
-                    <div class="col-xs-12 col-md-6">
-                        <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/sKlXDnIQWoo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                        </div>
-                    </div>
-                    <div class="col-xs-12 col-md-6">
-                        <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/lLMTAtatT1Q" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                        </div>
-                    </div>
+                    
+                    
+                    
+                    
+                    
+                    
+                    
                 </div>
                 <!--===== What Iconique Family Says End =====-->
 
@@ -206,12 +178,12 @@
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/l_Gi_ZWvJAM" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/l_Gi_ZWvJAM" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/_4oDQKPgfA4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/_4oDQKPgfA4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                 </div>
@@ -224,12 +196,12 @@
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/zeBfH5GitBA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/zeBfH5GitBA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/N6pQYjDG2EM" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/N6pQYjDG2EM" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                 </div>
@@ -242,107 +214,107 @@
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/lxf5PcGuArg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/lxf5PcGuArg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/l_Gi_ZWvJAM" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/l_Gi_ZWvJAM" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/_o3qm-hLVCA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/_o3qm-hLVCA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/OTBTxUr0kDU" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/OTBTxUr0kDU" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/najTADxGLpc" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/najTADxGLpc" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/nBWt0xu2n1M" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/nBWt0xu2n1M" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/csZcy-E9KB4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/csZcy-E9KB4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/Mw5f-XEDbzw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/Mw5f-XEDbzw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/DcY0fdr_NQA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/DcY0fdr_NQA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/Bc2lbhirvRE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/Bc2lbhirvRE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/ncovv7nq1rY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/ncovv7nq1rY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/8OzsYDJNkDI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/8OzsYDJNkDI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/hfWNTy6ZWtw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/hfWNTy6ZWtw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/pCwqwBAvsSs" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/pCwqwBAvsSs" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/NEkonNH_Lsw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/NEkonNH_Lsw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/UWxUhmTkZu4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/UWxUhmTkZu4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/nI1N3WTYyO8" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/nI1N3WTYyO8" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/gSbthWHah4g" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/gSbthWHah4g" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/MviG7dAo72E" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/MviG7dAo72E" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/p-RGUnDXPuQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/p-RGUnDXPuQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/2kMqa_FI_ck" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/2kMqa_FI_ck" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                 </div>
@@ -355,102 +327,102 @@
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/lxf5PcGuArg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/lxf5PcGuArg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/l_Gi_ZWvJAM" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/l_Gi_ZWvJAM" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/kTo4Pte12nQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/kTo4Pte12nQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/_o3qm-hLVCA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/_o3qm-hLVCA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/OTBTxUr0kDU" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/OTBTxUr0kDU" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/7W_ex0jbLCI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/7W_ex0jbLCI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/75KrRkLiKRY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/75KrRkLiKRY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/L9J76xcXEj4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/L9J76xcXEj4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/najTADxGLpc" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/najTADxGLpc" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/nBWt0xu2n1M" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/nBWt0xu2n1M" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/EfvGKbTfd-I" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/EfvGKbTfd-I" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/csZcy-E9KB4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/csZcy-E9KB4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/Z8w06MI3ywo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/Z8w06MI3ywo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/ncovv7nq1rY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/ncovv7nq1rY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/-wcVKbWgX6g" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/-wcVKbWgX6g" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/-y6PTU4qv9A" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/-y6PTU4qv9A" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/PK4bog-p9O4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/PK4bog-p9O4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/pCwqwBAvsSs" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/pCwqwBAvsSs" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/nI1N3WTYyO8" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/nI1N3WTYyO8" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                     <div class="col-xs-12 col-md-6">
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/nI1N3WTYyO8" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/nI1N3WTYyO8" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                 </div>
@@ -461,7 +433,7 @@
                     <div class="col-xs-12 col-md-6">
                         <h4 class="gallery_heading">Hear from Our International Patients</h4>
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/4UFPjzP1RIw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/4UFPjzP1RIw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                 </div>
@@ -472,7 +444,7 @@
                     <div class="col-xs-12 col-md-6">
                         <h4 class="gallery_heading">Rhinoplasty | Dr Garg's Insights</h4>
                         <div class="video_box">
-                            <iframe width="100%" height="305" src="https://www.youtube.com/embed/kTo4Pte12nQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="305" src="https://www.youtube-nocookie.com/embed/kTo4Pte12nQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                 </div>

@@ -115,6 +115,7 @@ function submit_lead($data_string){
 <!DOCTYPE html>
 <html lang="en-US">
 	<head>
+<?php include_once __DIR__ . '/../compliance/consent-head.php'; ?>
 		<meta charset="utf-8">
 		<title> BK Garg | Liposuction </title>
 		<meta name="description" content="">
@@ -144,11 +145,11 @@ function submit_lead($data_string){
 		    t.src=v;s=b.getElementsByTagName(e)[0];
 		    s.parentNode.insertBefore(t,s)}(window, document,'script',
 		    'https://connect.facebook.net/en_US/fbevents.js');
-		    fbq('init', '422754881854159');
+		    fbq('consent',(window.ickConsent&&window.ickConsent.m)?'grant':'revoke');fbq('init', '422754881854159');
 		    fbq('track', 'PageView');
 	    </script>
     
- 		<noscript>  <img height="1" width="1" alt="best plastic surgeon in gurgaon" style="display:none" src="https://www.facebook.com/tr?id=422754881854159&ev=PageView&noscript=1" /></noscript>
+ 		
     	<!-- End Facebook Pixel Code -->
 	</head>
 	<body class="" id="top">
@@ -171,12 +172,12 @@ function submit_lead($data_string){
 					<div class="column-60 text-column text-center">
 						<h5 style="font-size: 20px;">And get a smaller waist size with</h5>
 						<p class="intro-description">Liposuction</p>
-						<h2>Flat 40% Discount!</h2>
+						<h2>Book a Consultation</h2>
 						<ul class="intro-features">
 							<li><img src="images/icon-check.png" alt="check icon">Dr. B K Garg has 20 Years of Experience</li>
 							<li><img src="images/icon-check.png" alt="check icon">We Have 1000s of Satisfied Patients.</li>
 							<li><img src="images/icon-check.png" alt="check icon">Completely Safe Procedure to trim Waist & Other Areas</li>
-							<li><img src="images/icon-check.png" alt="check icon">100% Success Rate</li>
+							<li><img src="images/icon-check.png" alt="check icon">Experienced Surgical Team</li>
 						</ul>
 					</div>
 				</div>
@@ -200,7 +201,7 @@ function submit_lead($data_string){
 						<textarea name="message" id="message"></textarea>
 						<div class="submit-holder">
 							<div class="submit-arrow animate-arrow">Discover our <span>complete range</span> of value packages</div>
-							<input type="submit" name="submit" id="submit" value="Claim this Offer">
+							<input type="submit" name="submit" id="submit" value="Request a Callback">
 						</div>
 					</form>
 				</div>
@@ -265,48 +266,14 @@ function submit_lead($data_string){
 			</div>
 		</section>
 
-	<section class="section hero">	
-		<div class="container">
-			<div class="row">
-				<div class="column--100 text-center">
-					<h3>Hear from our <span>lovely</span> patients</h3>
-				</div>
-			</div>
-		</div>
-	</section>
-
-	<section class="section">
-		<div class="container">
-			<div class="row">
-				<div class="column-50">
-					<iframe width="100%" height="255" src="https://www.youtube.com/embed/lLMTAtatT1Q" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-				</div>
-				<div class="column-50">
-					<iframe width="100%" height="255" src="https://www.youtube.com/embed/sKlXDnIQWoo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-				</div>
-			</div>
-		</div>
-	</section>
-
-	<section class="section">
-		<div class="container">
-			<div class="row">
-				<div class="column--100">
-					<div class="testimonial-block">
-						<p class="testimonial">"He is marvelous, a great surgeon and a very caring, attentive doctor. I love my body transformation after Liposuction Procedure"</p>
-						<p class="author"><span>Vidya</span> - Founder & CEO</p>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
+	<!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
 
 		<section class="section bottom-cta">
 			<div class="container">
 				<div class="row">
 					<div class="column-60 offset-20">
 						<h2>I Also want this</h2>
-						<a class="button cta" href="#banner_form">Claim this Offer</a>
+						<a class="button cta" href="#banner_form">Book a Consultation</a>
 					</div>
 				</div>
 			</div>
@@ -326,14 +293,14 @@ function submit_lead($data_string){
 			<div class="container">
 				<div class="row">
 					<div class="column-50">
-						<iframe width="100%" height="255" src="https://www.youtube.com/embed/ySkoztksAvs" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+						<iframe width="100%" height="255" src="https://www.youtube-nocookie.com/embed/ySkoztksAvs" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 						<br><br>
-						<iframe width="100%" height="255" src="https://www.youtube.com/embed/Mw5f-XEDbzw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+						<iframe width="100%" height="255" src="https://www.youtube-nocookie.com/embed/Mw5f-XEDbzw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 					</div>
 					<div class="column-50">
-						<iframe width="100%" height="255" src="https://www.youtube.com/embed/csZcy-E9KB4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+						<iframe width="100%" height="255" src="https://www.youtube-nocookie.com/embed/csZcy-E9KB4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 						<br><br>
-						<iframe width="100%" height="255" src="https://www.youtube.com/embed/lxf5PcGuArg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+						<iframe width="100%" height="255" src="https://www.youtube-nocookie.com/embed/lxf5PcGuArg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 					</div>
 				</div>
 			</div>
@@ -376,5 +343,6 @@ function submit_lead($data_string){
 		</div>
 	  	<script type="text/javascript" src="js/components.js"></script>
 	  	<script type="text/javascript" src="js/custom.js"></script>
-	</body>
+	<?php include_once __DIR__ . '/../compliance/footer.php'; ?>
+</body>
 </html>

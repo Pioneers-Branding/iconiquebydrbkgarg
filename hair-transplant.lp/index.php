@@ -2,6 +2,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+<?php include_once __DIR__ . '/../compliance/consent-head.php'; ?>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -78,7 +79,6 @@
                         <ul class="nav navbar-nav navbar-right">
                             <li><a href="#" class="smooth-scroll">Home</a></li>
                             <li><a href="#aboutus" class="smooth-scroll">About Us</a></li>
-                             <li><a href="#testimonials2-2" class="smooth-scroll">Testimonial</a></li>
                            
                             <li><a href="#footer7-1" class="btn-nav btn-blue smooth-scroll">Request A Callback</a></li>
                         </ul><!-- /End Menu Links -->
@@ -168,7 +168,7 @@
   <div class="container">  
 
     <h2 class="m-b-md1">Hair Transplants at ICONIQUE</h2>
-       <p>If you are considering hair transplant and find yourself drowned in noise of information overflow, confusing terms and aggressive marketing, then we at ICONIQUE take pride in answering your queries from your perspective and clearing the air.  We will like to welcome you for no obligation free consultation with us.</p>   
+       <p>If you are considering hair transplant and find yourself drowned in noise of information overflow, confusing terms and aggressive marketing, then we at ICONIQUE take pride in answering your queries from your perspective and clearing the air.  We will like to welcome you for a no-obligation consultation with us.</p>   
 </div>
 </section>
 
@@ -195,7 +195,7 @@
         <div class="row">
                 <div class="col-md-6">
                     <div class="inside-technology">
-                            <p>Hair Restoration team at ICONIQUE is led by Dr B K Garg, Plastic and Cosmetic Surgeon. Dr Garg is among pioneers and leaders in stitchless and scarless hair restoration. He has performed 5000+ FUE hair restoration procedures over the years. He is assisted by team of highly trained and dedicated individuals who had been hand picked by him and had been working with him since many years . This team has successfully implanted more than 10 million grafts over the years. <br> <br>
+                            <p>Hair Restoration team at ICONIQUE is led by Dr B K Garg, Plastic and Cosmetic Surgeon. Dr Garg performs stitchless (FUE) hair restoration. He has performed 5000+ FUE hair restoration procedures over the years. He is assisted by team of highly trained and dedicated individuals who had been hand picked by him and had been working with him since many years . This team has successfully implanted more than 10 million grafts over the years. <br> <br>
 Team Iconique has performed hair restoration procedures for patients from all over India and had been operating in neighbouring countries like Nepal and UAE. We take pride in the fact that we had the privilege to perform hair transplant procedure for patients from more than 26 countries around the world. </p>
 
                     </div>       
@@ -312,8 +312,8 @@ Team Iconique has performed hair restoration procedures for patients from all ov
             <div class="col-md-6">
                   <div class="inside-technology">
                         <div class="inside-img12">
-                           <!--<iframe width="511px" height="300px" src="https://www.youtube.com/embed/yyLbMt0SxFo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>-->
-                               <a href="https://www.youtube.com/embed/yyLbMt0SxFo"><img style="width:100%" src="images/thumb.webp"></a>
+                           <!--<iframe width="511px" height="300px" src="https://www.youtube-nocookie.com/embed/yyLbMt0SxFo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>-->
+                               <a href="https://www.youtube-nocookie.com/embed/yyLbMt0SxFo"><img style="width:100%" src="images/thumb.webp"></a>
                                 </div>
                            
                     </div>  
@@ -347,104 +347,12 @@ In cases of advanced hair loss, realistic expectations and intelligent planning 
    </div>
     </div>
 
-<section id="technology">
-    <div class="container">  
-        <h2 class="m-b-md1"> Video Testimonials </h2>
-        
-                <div class="items">
-                    
-                    <div class="inside-technology">
-                        <a class="popup-youtube" href="images/video/WhatsApp Video 2021-11-18 at 10.21.31 PM.mp4"><img src="images/ico-th-1-min.webp" class="img-responsive"></a>
-                    </div>
-                    <div class="inside-technology">
-                        <a class="popup-youtube" href="images/video/WhatsApp Video 2021-11-18 at 10.17.31 PM.mp4"><img src="images/ico-th-2-min.webp" class="img-responsive"></a>
-                    </div>
-                    <div class="inside-technology">
-                        <a class="popup-youtube" href="images/video/WhatsApp Video 2021-11-18 at 9.19.13 PM.mp4"><img src="images/ico-th-3-min.webp" class="img-responsive"></a>
-                    </div>
-                    <div class="inside-technology">
-                        <a class="popup-youtube" href="images/video/WhatsApp Video 2021-11-18 at 8.35.54 PM.mp4"><img src="images/ico-th-4-min.webp" class="img-responsive"></a>
-                    </div>
-                 </div>      
-              
-    </div>
-</section>
+<!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
 
         <!-- =========================
              TESTIMONIAL
         ============================== -->
-        <section id="testimonials2-2" class="p-y-lg bg-edit bg-blue">
-            <div class="container">
-                <!-- Section Header -->
-                <div class="row">
-                    <div class="col-md-10 col-md-offset-1 wow fadeIn">
-                        <div class="section-header text-center text-white">
-                            <h2>What others are saying</h2>
-                            <p class="lead">They’re the results you can expect</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Testimonial Item -->
-                <div class="row testimonials m-b-lg text-white wow slideInUp">
-                    <div class="col-md-2 col-md-offset-1 hidden-sm hidden-xs text-right">
-                        <figure>
-                            <img src="images/quote1-white.png" class="img-responsive m-x-auto"  alt=""> 
-                        </figure>
-                    </div>
-                    <div class="col-md-9 big-img-left">
-                        <div class="col-md-3 col-md-push-8 text-center">
-                            <!-- Testimonial Image -->
-                          <!--   <figure>
-                                <img src="images/testimonial1.jpg" class="img-circle img-thumbnail m-x-auto" width="130" height="130" alt=""> 
-                            </figure> -->
-                        </div>
-                        
-                        <!-- Testimonial Quote -->
-                        <div class="col-md-8 col-md-pull-3">
-                            <blockquote>
-                                <p class="m-b p-opacity f-w-500">"Got my hair transplant done from here. Wonderful service staff. Very courteous and caring. Great and high-quality consultation. Fully satisfied. Plus they don't sell things just for the sake of taking your money but only if you really need them. I believe that Dr Bk Garg offers the best hair transplant service in Gurgaon, Delhi NCR." </p>
-                                <div class="cite text-edit">
-                                    Aditya Singh
-                                    
-                                </div>
-                            </blockquote>
-                        </div>
-                    </div><!-- /End Col-md-8 -->
-                </div><!-- /End Row -->
-                
-                <!-- Testimonial Item -->
-                <div class="row testimonials text-white wow slideInUp">
-                    <div class="col-md-12">
-                        <div class="col-md-9 big-img-left">
-                            <div class="col-md-3 col-md-offset-1 text-center">
-                                <!-- Testimonial Image -->
-                                <!-- <figure>
-                                    <img src="images/testimonial3.jpg" class="img-circle img-thumbnail m-x-auto" width="130" height="130" alt=""> 
-                                </figure> -->
-                            </div>
-
-                            <!-- Testimonial Quote -->
-                            <div class="col-md-8">
-                                <blockquote>
-                                    <p class="m-b p-opacity f-w-500">"I had a great experience with Dr. BK Garg, not only my hair fall stopped but also thickness of my hair also come back and more important Dr. Garg personal attention and involvement is boosting my confidence while treatment." </p>
-                                    <div class="cite text-edit">
-                                        Abhay Saxena
-                                       
-                                    </div>
-                                </blockquote>
-                            </div>
-                        </div><!-- /End Col-md-9 -->
-                        <div class="col-md-2 hidden-sm hidden-xs text-right">
-                            <figure>
-                                <img src="images/quote2-white.png" class="img-responsive m-x-auto"  alt=""> 
-                            </figure>
-                        </div>
-                    </div>
-                </div><!-- /End Row -->
-            </div><!-- /End Container -->
-            
-        </section>
+        <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
         <!-- /End Testimonials -->
 
         
@@ -701,5 +609,6 @@ slidesToScroll: 1
     </script>
 <!----------google-sheet-form----------------->
 <noindex><script src="//widget.callbacktracker.com/tracker/ab98428eff7693bc2d8cb3b0f009e5b4b62d8cb7" charset="UTF-8"  async="async" type="text/javascript"></script></noindex>
+<?php include_once __DIR__ . '/../compliance/footer.php'; ?>
 </body>
 </html>

@@ -33,39 +33,7 @@
       
     </div>
 
-    <section class="why_choose">
-      <div class="container">
-        <div class="text_heading">
-          <h2>spider veins Before After</h2>
-        </div>
-        <div class="row row_box">
-          <div class="col-md-6 col-12">
-            <div class="box_img tummy">
-                <img src="images/services/spider_veins_1.png" alt="Spider Veins" class="img-fluid">
-            </div>
-          </div>
-
-          <div class="col-md-6 col-12">
-            <div class="box_img tummy">
-                <img src="images/services/spider_veins_1.png" alt="Spider Veins" class="img-fluid">
-            </div>
-          </div>
-
-        </div>
-        <div class="box_rating">
-        <p class="para">“I’ve been visiting Iconique for over a year now for a course of laser hair removal and facials, staff are always warm and welcoming, Dr. Garg  was fantastic at talking through the treatments and answering all of my questions.”</p>
-        <div class="star-rating">
-        <ul class="list-inline">
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-        </ul>
-      </div>
-        </div>
-      </div>
-    </section>
+    <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
      <section class="procedure_area">
       <div class="container">
        <!--  <div class="text_heading">
@@ -85,7 +53,7 @@
             • Endoscopic vein surgery: This method is preferred mostly if the issue is happening to a very big body part. Otherwise, surgery for small veins is rarely done 
         </p>
         <div>
-            <iframe width="100%" height="500" src="https://www.youtube.com/embed/JH4yZp0ckr0" title="चेहरे पर खून की लाल नसें नज़र आ रही हैं तो क्या करे ? | Spider Veins On Face Causes And Treatment" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <iframe width="100%" height="500" src="https://www.youtube-nocookie.com/embed/JH4yZp0ckr0" title="चेहरे पर खून की लाल नसें नज़र आ रही हैं तो क्या करे ? | Spider Veins On Face Causes And Treatment" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
       </div>
     </div>
@@ -128,7 +96,7 @@
                 <p class="big_alpha" style="text-align: justify;">
                     The cost of spider vein treatment may vary depending on the location, facilities, expertise, mode of treatment, and equipment used. Dr. B K Garg promises you the most feasible and affordable solution for your issues in the market. He believes his success lies in client satisfaction. 
                     <br>
-                    The cost of the procedures at our center, when compared to centers with similar facilities, world-class equipment, latest technologies, and experienced professionals, is comparatively much less.
+                    The cost of the procedure depends on your individual treatment plan and is explained at your consultation.
                 </p>
             </div>
         </div>
@@ -182,7 +150,7 @@
         <p>
                     The cost of spider vein treatment may vary depending on the location, facilities, expertise, mode of treatment, and equipment used. Dr. B K Garg promises you the most feasible and affordable solution for your issues in the market. He believes his success lies in client satisfaction. 
                     <br>
-                    The cost of the procedures at our center, when compared to centers with similar facilities, world-class equipment, latest technologies, and experienced professionals, is comparatively much less.
+                    The cost of the procedure depends on your individual treatment plan and is explained at your consultation.
         </p>
                          </div>
                        </div>
@@ -238,36 +206,7 @@
       </div>
     </section>
 
-    <section class="review new_review">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-5"></div>
-          <div class="col-md-7">
-            <div class="box">
-              <p>“I’ve been visiting Iconique for over a year now for a course
-oflaser hair removal and facials, staff are always warm and
-welcoming, Dr. Garg was fantastic at talking through the
-treatments and answering all of my questions.”
-</p>
-<h5><b>- Anisha Garg</b></h5>
-<div class="star-rating">
-        <ul class="list-inline">
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star-o"></i></li>
-        </ul>
-      </div>
-
-      <a href="#" class="learn_more">All Review <span class="fa fa-chevron-right icons"></span></a>
-            </div>
-            
-          </div>
-        </div>
-      </div>
-      
-    </section>
+    <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
     <section class="box_schedule">
       <div class="container">
         <div class="box_shedule_content">

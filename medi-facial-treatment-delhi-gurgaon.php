@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
-<title> Medi Facial Treatment In Gurgaon| Best Facial Treatment </title>
+<title> Medi Facial Treatment In Gurgaon| Facial Treatment </title>
 <meta name="description" content="According to experts, your skin needs proper care and commitment. And the medical facial treatment in Gurgaon helps you achieve that.Book an appointment Today.">
 <?php include "header.php";?>
 </head>
@@ -63,7 +63,7 @@ What conditions can Medi Facials treat and why is it the best option for me?
 </h2>
 <p>
 If you are looking for healthy skin and tired of trying everything else, when a healthy diet plan, regular exercise, a healthy sleeping pattern is not enough, then medical facial is a solution for you. It works on a cellular level and regenerates cells thus achieving long-term benefits of youthful skin.<br></p>
-<p>In this treatment, instead of chemical ingredients, they induce vitamins, antioxidants, alpha hydroxy acids etc. These ingredients especially, hyaluronic acid helps to plump fine lines and wrinkles to give anti-aging benefits in the long run, with no side effects.<br></p>
+<p>In this treatment, instead of chemical ingredients, they induce vitamins, antioxidants, alpha hydroxy acids etc. These ingredients especially, hyaluronic acid helps to plump fine lines and wrinkles to give anti-aging benefits in the long run.<br></p>
 <p>As per your skin condition and needs your aesthetician can combine various treatments among chemical peels, extractions, acne facials, skin regeneration facials, laser, and light-based treatments.<br></p>
 <p>Another important thing is that this treatment is performed by licensed aestheticians. In simple terms, you will be under the hands of a trained and experienced person to handle medical aesthetic ingredients and equipment.<br></p>
 <p>Also, these are not time-consuming processes, so if you don’t have time to sit through those long and tedious processes, you can still get that glow with medical facials within an hour or so.<br>
@@ -130,7 +130,7 @@ As oxygen facials are quite different from your regular facial and here’s what
     Dr. B K Garg (Iconique) is a Plastic and Cosmetic surgeon practicing in New Delhi and the National Capital Region of Delhi. Dr. Garg has almost two decades of experience in cosmetic surgery and aesthetics.<br>
 </p>
 <p>
-    According to experts, your skin needs proper care and commitment. And the medical facial treatment helps you achieve that. Take the next steps towards more beautiful, healthy skin by signing up for the best facials rejuvenation treatment at Iconique.<br>
+    According to experts, your skin needs proper care and commitment. And the medical facial treatment helps you achieve that. Take the next steps towards more beautiful, healthy skin by signing up for the facials rejuvenation treatment at Iconique.<br>
 
 </p>
 

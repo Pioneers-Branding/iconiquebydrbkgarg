@@ -153,7 +153,7 @@ if(isset($_POST['submit']))
   </ul>
   
   <div>
-      <iframe width="100%" height="500"  src="https://www.youtube.com/embed/5Jg7bF99K2I" title="Liposuction किस को करवाना चाइये?  | Liposuction Surgery Procedure" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <iframe width="100%" height="500"  src="https://www.youtube-nocookie.com/embed/5Jg7bF99K2I" title="Liposuction किस को करवाना चाइये?  | Liposuction Surgery Procedure" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
   </div>
 
    <div class="text_heading">
@@ -224,39 +224,7 @@ if(isset($_POST['submit']))
         <p><b>Laser-assisted liposuction –</b> The last and one of the most refined liposuction techniques is the one done using a laser. The laser is used to liquify the fat cells and tissues, following which they are vacuumed out of the body. The cannula used in this technique is comparably a lot smaller than the other liposuction techniques, which is why they are used in the confined areas of the jaw, face, etc.</p>
   </div>
 
-  <section class="why_choose">
-      <div class="container">
-        <div class="text_heading">
-          <h2 style="padding-top: 20px;">liposuction Before After</h2>
-        </div>
-        <div class="row row_box">
-          <div class="col-md-6 col-12">
-            <div class="box_img tummy">
-                <img src="images/services/liposuction_1.png" alt="liposuction in gurgaon" class="img-fluid">
-            </div>
-          </div>
-
-          <div class="col-md-6 col-12">
-            <div class="box_img tummy">
-                <img src="images/services/liposuction_2.png" alt="liposuction cost in gurgaon" class="img-fluid">
-            </div>
-          </div>
-
-        </div>
-        <div class="box_rating">
-        <p class="para">“I’ve been visiting Iconique for over a year now for a course of laser hair removal and facials, staff are always warm and welcoming, Dr. Garg  was fantastic at talking through the treatments and answering all of my questions.�?</p>
-        <div class="star-rating">
-        <ul class="list-inline">
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-        </ul>
-      </div>
-        </div>
-      </div>
-    </section>
+  <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
 
 <div class="container">    
 
@@ -355,7 +323,7 @@ if(isset($_POST['submit']))
                          </div>
                        </div>
             <div class="container">
-                <iframe width="100%" height="400" src="https://www.youtube.com/embed/hfWNTy6ZWtw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                <iframe width="100%" height="400" src="https://www.youtube-nocookie.com/embed/hfWNTy6ZWtw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
             </div>
                        <div class="container container_box">
         <div class="col-md-12 col-12">
@@ -416,7 +384,7 @@ if(isset($_POST['submit']))
 
 
 <div>
-  <center><iframe width="100%" height="480" src="https://www.youtube.com/embed/_o3qm-hLVCA" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></center>
+  <center><iframe width="100%" height="480" src="https://www.youtube-nocookie.com/embed/_o3qm-hLVCA" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></center>
 </div>
 
 </div>
@@ -534,19 +502,19 @@ if(isset($_POST['submit']))
                             </div>
                             <div class="row">
                                 <div class="col-xs-12 col-md-6">
-                                    <iframe width="100%" height="300" src="https://www.youtube.com/embed/ncovv7nq1rY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                                    <iframe width="100%" height="300" src="https://www.youtube-nocookie.com/embed/ncovv7nq1rY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                                     <br><br>
                                 </div>
                                 <div class="col-xs-12 col-md-6">
-                                    <iframe width="100%" height="300" src="https://www.youtube.com/embed/Mw5f-XEDbzw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                                    <iframe width="100%" height="300" src="https://www.youtube-nocookie.com/embed/Mw5f-XEDbzw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                                     <br><br>
                                 </div>
                                 <div class="col-xs-12 col-md-6">
-                                    <iframe width="100%" height="300" src="https://www.youtube.com/embed/Bc2lbhirvRE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                                    <iframe width="100%" height="300" src="https://www.youtube-nocookie.com/embed/Bc2lbhirvRE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                                     <br><br>
                                 </div>
                                 <div class="col-xs-12 col-md-6">
-                                    <iframe width="100%" height="300" src="https://www.youtube.com/embed/8OzsYDJNkDI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                                    <iframe width="100%" height="300" src="https://www.youtube-nocookie.com/embed/8OzsYDJNkDI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                                     <br><br>
                                 </div>
                             </div>
@@ -665,36 +633,7 @@ But you don’t need to worry as we are known for our cost-effective premium ser
       </div>
     </section>
 
-    <section class="review new_review">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-5"></div>
-          <div class="col-md-7">
-            <div class="box">
-              <p>“I’ve been visiting Iconique for over a year now for a course
-oflaser hair removal and facials, staff are always warm and
-welcoming, Dr. Garg was fantastic at talking through the
-treatments and answering all of my questions.�?
-</p>
-<h5><b>- Anisha Garg</b></h5>
-<div class="star-rating">
-        <ul class="list-inline">
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star-o"></i></li>
-        </ul>
-      </div>
-
-      <a href="#" class="learn_more">All Review <span class="fa fa-chevron-right icons"></span></a>
-            </div>
-            
-          </div>
-        </div>
-      </div>
-      
-    </section>
+    <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
     <section class="box_schedule">
       <div class="container">
         <div class="box_shedule_content">

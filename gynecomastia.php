@@ -30,37 +30,7 @@
     
         <?php include 'form.php';?>
     
-        <section class="why_choose">
-            <div class="container">
-                <div class="text_heading">
-                    <h2>Gynecomastia Surgery Before-After</h2>
-                </div>
-                <div class="row row_box">
-                    <div class="col-md-6 col-12">
-                        <div class="box_img tummy">
-                            <img src="images/services/gynaecomastia_1.png" alt="Gynecomastia" class="img-fluid">
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-12">
-                        <div class="box_img tummy">
-                            <img src="images/services/gynaecomastia_2.png" alt="Gynecomastia" class="img-fluid">
-                        </div>
-                    </div>
-                </div>
-                <div class="box_rating">
-                    <p class="para">“I’ve been visiting Iconique for over a year now for a course of laser hair removal and facials, staff are always warm and welcoming, Dr. Garg  was fantastic at talking through the treatments and answering all of my questions.”</p>
-                    <div class="star-rating">
-                        <ul class="list-inline">
-                            <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                            <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                            <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                            <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                            <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
+        <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
         <section class="procedure_area">
             <div class="container">
                 <!--  <div class="text_heading">
@@ -95,7 +65,7 @@
 </ul>
                                 </ul>
                         <div>
-                            <iframe width="100%" height="500"  src="https://www.youtube.com/embed/JNmxiQx6BI0" title="Gynecomastia Surgery किसको करवाना चाइये? | Male Breast Reduction Surgery | Gynecomastia in Hindi" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <iframe width="100%" height="500"  src="https://www.youtube-nocookie.com/embed/JNmxiQx6BI0" title="Gynecomastia Surgery किसको करवाना चाइये? | Male Breast Reduction Surgery | Gynecomastia in Hindi" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                         </div>
                             
                     </div>
@@ -169,9 +139,9 @@
 <div class="text_heading">
  <h2 class="head_h2">Which doctor is best for gynecomastia surgery? </h2>
 </div>              
-<p>If you are in Gurgaon and looking for the best cosmetic surgeon for gynecomastia treatment, you need to connect with Dr. BK Garg.
+<p>If you are in Gurgaon and looking for a cosmetic surgeon for gynecomastia treatment, you need to connect with Dr. BK Garg.
 <br>
-Dr. BK Garg assures the best gynecomastia surgery in Gurgaon because of his unparalleled excellence in plastic and cosmetic surgery. He understands his patient's requirements to provide patient-centric treatments with utmost care and safety. You are in safe hands with gynecomastia surgical treatment under Dr. BK Garg. 
+Dr. BK Garg assures the gynecomastia surgery in Gurgaon because of his unparalleled excellence in plastic and cosmetic surgery. He understands his patient's requirements to provide patient-centric treatments with utmost care and safety. You are in safe hands with gynecomastia surgical treatment under Dr. BK Garg. 
 </p>
 
 
@@ -202,10 +172,10 @@ Dr. BK Garg assures the best gynecomastia surgery in Gurgaon because of his unpa
 
                   <div class="row">
                     <div class="col-md-6 col-xs-12">
-                      <center><iframe width="100%" height="350" src="https://www.youtube.com/embed/l_Gi_ZWvJAM" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></center>
+                      <center><iframe width="100%" height="350" src="https://www.youtube-nocookie.com/embed/l_Gi_ZWvJAM" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></center>
                     </div>
                     <div class="col-md-6 col-xs-12">
-                      <center><iframe width="100%" height="350" src="https://www.youtube.com/embed/ER0_gCjIHoc" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></center>
+                      <!-- Removed (NMC compliance, Nov 2026): patient testimonial videos -->
                     </div>
                   </div>
 
@@ -328,7 +298,7 @@ Dr. BK Garg assures the best gynecomastia surgery in Gurgaon because of his unpa
                     </div>
                   <p>The gynecomastia surgery results are permanent and immediately visible. As you recover, your satisfaction with your new body should become more and more prominent.</p>
 <p>You might have to wait for 3-6 months to see the final results once you are done healing from the surgery. However, the scarring is permanent but will eventually fade away with time.</p>
-<p>The visible scarring is more prominent in patients who undergo mastectomy over liposuction. However, we’d recommend getting the surgery done by a top surgeon to ensure minimal scarring and satisfying results.</p>
+<p>The visible scarring is more prominent in patients who undergo mastectomy over liposuction. However, we’d recommend getting the surgery done by a surgeon to ensure minimal scarring and satisfying results.</p>
 
                 </div>
             </div>
@@ -466,29 +436,7 @@ Dr. BK Garg assures the best gynecomastia surgery in Gurgaon because of his unpa
             </div>
         </section>
 
-        <section class="review new_review">
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-5"></div>
-                    <div class="col-md-7">
-                        <div class="box">
-                            <p>“I’ve been visiting Iconique for over a year now for a course of laser hair removal and facials, staff are always warm and welcoming, Dr. Garg was fantastic at talking through the treatments and answering all of my questions.”</p>
-                            <h5><b>- Anisha Garg</b></h5>
-                            <div class="star-rating">
-                                <ul class="list-inline">
-                                    <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                                    <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                                    <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                                    <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                                    <li class="list-inline-item"><i class="fa fa-star-o"></i></li>
-                                </ul>
-                            </div>
-                            <a href="#" class="learn_more">All Review <span class="fa fa-chevron-right icons"></span></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+        <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
         <section class="box_schedule">
             <div class="container">
                 <div class="box_shedule_content">

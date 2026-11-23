@@ -4,8 +4,8 @@
         <!-- Required meta tags -->
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <title>Best Cosmetic Plastic Surgeon in Gurgaon, Delhi & India</title>
-        <meta name="description" content="Dr. BK Garg is the best cosmetic surgeon in india having experience of more than 20 years.Dr. BK Garg is a prominent face in the field of best cosmetic surgery.">
+        <title>Cosmetic Plastic Surgeon in Gurgaon, Delhi & India</title>
+        <meta name="description" content="Dr. BK Garg is a cosmetic surgeon in india having experience of more than 20 years.Dr. BK Garg is a prominent face in the field of cosmetic surgery.">
         <?php include 'header.php';?>
         <script src="https://app.quickblog.co/js/embed.js?qb_id=2453NLvZFF9evqZww8gAHx3cgo0730u4NCDNyOuPkD5Y"></script>
         

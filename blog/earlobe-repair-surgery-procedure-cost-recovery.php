@@ -31,7 +31,7 @@
                     <br><br>
                     <div class="inner_text_blog">
                         <p>The earlobe is a delicate, cartilaginous structure. It can get injured due to a variety of causes. The most common being the stretching of the earlobe hole made for earrings. Earrings are a popular ornament worn by most women in India. This is increasingly becoming common with men as well. Wearing heavy earrings can lead to stretching and widening of the hole in the earlobe. The ear lobe can also be injured because of trauma.</p>
-                        <p>Whatever the cause might be, all these problems related to the ear lobe can be corrected by an earlobe repair surgery. In this article, we will talk about <b>earlobe repair surgery</b> in detail and also answer some of the common questions like <b>earlobe repair cost in Gurgaon</b>, the <a href="https://www.iconiquebydrbkgarg.com/">best plastic surgeon in Gurgaon</a>, etc. </p>
+                        <p>Whatever the cause might be, all these problems related to the ear lobe can be corrected by an earlobe repair surgery. In this article, we will talk about <b>earlobe repair surgery</b> in detail and also answer some of the common questions like <b>earlobe repair cost in Gurgaon</b>, the <a href="https://www.iconiquebydrbkgarg.com/">plastic surgeon in Gurgaon</a>, etc. </p>
 
                         <h2>Earlobe Repair Procedure</h2>
                         <p>Many different kinds of earlobe repair surgeries are performed for different people. Its costs depend on the factors like the extent of the ear lobe injury, the patient’s age, expectations, etc. </p>
@@ -89,7 +89,7 @@
 						
 						<p>Keeping all these factors in mind, <b>earlobe repair cost in Gurgaon</b> can range anywhere between INR 30,000 to INR 50,000. </p>
 						
-						<p>It is important to note that the cost for re-surgeries is often more compared to the earlobe repair surgery done for the first time because re-surgeries often require more complex procedures. Hence, you must choose only the best plastic surgeon in Gurgaon for your earlobe repair.</p>
+						<p>It is important to note that the cost for re-surgeries is often more compared to the earlobe repair surgery done for the first time because re-surgeries often require more complex procedures. Hence, you must choose only a plastic surgeon in Gurgaon for your earlobe repair.</p>
                         
                         
 
@@ -132,10 +132,10 @@
                        
                     
                         <h4>Take Away</h4>
-                        <p>This was a brief article on earlobe repair surgery explaining all the necessary information you need to know. Earlobes are an often ignored structure on the face. But they are significant for the proper look of your face. Your face is always visible to everybody. Thus, you must choose only the best plastic surgeon in Gurgaon for any facial cosmetic surgery. </p>
+                        <p>This was a brief article on earlobe repair surgery explaining all the necessary information you need to know. Earlobes are an often ignored structure on the face. But they are significant for the proper look of your face. Your face is always visible to everybody. Thus, you must choose only a plastic surgeon in Gurgaon for any facial cosmetic surgery. </p>
 						
 						
-                        <p><a href="https://www.iconiquebydrbkgarg.com/">Dr. BK Garg</a> is the best plastic surgeon in Gurgaon. He has over 20 years of professional experience in performing all kinds of cosmetic surgeries. He performs all the procedures with great skill and finesse, ensuring that the patients do not suffer from any kind of complications and experience zero to minimal scarring. Therefore, Dr. BK Garg is the best choice when looking for a <a href="https://www.iconiquebydrbkgarg.com/">plastic surgeon in Gurgaon</a>.  </p>
+                        <p><a href="https://www.iconiquebydrbkgarg.com/">Dr. BK Garg</a> is a plastic surgeon in Gurgaon. He has over 20 years of professional experience in performing all kinds of cosmetic surgeries. He performs all the procedures with great skill and finesse, ensuring that the patients do not suffer from any kind of complications and experience zero to minimal scarring. Therefore, Dr. BK Garg is the best choice when looking for a <a href="https://www.iconiquebydrbkgarg.com/">plastic surgeon in Gurgaon</a>.  </p>
                         
                     </div>
                 </div>

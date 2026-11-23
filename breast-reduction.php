@@ -29,39 +29,7 @@
       
     </div>
 
-    <section class="why_choose">
-      <div class="container">
-        <div class="text_heading">
-          <h2>Breast reduction Before After</h2>
-        </div>
-        <div class="row row_box">
-          <div class="col-md-6 col-12">
-            <div class="box_img tummy">
-                <img src="images/services/breast_reduction_1.png" alt="Breast Reduction" class="img-fluid">
-            </div>
-          </div>
-
-          <div class="col-md-6 col-12">
-            <div class="box_img tummy">
-                <img src="images/services/breast_reduction_2.png" alt="Breast Reduction" class="img-fluid">
-            </div>
-          </div>
-
-        </div>
-        <div class="box_rating">
-        <p class="para">“I’ve been visiting Iconique for over a year now for a course of laser hair removal and facials, staff are always warm and welcoming, Dr. Garg  was fantastic at talking through the treatments and answering all of my questions.”</p>
-        <div class="star-rating">
-        <ul class="list-inline">
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-        </ul>
-      </div>
-        </div>
-      </div>
-    </section>
+    <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
    <section class="procedure_area">
       <div class="container">
        <!--  <div class="text_heading">
@@ -84,7 +52,7 @@
 </li>
 
 <div>
-    <iframe  width="100%" height="500"  src="https://www.youtube.com/embed/b-_eQie0SgY" title="Breast Reduction Surgery in Gurugram | Breast Reduction Tips, Causes and Symptoms - Dr BK Garg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <iframe  width="100%" height="500"  src="https://www.youtube-nocookie.com/embed/b-_eQie0SgY" title="Breast Reduction Surgery in Gurugram | Breast Reduction Tips, Causes and Symptoms - Dr BK Garg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
   
   </ul>
@@ -148,10 +116,10 @@
                                     <div class="text_heading">
                                         <h2 class="head_h2">Cost of procedure</h2>
                                     </div>
-                                    <p class="big_alpha" style="text-align: justify;">Just like any other surgery or medical procedure the cost of breast reduction surgery also depends upon many aspects. You have to consider the doctor's experience, clinic/hospital location, facilities at the hospital, and the method used for reduction. Also, the duration of your stay in the hospital and necessary medication contributes to the overall cost. If you are looking for a reasonable place for your surgery, Dr. Garg is the right person to go to. You get the expert care and quality treatment in the most affordable pricing.</p>
+                                    <p class="big_alpha" style="text-align: justify;">Just like any other surgery or medical procedure the cost of breast reduction surgery also depends upon many aspects. You have to consider the doctor's experience, clinic/hospital location, facilities at the hospital, and the method used for reduction. Also, the duration of your stay in the hospital and necessary medication contributes to the overall cost. If you are looking for a reasonable place for your surgery, Dr. Garg is the right person to go to. Costs are explained in detail at your consultation.</p>
 
                                     <br>
-                                    <iframe width="100%" height="400" src="https://www.youtube.com/embed/Z8w06MI3ywo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                                    <iframe width="100%" height="400" src="https://www.youtube-nocookie.com/embed/Z8w06MI3ywo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                                 </div>
                             </div>
                        </div>
@@ -239,7 +207,7 @@
                            <div class="text_heading">
           <h2 class="head_h">Cost</h2>
         </div>
-       <p>Just like any other surgery or medical procedure the cost of breast reduction surgery also depends upon many aspects. You have to consider the doctor's experience, clinic/hospital location, facilities at the hospital, and the method used for reduction. Also, the duration of your stay in the hospital and necessary medication contributes to the overall cost. If you are looking for a reasonable place for your surgery, Dr. Garg is the right person to go to. You get the expert care and quality treatment in the most affordable pricing.
+       <p>Just like any other surgery or medical procedure the cost of breast reduction surgery also depends upon many aspects. You have to consider the doctor's experience, clinic/hospital location, facilities at the hospital, and the method used for reduction. Also, the duration of your stay in the hospital and necessary medication contributes to the overall cost. If you are looking for a reasonable place for your surgery, Dr. Garg is the right person to go to. Costs are explained in detail at your consultation.
 </p>
                          </div>
                        </div>
@@ -251,36 +219,7 @@
       </div>
     </section>
 
-    <section class="review new_review">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-5"></div>
-          <div class="col-md-7">
-            <div class="box">
-              <p>“I’ve been visiting Iconique for over a year now for a course
-oflaser hair removal and facials, staff are always warm and
-welcoming, Dr. Garg was fantastic at talking through the
-treatments and answering all of my questions.”
-</p>
-<h5><b>- Anisha Garg</b></h5>
-<div class="star-rating">
-        <ul class="list-inline">
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star-o"></i></li>
-        </ul>
-      </div>
-
-      <a href="#" class="learn_more">All Review <span class="fa fa-chevron-right icons"></span></a>
-            </div>
-            
-          </div>
-        </div>
-      </div>
-      
-    </section>
+    <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
     <section class="box_schedule">
       <div class="container">
         <div class="box_shedule_content">

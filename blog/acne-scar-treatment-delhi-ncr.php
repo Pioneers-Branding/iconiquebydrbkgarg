@@ -2,7 +2,7 @@
 <html lang="en">
     <head>
         <title> Acne Scar Treatment In Dlf Phase 4 | Dr. Bk Garg </title>
-        <meta name="description" content="Get Best Acne Scar Removal Treatment by Experienced Dermatologist Dr BK Garg. Finest Treatment with Best Results at Affordable Cost. For More Info Visit Site.">
+        <meta name="description" content="Get Best Acne Scar Removal Treatment by Experienced Dermatologist Dr BK Garg. Treatment planned after a detailed consultation. For More Info Visit Site.">
         <?php include "header.php";?>
     </head>
     <body>

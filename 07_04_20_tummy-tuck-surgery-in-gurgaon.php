@@ -2,7 +2,7 @@
 <html>
     <head>
         <title> Vaginal Rejuvenation Treatment in Gurgaon, Delhi - Iconique By Dr BK Garg </title>
-        <meta name="description" content="Choose Best Laser Vaginal Rejuvenation Treatment in Gurgaon, Delhi at Iconique By Dr BK Garg. Safe and cost effective treatment with guaranteed results and without pain">
+        <meta name="description" content="Choose Best Laser Vaginal Rejuvenation Treatment in Gurgaon, Delhi at Iconique By Dr BK Garg. Treatment planned after a detailed consultation">
         <?php include "header.php";?>
     </head>
     <body>
@@ -23,7 +23,7 @@
         <section class="blog_divider">
             <div class="container">
                 <div class="box_right_blog1">
-                    <div style="text-align: center; padding: 10px 0px; font-weight: 600;">Learn from one of the Best Surgeon in Gurgaon ~ B.K Garg</div>
+                    <div style="text-align: center; padding: 10px 0px; font-weight: 600;">Learn from one of the experienced Surgeon in Gurgaon ~ B.K Garg</div>
                     <img src="images/vaginal-rejuvenation-banner" alt="vaginal rejuvenation" class="img-fluid">
                     <div class="inner_text_blog">
                         <p>It’s estimated that around 40 percent of women suffer from various forms of vaginal dysfunction from vaginal dryness or pain during sex, changes in orgasm to urinary incontinence. After menopause, the lack of estrogen hormone affects vaginal lubrication and causes many age-related vaginal problems. These unhealthy vaginal conditions affect both the physiological and psychological aspects of a woman’s overall health. Thus, for any woman, it’s a natural urge to counteract these signs of aging.</p>
@@ -76,7 +76,7 @@
                         <h3 class="blog_heading">4. What is the Cost of Vaginal Rejuvenation in Gurgaon?</h3>
                         <p>The cost of vaginal tightening depends on where the client is getting it done, type of clinic, its reputation, doctor’s fee, type of procedure, medical condition of the patient, post-surgical complications (if any), etc. Approximate cost for treatment in Gurgaon ranges from 60,000 to 1.6 lakh rupees.</p>
                         <h4>How to choose the right center for Vaginal Rejuvenation?</h4>
-                        <p>The vaginal rejuvenation procedure involves many choices but the first and most important is selecting the best center in your area. When choosing the right center you need to evaluate the clinic’s reputation, doctor’s experience, and patient reviews. By choosing the right clinic, you can be assured that you are choosing a qualified, highly-trained plastic surgeon.</p>
+                        <p>The vaginal rejuvenation procedure involves many choices but the first and most important is selecting a center in your area. When choosing the right center you need to evaluate the clinic’s reputation, doctor’s experience, and patient reviews. By choosing the right clinic, you can be assured that you are choosing a qualified, highly-trained plastic surgeon.</p>
                         <h4>Facilities that you will get at Iconique (clinic)?</h4>
                         <p>If you do decide to move forward with vaginal rejuvenation at Iconique, you can rest assured that you’ve come to the right place. At Iconique, our skilled and compassionate staff has extensive experience and we are dedicated to providing high-quality care to every single patient. There are various procedures that are administered by a group of experts under the guidance of Dr. B K Garg. Dr. Garg has close to two decades of experience in cosmetic surgery and aesthetics.</p>
                         <p>Whatever your personal requirements, Iconique Clinic can provide the leading experts and techniques in its advanced center at Gurgaon.</p>

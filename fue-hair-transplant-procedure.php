@@ -41,7 +41,7 @@
                             <li>Any necessary medication of heart and blood pressure should be continued even on the day of the procedure and any prescribed inhalers must be carried along.</li>
                             <li>You must skip out on smoking and drinking at least two weeks before the procedure as it may hinder the healing process</li>
                         </ol>
-                        <p>For any of these guidelines, it is important to consult with the best FUE hair transplant doctors.</p>
+                        <p>For any of these guidelines, it is important to consult with the FUE hair transplant doctors.</p>
 
                         <h3 class="blog_heading">How does FUE Hair Transplant work?</h3>
                         <p>Over time, the follicles live through the three-way cycle of growth and regrowth. Gradually, the strength of these follicles declines and the hair growth eventually comes to a halt in those particular areas. Through the FUE hair transplant procedure, the weak follicles are replaced with those that still have the strength to grow hair. This way, after the FUE hair transplant surgery and the completion of the natural healing process, hair growth starts again.</p>
@@ -81,7 +81,7 @@
                         <p>In the case of any of these side effects experienced, you must inform the doctor immediately.</p>
 
                         <h3 class="blog_heading">Is FUE Hair Transplant a successful procedure?</h3>
-                        <p>There have been cases where people have opted for over-the-counter hair restoration products over surgeries and have faced disappointment. That is because the FUE hair transplant procedure has been seen to lead towards a better and successful treatment outcome. However, it depends on the pre-conditions of the hair follicles, the success as wel as accuracy rate of the procedure performed. Therefore, it is important to get a thorough consultation before understanding your condition and guarantee a higher success rate.</p>
+                        <p>There have been cases where people have opted for over-the-counter hair restoration products over surgeries and have faced disappointment. That is because the FUE hair transplant procedure has been seen to lead towards a better and successful treatment outcome. However, it depends on the pre-conditions of the hair follicles, the success as wel as accuracy rate of the procedure performed. Therefore, it is important to get a thorough consultation so that your condition is properly understood before treatment.</p>
 
                         <h3 class="blog_heading">FUE Hair Transplant recovery process</h3>
                         <p>You might question ‘is FUE hair transplant safe’ and what happens afterward. Some people are often concerned, and the question ‘is FUE hair transplant painful’ in the long run. It is not. The overall recovery process of the treatment is quick and, to an extent, painless as well. One might experience some swelling and discomfort for about three days after the procedure. But the recovery completely depends on the accuracy of the procedure and the aftercare.</p>
@@ -98,7 +98,7 @@
                         <p>You might notice hair fall at the beginning of the healing process. This is quite normal. You may start noticing the actual growth and positive difference after 3-4 months.</p>
 
                         <h3 class="blog_heading">Conclusion</h3>
-                        <p>The FUE hair transplant process is a tricky one. It’s accuracy and success depend solely on the expertise of the surgeon. The average cost of FUE hair transplant in India is between Rs.3 lakhs to Rs.12.2 lakhs. The FUE hair transplant cost also depends on the number of hair follicles being transplanted, and the amount of the scalp area being treated. India has some of the best doctors, who are highly experienced with the FUE hair transplant procedure and, can provide the best before, during, and aftercare at the best prices.</p>
+                        <p>The FUE hair transplant process is a tricky one. It’s accuracy and success depend solely on the expertise of the surgeon. The average cost of FUE hair transplant in India is between Rs.3 lakhs to Rs.12.2 lakhs. The FUE hair transplant cost also depends on the number of hair follicles being transplanted, and the amount of the scalp area being treated. India has some of the doctors, who are highly experienced with the FUE hair transplant procedure and, provides care before, during and after the procedure.</p>
                         <p>In some cases, people might undergo FUE hair transplant treatment but see no visible effects and no positive outcome. Such people can opt for a more professional doctor who has done a noticeable number of successful cases. Consultation with such a doctor can put their minds at ease and help them decide on a repeat treatment, this time with a higher success rate.</p>
                     </div>
                 </div>

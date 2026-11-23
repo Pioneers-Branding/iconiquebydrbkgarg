@@ -42,7 +42,7 @@
                         <p>FUE is a less invasive technique and there is minimum scarring involved. After transplantation is complete, there are no requirements of stitches and it will only leave small, practically invisible scars. While in FUT a large cut is taken and requires more time to recover. The pain experienced after surgery also varies according to the technique used.</p>
                         <p>Both these methods are safe and are done by experts in hair transplantation.</p>
                         <p>The choice of procedure is based on availability of donor hair and balding patterns. FUE can be particularly suitable for patients with less donor hair available on the head and who wants to use body hair.</p>
-                        <p>Both these procedures have been used in the hair industry for years and with recent innovations with respect to equipment and techniques, such as the introduction of a robotic system for harvesting grafts makes the process safer with little or no side effects.</p>
+                        <p>Both these procedures have been used in the hair industry for years and with recent innovations with respect to equipment and techniques, such as the introduction of a robotic system for harvesting grafts can make the process safer, though some side effects are still possible.</p>
                         <p>The most assured way to get the successful outcome is to choose the right hair professional to perform the procedure.</p>
 
                         <h3 class="blog_heading">Is it possible that you could need another hair transplant?</h3>

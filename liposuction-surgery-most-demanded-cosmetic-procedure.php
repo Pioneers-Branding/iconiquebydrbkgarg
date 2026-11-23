@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 	<head>
-		<title> Best Liposuction Treatment In Dlf Phase 4| Dr. Bk Garg </title>
+		<title> Liposuction Treatment In Dlf Phase 4| Dr. Bk Garg </title>
         <meta name="description" content="Liposuction is the most demanded procedure for fat removal from various parts of the body. Due to its fast result and safety measures it is in demand.">
 		<?php include "header.php";?>
 	</head>
@@ -139,7 +139,7 @@
                             <li>healing problems</li>
                         </ul></div>
                         <div class="col-sm-12">
-                            <iframe width="100%" height="392" src="https://www.youtube.com/embed/lxf5PcGuArg" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="392" src="https://www.youtube-nocookie.com/embed/lxf5PcGuArg" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                         <h4 class="blog_heading">What is the downtime of the Liposuction procedure?</h4>
                         <p>After liposuction surgery, swelling in and around the treated area usually subsides within a few weeks and the site appears less bulky. Depending on the type of surgery, the period of your stay in the hospital is decided. However, bruising, swelling, and soreness of the treatment site may last for at least a few weeks.</p>

@@ -5,7 +5,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <title>Permanent Tattoo Removal In Gurgaon | Dr. Bk Garg</title>
-    <meta name="description" content="Dr. BK Garg is the best plastic surgeon in Gurgaon who offers affordable and safe laser tattoo removal service in DLF Phase 4 Gurgaon">
+    <meta name="description" content="Dr. BK Garg is a plastic surgeon in Gurgaon who offers affordable and safe laser tattoo removal service in DLF Phase 4 Gurgaon">
    <?php include 'header.php';?>
   </head>
   <body>
@@ -33,41 +33,7 @@
       
     </div>
 
-    <section class="why_choose">
-      <div class="container">
-        <div class="text_heading">
-          <h2>tattoo removal Before After</h2>
-        </div>
-        <div class="row row_box">
-          <div class="col-md-3 col-12">
-            <div class="box_img tummy">
-            </div>
-          </div>
-          <div class="col-md-6 col-12">
-            <div class="box_img tummy">
-                <img src="images/services/tatoo_removal_1.png" alt="Tattoo Removal in Gurgaon" class="img-fluid">
-            </div>
-          </div>
-          <div class="col-md-3 col-12">
-            <div class="box_img tummy">
-            </div>
-          </div>
-
-        </div>
-        <div class="box_rating">
-        <p class="para">“I’ve been visiting Iconique for over a year now for a course of laser hair removal and facials, staff are always warm and welcoming, Dr. Garg  was fantastic at talking through the treatments and answering all of my questions.”</p>
-        <div class="star-rating">
-        <ul class="list-inline">
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-        </ul>
-      </div>
-        </div>
-      </div>
-    </section>
+    <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
          <section class="procedure_area">
       <div class="container">
        <!--  <div class="text_heading">
@@ -86,7 +52,7 @@
             Laser treatments result in clear skin without any scars. It takes only a few days for the healing process. No part of the skin is cut or burnt in this process.
         </p>
         <div>
-            <iframe  width="100%" height="500" src="https://www.youtube.com/embed/9T-Ry2V2zZ8" title="क्या Tattoo 100% हटा सकते है ? | Permanent Tattoo Removal Treatment | Dr. Bk Garg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <iframe  width="100%" height="500" src="https://www.youtube-nocookie.com/embed/9T-Ry2V2zZ8" title="क्या Tattoo 100% हटा सकते है ? | Permanent Tattoo Removal Treatment | Dr. Bk Garg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
       </div>
     </div>
@@ -130,7 +96,7 @@
             </div>
             <p class="big_alpha" style="text-align: justify;">
                 Depending on the color, pattern, size and body part it might take a few sessions to completely remove the tattoo and this factor will affect the overall cost. The prices will also vary based on the types of ink used for pigmentation as some inks are easy to break down but some are tough ones, which might need repetitive sessions. <br>
-                Before the first session, your skin will be analyzed and you will get full assumption regarding the time and money that has to be spent. Our services are available to our patients at a comparatively lower price when compared to the other clinics with world-class facilities, latest equipment, and a team of experts like ours.<br>
+                Before the first session, your skin will be analyzed and you will get full assumption regarding the time and money that has to be spent. The cost of treatment depends on your individual treatment plan and is explained at your consultation.<br>
                 Our patients claim the prices to be very affordable. We take care of the patient’s priority and work accordingly with the time period the method and the price package he is comfortable with.
             </p>
         </div>
@@ -198,7 +164,7 @@
                                     </div>
                                     <p>
                                         Depending on the color, pattern, size and body part it might take a few sessions to completely remove the tattoo and this factor will affect the overall cost. The prices will also vary based on the types of ink used for pigmentation as some inks are easy to break down but some are tough ones, which might need repetitive sessions. <br>
-                                        Before the first session, your skin will be analyzed and you will get full assumption regarding the time and money that has to be spent. Our services are available to our patients at a comparatively lower price when compared to the other clinics with world-class facilities, latest equipment, and a team of experts like ours.<br>
+                                        Before the first session, your skin will be analyzed and you will get full assumption regarding the time and money that has to be spent. The cost of treatment depends on your individual treatment plan and is explained at your consultation.<br>
                                         Our patients claim the prices to be very affordable. We take care of the patient’s priority and work accordingly with the time period the method and the price package he is comfortable with.
                                     </p>
                                 </div>
@@ -210,31 +176,7 @@
         </div>
     </section>
 
-    <section class="review new_review">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-5"></div>
-                <div class="col-md-7">
-                    <div class="box">
-                        <p>
-                            “I’ve been visiting Iconique for over a year now for a course of laser hair removal and facials, staff are always warm and welcoming, Dr. Garg was fantastic at talking through the treatments and answering all of my questions.”
-                        </p>
-                        <h5><b>- Anisha Garg</b></h5>
-                        <div class="star-rating">
-                            <ul class="list-inline">
-                                <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                                <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                                <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                                <li class="list-inline-item"><i class="fa fa-star"></i></li>
-                                <li class="list-inline-item"><i class="fa fa-star-o"></i></li>
-                            </ul>
-                        </div>
-                        <a href="#" class="learn_more">All Review <span class="fa fa-chevron-right icons"></span></a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
     <section class="box_schedule">
         <div class="container">
             <div class="box_shedule_content">

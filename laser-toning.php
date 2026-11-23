@@ -30,39 +30,7 @@
       
     </div>
 
-    <section class="why_choose">
-      <div class="container">
-        <div class="text_heading">
-          <h2>laser toning Before After</h2>
-        </div>
-        <div class="row row_box">
-          <div class="col-md-6 col-12">
-            <div class="box_img tummy">
-                <img src="images/services/laser_toning_1.png" alt="Laser toning treatment" class="img-fluid">
-            </div>
-          </div>
-
-          <div class="col-md-6 col-12">
-            <div class="box_img tummy">
-                <img src="images/services/laser_toning_2.png" alt="Laser toning treatment" class="img-fluid">
-            </div>
-          </div>
-
-        </div>
-        <div class="box_rating">
-        <p class="para">“I’ve been visiting Iconique for over a year now for a course of laser hair removal and facials, staff are always warm and welcoming, Dr. Garg  was fantastic at talking through the treatments and answering all of my questions.”</p>
-        <div class="star-rating">
-        <ul class="list-inline">
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-        </ul>
-      </div>
-        </div>
-      </div>
-    </section>
+    <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
      <section class="procedure_area">
       <div class="container">
        <!--  <div class="text_heading">
@@ -85,7 +53,7 @@
             • It causes minimum discomfort and no downtime.
         </p>
         <div>
-            <iframe width="100%" height="500"  src="https://www.youtube.com/embed/rSXEyxtFqHI" title="क्या आप सही तरीके से Laser Tonning करवा रहे हैं | Laser Toning for Pigmentation &amp; Skin Rejuvenation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <iframe width="100%" height="500"  src="https://www.youtube-nocookie.com/embed/rSXEyxtFqHI" title="क्या आप सही तरीके से Laser Tonning करवा रहे हैं | Laser Toning for Pigmentation &amp; Skin Rejuvenation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
       </div>
     </div>
@@ -101,7 +69,7 @@
         </div>
         <p class="big_alpha" style="text-align: justify;">
             We perform laser toning with the help of an ND Yag laser in Q switched mode. It is gentle to your skin. The ND Yag laser in this mode uses the photo-thermolysis to selects the melanin-producing cells. The process looks for the pigment present in these cells to detect them. The laser is non-ablative. It provides a cumulative heat to the targeted cells and breaks them without destroying them. These pigment cells are removed from the system by the immune cells of the body. The heat from the laser also soothes the skin and stimulates the body's natural collagen production. <br>
-            It is an effective procedure that is highly safe and painless. The skin is cleaned for the procedure and a handheld instrument is used to treat your skin. You may only feel some sensation on the skin during the procedure or following the treatment. The non-ablative laser causes no damage to the skin. You do not face bruises or swelling. You can resume your regular life right after the treatment. The treatment also has a bleaching effect on the facial hairs which falls off and further brightens your skin. Typically the number of sessions required is four to six. It can effectively tone your face and other body parts as well.
+            It is generally a safe and well-tolerated procedure. The skin is cleaned for the procedure and a handheld instrument is used to treat your skin. You may only feel some sensation on the skin during the procedure or following the treatment. The non-ablative laser causes no damage to the skin. You do not face bruises or swelling. You can resume your regular life right after the treatment. The treatment also has a bleaching effect on the facial hairs which falls off and further brightens your skin. Typically the number of sessions required is four to six. It can effectively tone your face and other body parts as well.
         </p>
 </div>
 </div>
@@ -122,7 +90,7 @@
                 <h2 class="head_h2">Cost of laser toning</h2>
             </div>
             <p class="big_alpha" style="text-align: justify;">
-                The primary factors which impact the cost of laser toning procedure are skin-condition, the extent of pigmentation, and part of the body for which the treatment is to be done. The number of sessions required also affects cost. Different practitioners may charge you differently for the procedure. Dr. Garg provides you the treatment at the most honest pricing. He implements the procedure with the certified and world-class instruments. The treatment is performed in a patient-friendly environment at the most reasonable price.
+                The primary factors which impact the cost of laser toning procedure are skin-condition, the extent of pigmentation, and part of the body for which the treatment is to be done. The number of sessions required also affects cost. Different practitioners may charge you differently for the procedure. Dr. Garg provides you the treatment at the most honest pricing. He performs the procedure with certified instruments. The treatment is performed in a patient-friendly environment at the most reasonable price.
             </p>
         </div>
     </div>
@@ -174,7 +142,7 @@
         </div>
         <p class="big_alpha" style="text-align: justify;">
             We perform laser toning with the help of an ND Yag laser in Q switched mode. It is gentle to your skin. The ND Yag laser in this mode uses the photo-thermolysis to selects the melanin-producing cells. The process looks for the pigment present in these cells to detect them. The laser is non-ablative. It provides a cumulative heat to the targeted cells and breaks them without destroying them. These pigment cells are removed from the system by the immune cells of the body. The heat from the laser also soothes the skin and stimulates the body's natural collagen production. <br>
-            It is an effective procedure that is highly safe and painless. The skin is cleaned for the procedure and a handheld instrument is used to treat your skin. You may only feel some sensation on the skin during the procedure or following the treatment. The non-ablative laser causes no damage to the skin. You do not face bruises or swelling. You can resume your regular life right after the treatment. The treatment also has a bleaching effect on the facial hairs which falls off and further brightens your skin. Typically the number of sessions required is four to six. It can effectively tone your face and other body parts as well.
+            It is generally a safe and well-tolerated procedure. The skin is cleaned for the procedure and a handheld instrument is used to treat your skin. You may only feel some sensation on the skin during the procedure or following the treatment. The non-ablative laser causes no damage to the skin. You do not face bruises or swelling. You can resume your regular life right after the treatment. The treatment also has a bleaching effect on the facial hairs which falls off and further brightens your skin. Typically the number of sessions required is four to six. It can effectively tone your face and other body parts as well.
         </p>
                          </div>
                        </div>
@@ -187,7 +155,7 @@
           <h2 class="head_h">Cost of laser toning</h2>
         </div>
         <p class="big_alpha" style="text-align: justify;">
-                The primary factors which impact the cost of laser toning procedure are skin-condition, the extent of pigmentation, and part of the body for which the treatment is to be done. The number of sessions required also affects cost. Different practitioners may charge you differently for the procedure. Dr. Garg provides you the treatment at the most honest pricing. He implements the procedure with the certified and world-class instruments. The treatment is performed in a patient-friendly environment at the most reasonable price.
+                The primary factors which impact the cost of laser toning procedure are skin-condition, the extent of pigmentation, and part of the body for which the treatment is to be done. The number of sessions required also affects cost. Different practitioners may charge you differently for the procedure. Dr. Garg provides you the treatment at the most honest pricing. He performs the procedure with certified instruments. The treatment is performed in a patient-friendly environment at the most reasonable price.
             </p>
                          </div>
                        </div>
@@ -199,36 +167,7 @@
       </div>
     </section>
 
-    <section class="review new_review">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-5"></div>
-          <div class="col-md-7">
-            <div class="box">
-              <p>“I’ve been visiting Iconique for over a year now for a course
-oflaser hair removal and facials, staff are always warm and
-welcoming, Dr. Garg was fantastic at talking through the
-treatments and answering all of my questions.”
-</p>
-<h5><b>- Anisha Garg</b></h5>
-<div class="star-rating">
-        <ul class="list-inline">
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star-o"></i></li>
-        </ul>
-      </div>
-
-      <a href="#" class="learn_more">All Review <span class="fa fa-chevron-right icons"></span></a>
-            </div>
-            
-          </div>
-        </div>
-      </div>
-      
-    </section>
+    <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
     <section class="box_schedule">
       <div class="container">
         <div class="box_shedule_content">

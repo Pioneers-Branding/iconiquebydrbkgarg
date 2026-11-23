@@ -135,7 +135,7 @@ echo "<script>window.location='thankyou.php';</script>";
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
         <title>Book Consultation With Dr. Bk Garg | Dermatologist</title>
-        <meta name="description" content="Book your appointment today to get treated from the best dermatologist in DLF phase 4, Dr. BK Garg. Dr. BK Garg is a big name in the field of dermatology.">
+        <meta name="description" content="Book your appointment today to get treated from a dermatologist in DLF phase 4, Dr. BK Garg. Dr. BK Garg is a big name in the field of dermatology.">
         <?php include 'header.php';?>
     </head>
     <body>

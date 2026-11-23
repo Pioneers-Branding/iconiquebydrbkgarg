@@ -135,7 +135,7 @@
                         </ul></div>
                     </div>
                         <div class="col-sm-12">
-                            <iframe width="100%" height="392" src="https://www.youtube.com/embed/K0UbFw8Ln5w" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe width="100%" height="392" src="https://www.youtube-nocookie.com/embed/K0UbFw8Ln5w" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                         <h4 class="blog_heading">Can I wear makeup after rhinoplasty?</h4>
                         <p>

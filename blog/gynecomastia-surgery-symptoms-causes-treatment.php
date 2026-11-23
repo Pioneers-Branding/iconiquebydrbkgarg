@@ -149,7 +149,7 @@
                         <h4>Take Away</h4>
                         <p>This was a brief article on gynecomastia and <b>gynecomastia surgery </b>to help patients understand better about their condition. For further information, contact a qualified professional who will be able to guide you better.</p>
                         <p>Dr. BK Garg is a very renowned <a href="https://www.iconiquebydrbkgarg.com/">plastic surgeon in Gurgaon</a>. He has his clinic in Gurgaon and he provides a wide range of services to his patients including liposuction, tummy tuck, breast augmentation, rhinoplasty, and <a href="https://www.iconiquebydrbkgarg.com/gynecomastia">gynecomastia surgery in Gurgaon</a>.</p>
-                        <p>With years of experience and knowledge, Dr. BK Garg, along with his skilled team, is the best plastic surgeon in Gurgaon.</p>
+                        <p>With years of experience and knowledge, Dr. BK Garg, along with his skilled team, is a plastic surgeon in Gurgaon.</p>
                     </div>
                 </div>
                 <br><br><br>

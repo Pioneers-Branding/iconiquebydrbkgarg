@@ -134,7 +134,7 @@
                         <p>This was a brief article explaining everything you need to know about laser tattoo removal. Discuss all your doubts and apprehensions with your dermatologist very carefully before choosing a laser tattoo removal treatment </p>
 						
 						
-                        <p><a href="https://www.iconiquebydrbkgarg.com/">Dr. BK Garg</a> is a prominent face in the field of cosmetic surgeries and has over 20 years of experience in providing all kinds of cosmetic surgeries to his patients. His patient testimonials are proof of his skill and expertise. He provides laser tattoo removal in Gurgaon at the most affordable rates. He is frequently credited with being the <a href="https://www.iconiquebydrbkgarg.com/">best cosmetic surgeon in Gurgaon</a>. </p>
+                        <p><a href="https://www.iconiquebydrbkgarg.com/">Dr. BK Garg</a> is a prominent face in the field of cosmetic surgeries and has over 20 years of experience in providing all kinds of cosmetic surgeries to his patients. He provides laser tattoo removal in Gurgaon. He is frequently credited with being the <a href="https://www.iconiquebydrbkgarg.com/">cosmetic surgeon in Gurgaon</a>. </p>
                         
                     </div>
                 </div>

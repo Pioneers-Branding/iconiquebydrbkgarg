@@ -4,6 +4,7 @@
     
 
 <head>
+<?php include_once __DIR__ . '/../../compliance/consent-head.php'; ?>
         <title>Hair Transplants</title>
         <meta http-equiv="content-type" content="text/html;charset=UTF-8" />
          <meta name="description" content="">
@@ -34,10 +35,9 @@
     s = b.getElementsByTagName(e)[0];
     s.parentNode.insertBefore(t, s)
 }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '422754881854159');
+fbq('consent',(window.ickConsent&&window.ickConsent.m)?'grant':'revoke');fbq('init', '422754881854159');
 fbq('track', 'PageView');
- </script> <noscript><img height="1" width="1" alt="best plastic surgeon in gurgaon" style="display:none"
-         src="https://www.facebook.com/tr?id=422754881854159&ev=PageView&noscript=1" /></noscript>
+ </script> 
         
       <!--facebook pixel code start here-->
       
@@ -112,8 +112,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     </head>
     <body>
         
-     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M8RFWT4"
-    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+     
         
         <!--<div id="fixed-social">-->
         <!--  <div>-->
@@ -158,7 +157,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <!--    <div class="container">-->
             <!--        <div class="row justify-content-center text-center">-->
             <!--            <div class="col-12 text-center front_head">-->
-            <!--                <h1 class="section-title text_marron">Best Maternity Hospital in Delhi</h1>-->
+            <!--                <h1 class="section-title text_marron">Maternity Hospital in Delhi</h1>-->
             <!--            </div>-->
             <!--        </div>-->
             <!--    </div>-->
@@ -200,7 +199,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           
           
         <!-- End of HubSpot Embed Code -->
-    </body>
+    <?php include_once __DIR__ . '/../../compliance/footer.php'; ?>
+</body>
 
 <!-- Mirrored from www.scihospital.in/sci-maternity-landing-page-h/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 16 Mar 2021 13:20:14 GMT -->
 </html>

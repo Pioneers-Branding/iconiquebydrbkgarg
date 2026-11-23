@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en-US">
 	<head>
+<?php include_once __DIR__ . '/../compliance/consent-head.php'; ?>
 		<meta charset="utf-8">
 		<title> BK Garg | Thankyou | Tummy Tuck Procedure </title>
 		<meta name="description" content="">
@@ -29,11 +30,11 @@
 		    t.src=v;s=b.getElementsByTagName(e)[0];
 		    s.parentNode.insertBefore(t,s)}(window, document,'script',
 		    'https://connect.facebook.net/en_US/fbevents.js');
-		    fbq('init', '422754881854159');
+		    fbq('consent',(window.ickConsent&&window.ickConsent.m)?'grant':'revoke');fbq('init', '422754881854159');
 		    fbq('track', 'PageView');
 	    </script>
     
- 		<noscript>  <img height="1" width="1" alt="best plastic surgeon in gurgaon" style="display:none" src="https://www.facebook.com/tr?id=422754881854159&ev=PageView&noscript=1" /></noscript>
+ 		
     	<!-- End Facebook Pixel Code -->
 	</head>
 	<body class="" id="top">
@@ -55,5 +56,6 @@
 		</section>
 	  	<script type="text/javascript" src="js/components.js"></script>
 	  	<script type="text/javascript" src="js/custom.js"></script>
-	</body>
+	<?php include_once __DIR__ . '/../compliance/footer.php'; ?>
+</body>
 </html>

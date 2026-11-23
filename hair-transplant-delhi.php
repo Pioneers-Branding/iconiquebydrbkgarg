@@ -5,7 +5,7 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
         <title>Hair Transplant Surgeon In Delhi | Dr BK Garg</title>
-        <meta name="description" content="Dr. BK Garg, the best hair transplant surgeon in Delhi, uses advanced hair transplant techniques at affordable prices. Book An Appointment or Call Now">
+        <meta name="description" content="Dr. BK Garg, a hair transplant surgeon in Delhi, uses advanced hair transplant techniques at affordable prices. Book An Appointment or Call Now">
         <meta name="keywords" content="Hair Transplant in Delhi">
         <!-- Bootstrap CSS -->
         <?php include 'header.php';?>
@@ -31,7 +31,7 @@
                     <h1 class="inner_head">Hair Transplant Surgeon In Delhi</h1>
                     <p>Good skin and hair enhance your overall health and youth. Hair thinning or scalp hair loss, an outcome of stress and pollution, indicates health problems and can bring down self-esteem and confidence.</p>
                     <p>Hair transplantation implies techniques to improve your fuller hair appearance and yonder look. A hair transplant surgeon works on the hair loss or balder areas by implanting follicular hair units or hair segments to help cover these regions with thick natural hair.</p>
-                    <p>If you are in Delhi, Dr. BK Garg, the <strong>best hair transplant surgeon in Delhi</strong>, uses advanced hair transplant techniques, ensuring you the desired hair look you aspire to at affordable prices.</p>
+                    <p>If you are in Delhi, Dr. BK Garg, the <strong>hair transplant surgeon in Delhi</strong>, uses advanced hair transplant techniques, ensuring you the desired hair look you aspire to at affordable prices.</p>
                 </div>
             </div>
         </div>
@@ -43,7 +43,7 @@
                  </div>
                    <p style="text-align: justify;">Follicular Unit Extraction is a very delicate and individually tailored procedure where the surgeon micro-punches individual hair follicles from the hair-filled regions and implants them in the thinner hair areas. Dr. BK Garg is known to conduct this crucial process by maintaining safe standards and causing fewer side effects.<br>
                    The FUE procedure requires the surgeon to study and investigate the patient's medical and facial profile before devising a proper treatment plan. Dr. BK Garg’s interest and passion in piloting comprehensive hair restoration strategies and executing them accurately with minimum patient discomfort stand him apart from others. </p>
-<p>His hands-on experience in handling complex FUE procedures and managing crucial cases with robotics and 3-D imaging process makes him the best hair transplant surgeon in Delhi for FUE technique.</p>
+<p>His hands-on experience in handling complex FUE procedures and managing crucial cases with robotics and 3-D imaging process makes him a hair transplant surgeon in Delhi for FUE technique.</p>
 </div>
             </div>
 
@@ -58,10 +58,10 @@
                 <div class="row row_box_inner">
                     <div class="col-md-12 col-12">
                       <div class="text_heading">
-                            <h2 class="head_h2">Which is the best doctor for a hair transplant in Delhi?</h2>
+                            <h2 class="head_h2">Which is a doctor for a hair transplant in Delhi?</h2>
                         </div>
                         <p class="big_alpha" style="text-align: justify;">
-                        Hair transplant doctors need exceptional skill sets and training in handling advanced hair restoration procedures such as robotic hair transplants. The doctor will analyse the thin hairline regions of the scalp, eyebrows, moustache, or beard to fill the lacunas with thick hair from other donor sites. Dr. BK Garg, the best hair transplant doctor in Delhi, can scrutinise the intricately and treat them precisely.
+                        Hair transplant doctors need exceptional skill sets and training in handling advanced hair restoration procedures such as robotic hair transplants. The doctor will analyse the thin hairline regions of the scalp, eyebrows, moustache, or beard to fill the lacunas with thick hair from other donor sites. Dr. BK Garg, a hair transplant doctor in Delhi, can scrutinise the intricately and treat them precisely.
                         </p>
                     </div>
                     
@@ -148,15 +148,15 @@ However, it is important to note that the costs are likely to differ on individu
                      <div class="container container_box">
                 <div class="col-md-12 col-12">
                     <div class="text_heading">
-                        <h2 class="head_h2">Why is Dr. BK Garg the Best Hair Transplant Surgeon in Delhi?</h2>
+                        <h2 class="head_h2">Why is Dr. BK Garg a Hair Transplant Surgeon in Delhi?</h2>
                     </div>
                     <p style="text-align: justify;">Unlike the “One size fits All” type of treatments, hair transplantation surgeons need to ensure personalised hair treatment solutions based on the head and face structure and other deciding factors. Dr. BK Garg assures you of the required solution for your excessive hair loss issue.</p>
-                    <p style="text-align: justify;">Here are some reasons you need to consider Dr. BK Garg, the best hair transplant surgeon in Delhi, for your hair loss problems.</p>
+                    <p style="text-align: justify;">Here are some reasons you need to consider Dr. BK Garg, a hair transplant surgeon in Delhi, for your hair loss problems.</p>
                     <ul  class="dot_list">
                     <li><strong>More than two decades of experience in hair transplantation:</strong> Hair transplant procedures require meticulous planning and experience as the individual hair follicles need to be picked up and placed carefully aligning to the side and look of the individual. Dr. BK Garg’s extensive experience handling delicate hair transplantation procedures adds to his high qualification and skill. </li>
                     <li><strong>Individualised hair solutions:</strong> Hair restoration depends on the surgeon's artistic skill and scientific approach. Dr. Bk Garg has vast aesthetic expertise and can place the grafts according to the patient’s facial profile, medical concerns, age, and gender. He has remarkable artistic skills to create hairlines and give the best aesthetic outcome. </li>
                     <li><strong>Attention to detail and aesthetics:</strong> During hair restoration, the surgeon requires to understand the hairline angle and direction and place them correctly to give the desired aesthetic appeal. Dr. BK Garg conducts deep investigations and attention to every minute detail of hair transplantation and the aesthetic requirements of an individual. </li>
-                    <li><strong>Compassionate and empathetic:</strong> Hair loss and baldness can get disturbing and distressing. Sometimes, it can drain out your self-confidence as well. Dr. BK Garg understands the emotional toll you have been through due to uncontrolled hair loss and receding hairlines. He makes sure that he gives time and listens to your concerns carefully before drawing a treatment plan for the best hair transplant. </li>
+                    <li><strong>Compassionate and empathetic:</strong> Hair loss and baldness can get disturbing and distressing. Sometimes, it can drain out your self-confidence as well. Dr. BK Garg understands the emotional toll you have been through due to uncontrolled hair loss and receding hairlines. He makes sure that he gives time and listens to your concerns carefully before drawing a treatment plan for the hair transplant. </li>
                     </ul>
                 </div>
             </div>
@@ -179,7 +179,7 @@ However, it is important to note that the costs are likely to differ on individu
                         <h2 class="head_h2">Why Choose Iconique By Dr. BK Garg?</h2>
                     </div>
                     <p style="text-align: justify;">Men and women often look for cosmetic enhancements and accidental corrections to their bodies. Plastic surgeons and cosmetologists give you the right solution and treatment by analysing the body and facial contours. Iconique, a brainchild of Dr. BK Garg, is a unit of highly qualified, experienced, and dedicated team of specialists who carefully read your cosmetic needs and bestow wide-ranging aesthetic treatments.</p>
-<p class="big_alpha" style="text-align: justify;">Trump features of Iconique, the best hair transplant clinic in Delhi, are:</p>
+<p class="big_alpha" style="text-align: justify;">Trump features of Iconique, a hair transplant clinic in Delhi, are:</p>
 <ul  class="dot_list">
 <li>Iconique is a well-knit team of hair transplant specialists and surgeons.</li>
 <li>Wide-ranging treatments at Iconique include traditional hand-picked procedures of FUT, robotic, and 3D imaging FUE procedures. </li>
@@ -363,15 +363,15 @@ However, it is important to note that the costs are likely to differ on individu
             <div class="container">
                 <div class="row">
                     <div class="col-xs-12 col-md-6">
-                        <iframe width="100%" height="300" src="https://www.youtube.com/embed/scqOnXa07Sg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        <iframe width="100%" height="300" src="https://www.youtube-nocookie.com/embed/scqOnXa07Sg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         <br><br>
                     </div>
                     <div class="col-xs-12 col-md-6">
-                        <iframe width="100%" height="300" src="https://www.youtube.com/embed/yyLbMt0SxFo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        <iframe width="100%" height="300" src="https://www.youtube-nocookie.com/embed/yyLbMt0SxFo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         <br><br>
                     </div>
                     <div class="col-xs-12 col-md-6">
-                        <iframe width="100%" height="300" src="https://www.youtube.com/embed/EHcafQknm3A" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        <iframe width="100%" height="300" src="https://www.youtube-nocookie.com/embed/EHcafQknm3A" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         <br><br>
                     </div>
                 </div>

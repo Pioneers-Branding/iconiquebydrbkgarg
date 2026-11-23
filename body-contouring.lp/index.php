@@ -2,6 +2,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+<?php include_once __DIR__ . '/../compliance/consent-head.php'; ?>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -77,7 +78,6 @@
                             <li><a href="#" class="smooth-scroll">Home</a></li>
                             <li><a href="#aboutus" class="smooth-scroll">About Us</a></li>
                             <li><a href="#services" class="smooth-scroll">Services</a></li>
-                            <li><a href="#testimonial" class="smooth-scroll">Testimonials</a></li>
                             
                            
                             <li><a href="#footer7-1" class="btn-nav btn-blue smooth-scroll">Request A Callback</a></li>
@@ -337,7 +337,7 @@
             <div class="inside-technology12">
                 <div class="container">
                     <div class="row">
-                      <p>We believe that body contouring is not just about liposuction or fat freezing. Singling out particular body part and treating it in complete isolation may not provide desired results.  Body contouring treatments are customised and planned after detailed evaluation and taking into account your expectations. Our treatments options range from being virtually scarless and being minimally invasive to surgical. We put lot of emphasis on helping you retain these improvements over long periods of time.</p>
+                      <p>We believe that body contouring is not just about liposuction or fat freezing. Singling out particular body part and treating it in complete isolation may not provide desired results.  Body contouring treatments are customised and planned after detailed evaluation and taking into account your expectations. Our treatment options range from minimally invasive to surgical. We put lot of emphasis on helping you retain these improvements over long periods of time.</p>
                     </div> 
                     <div class="content-spotlight-list">
                         <ul>
@@ -354,174 +354,7 @@
         </section>
 
 
-<section class="after-before-block">
-    <div class="container">
-        <div class="row">
-            <div class="section-header text-center wow fadeIn p-t-lg">
-                <h2 class="m-b-md ">Before and After</h2>
-            </div>
-            <div class="col-md-12 desk">
-                <!-- Set up your HTML -->
-<div id="myCarousel" class="carousel slide carousel-slider" data-ride="carousel">
-    <!-- Indicators -->
-    <ol class="carousel-indicators slider-dots" id="slider-dots">
-      <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
-      <li data-target="#myCarousel" data-slide-to="1"></li>
-      <li data-target="#myCarousel" data-slide-to="2"></li>
-    </ol>
-
-    <!-- Wrapper for slides -->
-    <div class="carousel-inner">
-        <!--<div class="item active">-->
-        <!--    <div class="col-md-6">-->
-        <!--        <div class="bafimg">-->
-        <!--            <img src="images/body_contouring_1.png" class="img-responsive">  -->
-        <!--        </div>-->
-        <!--    </div>    -->
-
-        <!--    <div class="col-md-6">-->
-        <!--        <div class="bafimg">-->
-        <!--            <img src="images/body_contouring_2.png" class="img-responsive">  -->
-        <!--        </div>-->
-        <!--    </div>-->
-        <!--</div>-->
-
-      <div class="item active">
-        <div class="col-md-6">
-                <div class="bafimg">
-                    <img src="images/body_contouring_3-min.webp" class="img-responsive">  
-                </div>
-            </div>    
-
-            <div class="col-md-6">
-                <div class="bafimg">
-                    <img src="images/body_contouring_4-min.webp" class="img-responsive">  
-                </div>
-            </div>
-      </div>
-    
-      <div class="item">
-        <div class="col-md-6">
-                <div class="bafimg">
-                    <img src="images/body_contouring_5-min.webp" class="img-responsive">  
-                </div>
-            </div>    
-
-            <div class="col-md-6">
-                <div class="bafimg">
-                    <img src="images/body_contouring_6-min.webp" class="img-responsive">  
-                </div>
-            </div>
-      </div>
-      <div class="item">
-        <div class="col-md-6">
-                <div class="bafimg">
-                    <img src="images/body_contouring_7-min.webp" class="img-responsive">  
-                </div>
-            </div>    
-
-            <!--<div class="col-md-6">-->
-            <!--    <div class="bafimg">-->
-            <!--        <img src="images/body_contouring_6-min.webp" class="img-responsive">  -->
-            <!--    </div>-->
-            <!--</div>-->
-      </div>
-  
-    </div>
-
-    <!-- Left and right controls -->
-    <a class="left carousel-control" href="#myCarousel" data-slide="prev" id="carousel-control">
-      <!--<span class="glyphicon glyphicon-chevron-left"></span>-->
-      <span class="sr-only">Previous</span>
-    </a>
-    <a class="right carousel-control" href="#myCarousel" data-slide="next" id="carousel-control">
-      <!--<span class="glyphicon glyphicon-chevron-right"></span>-->
-      <span class="sr-only">Next</span>
-    </a>
-  </div>
-            </div>
-            
-            <div class="col-md-12 mob">
-                <!-- Set up your HTML -->
-<div id="myCarousel" class="carousel slide" data-ride="carousel" data-interval="2000">
-    <!-- Indicators -->
-    <ol class="carousel-indicators">
-      <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
-      <li data-target="#myCarousel" data-slide-to="1"></li>
-      <li data-target="#myCarousel" data-slide-to="2"></li>
-    </ol>
-
-    <!-- Wrapper for slides -->
-    <div class="carousel-inner">
-      <!--  <div class="item active">-->
-      <!--      <div class="col-md-12">-->
-      <!--          <div class="bafimg">-->
-      <!--              <img src="images/body_contouring_1.png" class="img-responsive">  -->
-      <!--          </div>-->
-      <!--      </div>-->
-      <!--  </div>-->
-
-      <!--<div class="item">-->
-      <!--      <div class="col-md-12">-->
-      <!--          <div class="bafimg">-->
-      <!--              <img src="images/body_contouring_2.png" class="img-responsive">  -->
-      <!--          </div>-->
-      <!--      </div>-->
-      <!--</div>-->
-    
-      <div class="item active">
-        <div class="col-md-12">
-                <div class="bafimg">
-                    <img src="images/body_contouring_3-min.webp" class="img-responsive">  
-                </div>
-            </div> 
-      </div>
-      <div class="item">
-        <div class="col-md-12">
-                <div class="bafimg">
-                    <img src="images/body_contouring_4-min.webp" class="img-responsive">  
-                </div>
-            </div> 
-      </div>
-      <div class="item">
-        <div class="col-md-12">
-                <div class="bafimg">
-                    <img src="images/body_contouring_5-min.webp" class="img-responsive">  
-                </div>
-            </div> 
-      </div>
-      <div class="item">
-        <div class="col-md-12">
-                <div class="bafimg">
-                    <img src="images/body_contouring_6-min.webp" class="img-responsive">  
-                </div>
-            </div> 
-      </div>
-      <div class="item">
-        <div class="col-md-12">
-                <div class="bafimg">
-                    <img src="images/body_contouring_7-min.webp" class="img-responsive">  
-                </div>
-            </div> 
-      </div>
-  
-    </div>
-
-    <!-- Left and right controls -->
-    <a class="left carousel-control" href="#myCarousel" data-slide="prev" id="carousel-control">
-      <!--<span class="glyphicon glyphicon-chevron-left"></span>-->
-      <span class="sr-only">Previous</span>
-    </a>
-    <a class="right carousel-control" href="#myCarousel" data-slide="next" id="carousel-control">
-      <!--<span class="glyphicon glyphicon-chevron-right"></span>-->
-      <span class="sr-only">Next</span>
-    </a>
-  </div>
-            </div>
-            
-        </div>
-    </div>
-</section>
+<!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
 
 
 <!--==============================
@@ -543,7 +376,7 @@
 
 <!--             <div class="inside-technology12">-->
 <!--            <div class="container">-->
-<!--                  <p>We believe that body contouring is not just about liposuction or fat freezing. Singling out particular body part and treating it in complete isolation may not provide desired results.  Body contouring treatments are customised and planned after detailed evaluation and taking into account your expectations. Our treatments options range from being virtually scarless and being minimally invasive to surgical. We put lot of emphasis on helping you retain these improvements over long periods of time.</p>  -->
+<!--                  <p>We believe that body contouring is not just about liposuction or fat freezing. Singling out particular body part and treating it in complete isolation may not provide desired results.  Body contouring treatments are customised and planned after detailed evaluation and taking into account your expectations. Our treatment options range from minimally invasive to surgical. We put lot of emphasis on helping you retain these improvements over long periods of time.</p>  -->
 
                   
 
@@ -573,78 +406,7 @@
 <!-- =========================
              TESTIMONIAL
         ============================== -->
-        <section id="testimonial" class="p-y-lg bg-edit bg-blue">
-            <div class="container">
-                <!-- Section Header -->
-                <div class="row">
-                    <div class="col-md-10 col-md-offset-1 wow fadeIn">
-                        <div class="section-header text-center text-white">
-                            <h2>What others are saying</h2>
-                            <p class="lead">They’re the results you can expect</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Testimonial Item -->
-                <div class="row testimonials m-b-lg text-white wow slideInUp">
-                    <div class="col-md-2 col-md-offset-1 hidden-sm hidden-xs text-right">
-                        <figure>
-                            <img src="images/quote1-white.png" class="img-responsive m-x-auto"  alt=""> 
-                        </figure>
-                    </div>
-                    <div class="col-md-9 big-img-left">
-                        <div class="col-md-3 col-md-push-8 text-center">
-                            <!-- Testimonial Image -->
-                          <!--   <figure>
-                                <img src="images/testimonial1.jpg" class="img-circle img-thumbnail m-x-auto" width="130" height="130" alt=""> 
-                            </figure> -->
-                        </div>
-                        
-                        <!-- Testimonial Quote -->
-                        <div class="col-md-8 col-md-pull-3">
-                            <blockquote>
-                                <p class="m-b p-opacity f-w-500">"I came here for body contouring, first, the staff explained about the treatment and it costs. I found this is the best place for the treatment. Doctor. is very friendly and explained me well. I was happy with the treatment." </p>
-                                <div class="cite text-edit">
-                                    Claire Riz
-                                    
-                                </div>
-                            </blockquote>
-                        </div>
-                    </div><!-- /End Col-md-8 -->
-                </div><!-- /End Row -->
-                
-                <!-- Testimonial Item -->
-                <div class="row testimonials text-white wow slideInUp">
-                    <div class="col-md-12">
-                        <div class="col-md-9 big-img-left">
-                            <div class="col-md-3 col-md-offset-1 text-center">
-                                <!-- Testimonial Image -->
-                                <!-- <figure>
-                                    <img src="images/testimonial3.jpg" class="img-circle img-thumbnail m-x-auto" width="130" height="130" alt=""> 
-                                </figure> -->
-                            </div>
-
-                            <!-- Testimonial Quote -->
-                            <div class="col-md-8">
-                                <blockquote>
-                                    <p class="m-b p-opacity f-w-500">"Dr BK Garg is a very intelligent & humble surgeon. Had undergone body contouring and there results are beyond my expectations!" </p>
-                                    <div class="cite text-edit">
-                                        Priya Agnihotri
-                                       
-                                    </div>
-                                </blockquote>
-                            </div>
-                        </div><!-- /End Col-md-9 -->
-                        <div class="col-md-2 hidden-sm hidden-xs text-right">
-                            <figure>
-                                <img src="images/quote2-white.png" class="img-responsive m-x-auto"  alt=""> 
-                            </figure>
-                        </div>
-                    </div>
-                </div><!-- /End Row -->
-            </div><!-- /End Container -->
-            
-        </section>
+        <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
         <!-- /End Testimonials -->
 
       
@@ -854,5 +616,6 @@
 
 <noindex><script src="//widget.callbacktracker.com/tracker/ab98428eff7693bc2d8cb3b0f009e5b4b62d8cb7" charset="UTF-8"  async="async" type="text/javascript"></script></noindex>
 
+<?php include_once __DIR__ . '/../compliance/footer.php'; ?>
 </body>
 </html>

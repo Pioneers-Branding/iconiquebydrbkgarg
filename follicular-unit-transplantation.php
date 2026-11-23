@@ -2,7 +2,7 @@
 <html>
     <head>
         <title>WHAT YOU NEED TO KNOW ABOUT FOLLICULAR UNIT TRANSPLANTATION</title>
-        <meta name="description" content="A FUT hair transplant, or Follicular Unit Extraction, is also commonly known as the Strip Harvesting hair transplant method. Painless and scarless.">
+        <meta name="description" content="A FUT hair transplant, or Follicular Unit Extraction, is also commonly known as the Strip Harvesting hair transplant method.">
         <?php include "header.php";?>
     </head>
     <body>
@@ -36,8 +36,8 @@
                             <li>No need for trimming of the donor area</li>
                             <li>Cheaper than other hair transplant methods</li>
                             <li>Leaves the rest of the scalp as it is</li>
-                            <li>Painless and scarless</li>
-                            <li>Results are permanent and leave no side effects</li>
+                            <li>Performed under local anaesthesia</li>
+                            <li>Transplanted hair is usually long-lasting</li>
                             <li>High-density hair transplant</li>
                         </ol>                            
                         <p>But what is FUT hair transplant, and how is it an effective method to treat hair loss and other hair problems?</p>

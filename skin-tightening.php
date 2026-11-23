@@ -96,12 +96,12 @@
           <h2 class="head_h2">How we do skin tightening via Advanced RF technology</h2>
         </div>
         <p class="big_alpha" style="text-align: justify;">
-            Dr. B K Garg is a renowned cosmetic surgeon with an experience of nearly two decades. He is passionate about his work and compassionate to his patients. He has provided life-transforming results to many patients with advanced RF skin tightening treatment. The treatment dramatically improves the tone and texture of your skin. <br>
+            Dr. B K Garg is a cosmetic surgeon with nearly two decades of experience. He is passionate about his work and compassionate to his patients. He has provided life-transforming results to many patients with advanced RF skin tightening treatment. The treatment dramatically improves the tone and texture of your skin. <br>
             With the help of advanced RF technology, we can halt your skin sagging process and make it firmer and plump. During the procedure, your skin is exposed to targeted radiofrequency energy. The energy is targeted to the affected skin area and up to a specific depth. This stimulates the collagen and elastin production and improves your skin’s appearance gradually. RF treatment also affects the fibrous tissues which smoothen the cellulite. The radiofrequency energy focuses on the epidermal layer of the skin to achieve firmness and smoothness. The treatment can be used to treat sagging skin on your face, hands, and body.<br>
             Dr. Garg analyzes your skin and general health conditions meticulously before the treatment. He makes all the efforts to answer all your queries and make you comfortable for the treatment. Based on your skin condition, he would suggest you take a series of treatments for best results. We perform the treatment in-office. The whole team is devoted to your safety and relieve.  You get excellent results very little or no downtime.
         </p>
         <div>
-            <iframe width="100%" height="500" src="https://www.youtube.com/embed/x8wl_RwmbQg" title="Loose Face Skin को टाइट कैसे करें ? How to Tighten Loose Face Skin ?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <iframe width="100%" height="500" src="https://www.youtube-nocookie.com/embed/x8wl_RwmbQg" title="Loose Face Skin को टाइट कैसे करें ? How to Tighten Loose Face Skin ?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
 </div>
 </div>
@@ -122,7 +122,7 @@
           <h2 class="head_h2">Cost of skin tightening</h2>
         </div>
         <p class="big_alpha" style="text-align: justify;">
-            The cost of skin tightening treatment using advanced RF technology may vary from one location to the other. Your skin condition and number of sessions you need are potential cost contributors. The experience of the doctor and amenities provided by the skincare center also affect the cost. However, you get the best quality treatment with world-class instruments by Dr. B K Garg at the most affordable price. The support from the team and facilities at the center are excellent and justify the cost. 
+            The cost of skin tightening treatment using advanced RF technology may vary from one location to the other. Your skin condition and number of sessions you need are potential cost contributors. The experience of the doctor and amenities provided by the skincare center also affect the cost. Treatment is carried out by Dr. B K Garg using modern instruments. The support from the team and facilities at the center are excellent and justify the cost. 
         </p>
                          </div>
                        </div>
@@ -174,7 +174,7 @@
           <h2 class="head_h">How we do skin tightening via Advanced RF technology</h2>
         </div>
         <p class="big_alpha" style="text-align: justify;">
-            Dr. B K Garg is a renowned cosmetic surgeon with an experience of nearly two decades. He is passionate about his work and compassionate to his patients. He has provided life-transforming results to many patients with advanced RF skin tightening treatment. The treatment dramatically improves the tone and texture of your skin. <br>
+            Dr. B K Garg is a cosmetic surgeon with nearly two decades of experience. He is passionate about his work and compassionate to his patients. He has provided life-transforming results to many patients with advanced RF skin tightening treatment. The treatment dramatically improves the tone and texture of your skin. <br>
             With the help of advanced RF technology, we can halt your skin sagging process and make it firmer and plump. During the procedure, your skin is exposed to targeted radiofrequency energy. The energy is targeted to the affected skin area and up to a specific depth. This stimulates the collagen and elastin production and improves your skin’s appearance gradually. RF treatment also affects the fibrous tissues which smoothen the cellulite. The radiofrequency energy focuses on the epidermal layer of the skin to achieve firmness and smoothness. The treatment can be used to treat sagging skin on your face, hands, and body.<br>
             Dr. Garg analyzes your skin and general health conditions meticulously before the treatment. He makes all the efforts to answer all your queries and make you comfortable for the treatment. Based on your skin condition, he would suggest you take a series of treatments for best results. We perform the treatment in-office. The whole team is devoted to your safety and relieve.  You get excellent results very little or no downtime.
         </p>
@@ -189,7 +189,7 @@
           <h2 class="head_h">Cost of skin tightening</h2>
         </div>
         <p class="big_alpha" style="text-align: justify;">
-            The cost of skin tightening treatment using advanced RF technology may vary from one location to the other. Your skin condition and number of sessions you need are potential cost contributors. The experience of the doctor and amenities provided by the skincare center also affect the cost. However, you get the best quality treatment with world-class instruments by Dr. B K Garg at the most affordable price. The support from the team and facilities at the center are excellent and justify the cost. 
+            The cost of skin tightening treatment using advanced RF technology may vary from one location to the other. Your skin condition and number of sessions you need are potential cost contributors. The experience of the doctor and amenities provided by the skincare center also affect the cost. Treatment is carried out by Dr. B K Garg using modern instruments. The support from the team and facilities at the center are excellent and justify the cost. 
         </p>
                          </div>
                        </div>
@@ -201,36 +201,7 @@
       </div>
     </section>
 
-    <section class="review new_review">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-5"></div>
-          <div class="col-md-7">
-            <div class="box">
-              <p>“I’ve been visiting Iconique for over a year now for a course
-oflaser hair removal and facials, staff are always warm and
-welcoming, Dr. Garg was fantastic at talking through the
-treatments and answering all of my questions.”
-</p>
-<h5><b>- Anisha Garg</b></h5>
-<div class="star-rating">
-        <ul class="list-inline">
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star"></i></li>
-          <li class="list-inline-item"><i class="fa fa-star-o"></i></li>
-        </ul>
-      </div>
-
-      <a href="#" class="learn_more">All Review <span class="fa fa-chevron-right icons"></span></a>
-            </div>
-            
-          </div>
-        </div>
-      </div>
-      
-    </section>
+    <!-- Removed (NMC compliance, Nov 2026): patient before/after images / testimonials -->
     <section class="box_schedule">
       <div class="container">
         <div class="box_shedule_content">

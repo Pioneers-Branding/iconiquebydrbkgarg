@@ -1,6 +1,5 @@
 <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WNZDJDV"
-    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    
 <!-- End Google Tag Manager (noscript) -->
 <header class="head-main">
   <div class="navbar navbar-dark box-shadow fixed-top navbar-expand-sm ">

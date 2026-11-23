@@ -36,7 +36,7 @@
         </div>
 <h1 style="margin-top:70px" align="center">Book Online consultation</h1>
 <!-- multistep form -->
-<form id="msform">
+<form id="msform" data-ick-consent="manual">
 <input type="hidden" value="book" name="book">
 <!-- progressbar -->
 <ul id="progressbar">
@@ -56,13 +56,14 @@
 <select class="required" name="time_slot" id="time_slot">
 	<option value="">-- Select time slot --</option>
 </select>
+<label for="ick_privacy_consent" style="display:flex;gap:8px;align-items:flex-start;text-align:left;font-size:12px;line-height:1.5;font-weight:400;margin:6px 0 12px;cursor:pointer;"><input type="checkbox" id="ick_privacy_consent" name="privacy_consent" value="Yes (Privacy Policy 2026-11-23)" style="width:16px;height:16px;margin:2px 0 0;flex:0 0 auto;"><span>I consent to Iconique by Dr. B.K. Garg collecting and using the details I have entered (including any health information I share) to book and provide my online consultation, as explained in the <a href="https://www.iconiquebydrbkgarg.com/privacy-policy.php" target="_blank" rel="noopener">Privacy Policy</a>. I can withdraw my consent at any time.</span></label>
 <input type="button" name="next" class="next-pay action-button" value="Book Now" />
 </fieldset>
 <fieldset>
 <h2 class="fs-title">Booked</h2>
 <h3 class="fs-subtitle booking_msg"></h3>
 <div class="booking_details"></div>
-<img src="ajax-loader.gif" alt="best plastic surgeon in Gurgaon" class="loading_img">
+<img src="ajax-loader.gif" alt="plastic surgeon in Gurgaon" class="loading_img">
 <div class="clearfix"></div>
 <input type="button" name="next" class="next action-button hide" style="display:none;" value="Proceed To Pay" />
 </fieldset>
@@ -129,6 +130,10 @@ $(".next").click(function(){
 });
 
 $(".next-pay").click(function(){
+	if(!$('#ick_privacy_consent').is(':checked')){
+		alert('Please tick the consent box to confirm you agree to us using your details to book your consultation.');
+		return false;
+	}
 	var value = $('.required').filter(function () {
 		return this.value === '';
     });
